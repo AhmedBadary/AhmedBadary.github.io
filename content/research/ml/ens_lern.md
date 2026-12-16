@@ -264,7 +264,7 @@ prevLink: /work_files/research/dl/ml.html
     <br>
 
 8. **Bagging VS Boosting:**{: style="color: SteelBlue"}{: .bodyContents4 #bodyContents48}   
-    ![Bagging VS Boosting](https://cdn.mathpix.com/snip/images/fBJbH_Ej-9puFnO9piKuoN5ULBmPkMIbnhA6Qo64CU8.original.fullsize.png){: width="80%"}  
+    ![Bagging VS Boosting](/assets/images/mathpix/fBJbH_Ej-9puFnO9piKuoN5ULBmPkMIbnhA6Qo64CU8.webp){: width="80%"}  
 
 ***
 

@@ -180,7 +180,7 @@ prevLink: /work_files/research/dl/cv.html
 ## The Convolutional Layer
 {: #content3}
 
-![img](https://cdn.mathpix.com/snip/images/7aQe47vYUKI3QSjMCypArdV-ubxClScrkNIpzVxH2go.original.fullsize.png){: width="50%"}  
+![img](/assets/images/mathpix/7aQe47vYUKI3QSjMCypArdV-ubxClScrkNIpzVxH2go.webp){: width="50%"}  
 
 * [Convolution Arithmetic Visualization (Blog!)](https://github.com/vdumoulin/conv_arithmetic)  
 
@@ -297,7 +297,7 @@ _N.B.: Blue maps are inputs, and cyan maps are outputs._
 
     * The $$n$$th element of the convolution is the sum of the product of the elements in the two arrays such that the indices of the arrays sum up to $$n$$:  
         <button>Example n = 6</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/xdMDdcp9DPCs2K0y2Fr4Duy3Knogj0XaDpOMCGadPOs.original.fullsize.png){: width="100%" hidden=""}
+        ![img](/assets/images/mathpix/xdMDdcp9DPCs2K0y2Fr4Duy3Knogj0XaDpOMCGadPOs.webp){: width="100%" hidden=""}
 
         The formula for the __convolution of $$a$$ and $$b$$__:    
         <p>$$(a * b)_n=\sum_{\substack{i, j \\ i+j=n}} a_i \cdot b_j$$</p>  
@@ -309,50 +309,50 @@ _N.B.: Blue maps are inputs, and cyan maps are outputs._
     2. __Image Processing:__  different kernels give us different image processing effects like the examples below.  
         1. *__Image Blurring__*: calculating a 2d _moving average_ of the image results in a form of blurring.  
             <button>Example 1: Uniform Weight (1/9)</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/VvYtRW5CUbBDGL7WST9IDsTxo9hTRkceeswZWpt-PQ0.original.fullsize.png){: width="100%" hidden=""}  
+            ![img](/assets/images/mathpix/VvYtRW5CUbBDGL7WST9IDsTxo9hTRkceeswZWpt-PQ0.webp){: width="100%" hidden=""}  
             <button>Example 2: Gaussian Blur</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/9i7qqCaxki8deaDjRW39PoAi5U746d7pg-4baG4bXZI.original.fullsize.png){: width="100%" hidden=""}  
+            ![img](/assets/images/mathpix/9i7qqCaxki8deaDjRW39PoAi5U746d7pg-4baG4bXZI.webp){: width="100%" hidden=""}  
                 <button>Kernel sampled from a Gaussian Distribution</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-                ![img](https://cdn.mathpix.com/snip/images/b8snfIbWgT-utzFtEWenIWhE2n4vr3ec0eHwe0W1lAI.original.fullsize.png){: width="100%" hidden=""}  
+                ![img](/assets/images/mathpix/b8snfIbWgT-utzFtEWenIWhE2n4vr3ec0eHwe0W1lAI.webp){: width="100%" hidden=""}  
                 <button>Another View for Gaussian Blur</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-                ![img](https://cdn.mathpix.com/snip/images/FJqUiP7DqNOE76SF3eddTE19EdH7SGYWXBq5g9VjInQ.original.fullsize.png){: width="100%" hidden=""}  
+                ![img](/assets/images/mathpix/FJqUiP7DqNOE76SF3eddTE19EdH7SGYWXBq5g9VjInQ.webp){: width="100%" hidden=""}  
         3. *__Vertical Edge Detection__*:   
             <button>Example</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/tBcDgU1AkCy5_Gbg8Dfgw744V7YSowr5p9VtTaxakMc.original.fullsize.png){: width="100%" hidden=""}  
+            ![img](/assets/images/mathpix/tBcDgU1AkCy5_Gbg8Dfgw744V7YSowr5p9VtTaxakMc.webp){: width="100%" hidden=""}  
                 <button>Kernel = $$k$$</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-                ![img](https://cdn.mathpix.com/snip/images/XzD_Q90DXxqWDaDc2LVmPsub7VgDC-mZT9L6afwZfqw.original.fullsize.png){: width="100%" hidden=""}  
+                ![img](/assets/images/mathpix/XzD_Q90DXxqWDaDc2LVmPsub7VgDC-mZT9L6afwZfqw.webp){: width="100%" hidden=""}  
         4. *__Horizontal Edge Detection__*:  
             <button>Example</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/K28Q_84akPwrDrJd0dio2rNrDdwOuyzMDFlYcmCwajc.original.fullsize.png){: width="100%" hidden=""}  
+            ![img](/assets/images/mathpix/K28Q_84akPwrDrJd0dio2rNrDdwOuyzMDFlYcmCwajc.webp){: width="100%" hidden=""}  
                 <button>Kernel = $$k^T$$</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-                ![img](https://cdn.mathpix.com/snip/images/TwS9dysjBDXucHDQ_wFtEzW4AqstQV0ICwI2bxS6GMs.original.fullsize.png){: width="100%" hidden=""}  
+                ![img](/assets/images/mathpix/TwS9dysjBDXucHDQ_wFtEzW4AqstQV0ICwI2bxS6GMs.webp){: width="100%" hidden=""}  
         4. *__Image Sharpening__*:  
             <button>Example</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/nLzeqXNcyet0P0WnapHOK5Lat2dIkLNJ1whfJwC_4C4.original.fullsize.png){: width="100%" hidden=""}  
+            ![img](/assets/images/mathpix/nLzeqXNcyet0P0WnapHOK5Lat2dIkLNJ1whfJwC_4C4.webp){: width="100%" hidden=""}  
                 <button>Kernel</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-                ![img](https://cdn.mathpix.com/snip/images/r3dP7AnqbL0SmOfq1H4Sj8sHAT3DHL-WBWBbK5uX8ww.original.fullsize.png){: width="100%" hidden=""}  
+                ![img](/assets/images/mathpix/r3dP7AnqbL0SmOfq1H4Sj8sHAT3DHL-WBWBbK5uX8ww.webp){: width="100%" hidden=""}  
     3. __Probability:__  
         1. *__Sum of two Probability Distributions__*: the convolution of the probabilities of each event corresponds to *__adding two probability distributions__* together $$P_{X+Y}$$:  
             <button>Example (unfair dice)</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/WZpxoN1zIFDNAgL_fsXVJkCokRmgE77JfUcQPilv7yc.original.fullsize.png){: width="100%" hidden=""}  
+            ![img](/assets/images/mathpix/WZpxoN1zIFDNAgL_fsXVJkCokRmgE77JfUcQPilv7yc.webp){: width="100%" hidden=""}  
         2. Calculating a *__moving average__* (equivalently, *__data smoothing__*):  
             <button>Example 1: (1/5th)</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/aETH3cqrFP_QotNkKKz3JDkkENkYsuzJN3VQKktSxzo.original.fullsize.png){: width="100%" hidden=""}  
+            ![img](/assets/images/mathpix/aETH3cqrFP_QotNkKKz3JDkkENkYsuzJN3VQKktSxzo.webp){: width="100%" hidden=""}  
             <button>Example 2: weighted moving average</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/ucCtWOYl-8Z7_Ek8gbuWtgboRP4vhJv2iqzmFQ_YfM0.original.fullsize.png){: width="100%" hidden=""}  
+            ![img](/assets/images/mathpix/ucCtWOYl-8Z7_Ek8gbuWtgboRP4vhJv2iqzmFQ_YfM0.webp){: width="100%" hidden=""}  
     4. __Differential Equations:__ solving DEs
     5. __Polynomials:__ in multiplying two polynomials, the coeffecients are the convolution of the coeffecients of the original polynomials (which are the sums of the diagonals of the convolution matrix):  
         <button>Polynomial Multiplication w/ Convolution</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/bDRyHAQC4apZEMlI0TGtaCEVGr5FQ_SYrny1JDsUL8s.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/bDRyHAQC4apZEMlI0TGtaCEVGr5FQ_SYrny1JDsUL8s.webp){: width="100%" hidden=""}  
     6. __Multiplication of two numbers__:  
         <button>Example: Hand-Multiplication <--> Convolution</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/3JNrIx0LLJYx6CEN6v3MhIB3ke2gdB18APSZ_5GWw-Q.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/3JNrIx0LLJYx6CEN6v3MhIB3ke2gdB18APSZ_5GWw-Q.webp){: width="100%" hidden=""}  
 
 
     __Computing the Convolution Operation:__{: style="color: red"}  
     We can compute the convolution of two arrays much faster by utilizing the *__FFT__* algorithm as implemented by the ```scipy.signal.fftconvolve``` function.
     <button>Runtime Comparison</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/iOTBB61BPcocR6DcZHRQGOdGlpIgtLVONerT32uuKIg.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/iOTBB61BPcocR6DcZHRQGOdGlpIgtLVONerT32uuKIg.webp){: width="100%" hidden=""}  
 
 
 
@@ -368,7 +368,7 @@ _N.B.: Blue maps are inputs, and cyan maps are outputs._
     __Problems with this approach:__{: style="color: red"}  
     * __Multiplying two polynomials__ by _expanding the products_ is an *__$$\mathcal{O}(n^2)$$__* algorithm.  
         <button>Visualization</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/TqD5ilf1CDsOBVZOlaEX4maH9uZVa-NiIYSmfLt2ko8.original.fullsize.png){: width="100%" hidden=""}
+        ![img](/assets/images/mathpix/TqD5ilf1CDsOBVZOlaEX4maH9uZVa-NiIYSmfLt2ko8.webp){: width="100%" hidden=""}
 
 
     __Key Ideas for the solution:__{: style="color: red"}  
@@ -378,19 +378,19 @@ _N.B.: Blue maps are inputs, and cyan maps are outputs._
     2. Utilize the *__Discrete Fourier Transform (DFT)__* of the __coeffecients__ to compute the samples of each constructed polynomial to reduce the runtime from $$\mathcal{O}(N^2)$$ to $$\mathcal{O}(N \log(N))$$  
 
         <button>Show</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/ax0PNZquP3WsvCrlRBIbg5NCe3bcVOgb3MeQMEgqx9E.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/ax0PNZquP3WsvCrlRBIbg5NCe3bcVOgb3MeQMEgqx9E.webp){: width="100%" hidden=""}  
 
     __Fast Convolution Algorithm using the Fast Fourier Transform (FFT) $$\mathcal{O}(N \log(N))$$:__{: style="color: red"}  
     1. Compute the FFT of each array (as coeffecients)
         I.E. Treat them as polynomials and evaluate them at the *__roots of unity__*  
         <button>FFT</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/QMHRIEb5mbzNqwTRWb5pvEYZfehSSZe46XW2mhSILag.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/QMHRIEb5mbzNqwTRWb5pvEYZfehSSZe46XW2mhSILag.webp){: width="100%" hidden=""}  
     2. Multiply the FFT of each array, pointwise
         <button>Pointwise Multiplication</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/L1aKDafPWVDtAdNPL-1TlybLJQazv3v-tttguq6EOsA.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/L1aKDafPWVDtAdNPL-1TlybLJQazv3v-tttguq6EOsA.webp){: width="100%" hidden=""}  
     3. Compute the *__inverse__* FFT of the new result of multiplication  
         <button>Inverse FFT</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/L1aKDafPWVDtAdNPL-1TlybLJQazv3v-tttguq6EOsA.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/L1aKDafPWVDtAdNPL-1TlybLJQazv3v-tttguq6EOsA.webp){: width="100%" hidden=""}  
 
     __Key Results:__{: style="color: red"}  
     The connection between all these applications of Convolutions, and its' connection to the *__FFT__* implies that we can compute all the results above in $$\mathcal{O}(N \log(N))$$ time (e.g. sum of probabilities, image processing, etc.).  
@@ -439,7 +439,7 @@ _N.B.: Blue maps are inputs, and cyan maps are outputs._
 
 
     <button>[Explanation for the Convolution Function (Math representation) in 2D](https://www.allaboutcircuits.com/technical-articles/two-dimensional-convolution-in-image-processing/)</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/QBBwhLsz9WuCAqBDkGqso-_nzRZF-SSGbr5rXJXGbY0.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/QBBwhLsz9WuCAqBDkGqso-_nzRZF-SSGbr5rXJXGbY0.webp){: width="100%" hidden=""}  
 
                 
     <button>2D Convolution Animation (wikipedia)</button>{: .showText value="show" onclick="showTextPopHide(event);"}

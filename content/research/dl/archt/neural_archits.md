@@ -228,7 +228,7 @@ __Interpretation of NNs:__{: style="color: red"}
     When we optimise our objective, we minimise some "distance" (KL divergence to be more exact) between your model and the Gaussian process.  
     
     <button>Illustration</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/9AhiNOhdojUkjscIHxrF6VDwDB6C87sJQk0te27ahY4.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/9AhiNOhdojUkjscIHxrF6VDwDB6C87sJQk0te27ahY4.webp){: width="100%" hidden=""}  
 
 4. **Neural Layers and Block Architectures:**{: style="color: SteelBlue"}{: .bodyContents1 #bodyContents14}  
     * __Feed-Forward Layer__:  

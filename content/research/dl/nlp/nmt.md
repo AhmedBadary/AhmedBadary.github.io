@@ -179,7 +179,7 @@ prevLink: /work_files/research/dl/nlp.html
         4. __More Fluent Text Generation__: Deep Learning text generation is much higher quality
 
     <button>Progress in Google Translate based on a one sentence test set from C. Manning</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/98YBK9uTfTjaWBXPimGFvYaiNz-USCPkLQbn9xNQXc8.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/98YBK9uTfTjaWBXPimGFvYaiNz-USCPkLQbn9xNQXc8.webp){: width="100%" hidden=""}  
 
     <button>Google Translate BLEU Score Progression</button>{: .showText value="show" onclick="showTextPopHide(event);"}
     ![img](https://1.bp.blogspot.com/-dvf6wpOpJC0/XtgVORHbA4I/AAAAAAAAGDc/I3a6N8uHzsQicDth9XfROnwb3dye8Pw3gCLcBGAsYHQ/s1600/image1.gif){: width="100%" hidden=""}  

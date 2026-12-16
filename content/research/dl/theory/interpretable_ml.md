@@ -39,7 +39,7 @@ prevLink: /work_files/research/dl/theory.html
 
 * __Interpretable Models__:  
     <button>Table: Algorithms, Properties, and Tasks</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/y57lxIe5xFF-Gmkct2LwnQEvVYKqbM53HTSunJjKrho.original.fullsize.png){: width="100%" hidden=""}   
+    ![img](/assets/images/mathpix/y57lxIe5xFF-Gmkct2LwnQEvVYKqbM53HTSunJjKrho.webp){: width="100%" hidden=""}   
 
     * __Linearity__: Typically we have a linear model if the association between features and target is modeled linearly.
     * __Monotonicity__: A monotonic model ensures that the relationship between a feature and the target outcome is always in one consistent direction (increase or decrease) over the feature (in its entirety of its range of values).
@@ -53,4 +53,4 @@ prevLink: /work_files/research/dl/theory.html
 
 
     * [__Approaches to interpretability of ML models based on agnosticism__](https://arxiv.org/pdf/2208.13405.pdf):  
-        ![img](https://cdn.mathpix.com/snip/images/Ggit47XWdqbrdsbmaiqUKpSvtU2ikrj5H-pdL13KEoI.original.fullsize.png){: width="80%"}  
+        ![img](/assets/images/mathpix/Ggit47XWdqbrdsbmaiqUKpSvtU2ikrj5H-pdL13KEoI.webp){: width="80%"}  

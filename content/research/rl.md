@@ -40,7 +40,7 @@ prevLink: /work_files/research/
 
 1. **Reinforcement Learning:**{: style="color: SteelBlue"}{: .bodyContents1 #bodyContents11}  
     
-    ![img](https://cdn.mathpix.com/snip/images/KD106EKeWa3NIEqKiMNXELeZ6beGrRAXTkyVo1Iq2sc.original.fullsize.png){: width="80%"}  
+    ![img](/assets/images/mathpix/KD106EKeWa3NIEqKiMNXELeZ6beGrRAXTkyVo1Iq2sc.webp){: width="80%"}  
 
 2. **Asynchronous:**{: style="color: SteelBlue"}{: .bodyContents1 #bodyContents12}
 
@@ -92,7 +92,7 @@ prevLink: /work_files/research/
 
     __Convergence:__  
     <button>Convergence</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/fTeplubG_bAgJuyrStw26Y1K9Tms89dphOrOcNseKzY.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/fTeplubG_bAgJuyrStw26Y1K9Tms89dphOrOcNseKzY.webp){: width="100%" hidden=""}  
 
     __Issues:__  
     {: #lst-p}
@@ -128,7 +128,7 @@ prevLink: /work_files/research/
 
     __Comparison - Value Iteration vs Policy Iteration:__  
     <button>Comparison</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/yoH-nwG1Hunddc_DcRunAFYup5Nf6kcspI44gQ7tujw.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/yoH-nwG1Hunddc_DcRunAFYup5Nf6kcspI44gQ7tujw.webp){: width="100%" hidden=""}  
 
 
     __Q-Learning \| Solving for Optimal Policy:__{: style="color: red"}  
@@ -138,17 +138,17 @@ prevLink: /work_files/research/
     __Deep Q-learning:__ the case where the function approximator is a deep neural net.  
 
     __Training:__  
-    ![img](https://cdn.mathpix.com/snip/images/Ppeh18nh-ofk-A0puhgN4__m90utYwRBYO9KTtpYDwg.original.fullsize.png){: width="80%"}  
+    ![img](/assets/images/mathpix/Ppeh18nh-ofk-A0puhgN4__m90utYwRBYO9KTtpYDwg.webp){: width="80%"}  
 
     <button>Example Network - Learning Atari Games</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/H9XsqlC8tNbJo2VJUdZvjZkFzpCwFjhsXcd4EUgX1I0.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/H9XsqlC8tNbJo2VJUdZvjZkFzpCwFjhsXcd4EUgX1I0.webp){: width="100%" hidden=""}  
 
     __Experience Replay__  
-    ![img](https://cdn.mathpix.com/snip/images/v_zXml9JyIzF83-gfy-07iBEQt65M22vCc5qqVLs95s.original.fullsize.png){: width="60%"}  
+    ![img](/assets/images/mathpix/v_zXml9JyIzF83-gfy-07iBEQt65M22vCc5qqVLs95s.webp){: width="60%"}  
 
     __Deep Q-learning with Experience Replay - Algorithm:__  
     <button>Algorithm</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/uco5J96x_Bnz6KA8VE3XMUF2OM6rRfOsI399USWjDms.original.fullsize.png){: width="70%" hidden=""}  
+    ![img](/assets/images/mathpix/uco5J96x_Bnz6KA8VE3XMUF2OM6rRfOsI399USWjDms.webp){: width="70%" hidden=""}  
 
 
     <br>
@@ -227,7 +227,7 @@ prevLink: /work_files/research/
 
     __Algorithm:__  
     <button>Algorithm</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/oRVXry6DNumat6k3h_a3IYPz4Qjb-3_iiCg1ShkjwSk.original.fullsize.png){: width="80%" hidden=""}  
+    ![img](/assets/images/mathpix/oRVXry6DNumat6k3h_a3IYPz4Qjb-3_iiCg1ShkjwSk.webp){: width="80%" hidden=""}  
 
 
     <br>

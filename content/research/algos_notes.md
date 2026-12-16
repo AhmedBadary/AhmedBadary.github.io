@@ -50,7 +50,7 @@ prevLink: /work_files/research.html
             1. Go to step 2 if there are any nodes are unvisited.
         * __Pseudocode__: 
             <button>Pseudocode</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/oVjogTEV6cYz82Q8je7rUaWpYFIW6b3vFTWxtDnMkYI.original.fullsize.png){: width="100%" hidden=""}  
+            ![img](/assets/images/mathpix/oVjogTEV6cYz82Q8je7rUaWpYFIW6b3vFTWxtDnMkYI.webp){: width="100%" hidden=""}  
 
     * __Shortest Path Algorithms__: 
         For a *__general weighted graph__*, we can calculate single source shortest distances in $$O(VE)$$  time using __Bellman–Ford Algorithm__.  

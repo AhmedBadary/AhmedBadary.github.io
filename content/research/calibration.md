@@ -12,16 +12,16 @@ Modern NN are __miscalibrated__: not well-calibrated. They tend to be very confi
 __Miscalibration:__ is the discrepancy between model confidence and model accuracy.  
 You assume that if a model gives $$80\%$$ confidence for 100 images, then $$80$$ of them will be accurate and the other $$20$$ will be inaccurate.  
 <button>Miscalibration in Modern Neural Networks</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/boMaW8Wx2tXfUYTJpd-rhcVGWnrtpC4_2AGbXPxtocc.original.fullsize.png){: width="40%"}  
+![img](/assets/images/mathpix/boMaW8Wx2tXfUYTJpd-rhcVGWnrtpC4_2AGbXPxtocc.webp){: width="40%"}  
 
 __Model Confidence:__ probability of correctness.  
 __Calibrated Confidence (softmax scores) $$\hat{p}$$:__ $$\hat{p}$$ represents a true probability.  
 
 <button>Bias of Different Classical ML Models</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/m91-I3AcQ52sbAjr2gzeBlv_SlmZSh5Hb_knOLkTOMk.original.fullsize.png){: width="40%"}  
+![img](/assets/images/mathpix/m91-I3AcQ52sbAjr2gzeBlv_SlmZSh5Hb_knOLkTOMk.webp){: width="40%"}  
 
 <button>Summary On Practical Use of Model Scores (sklearn)</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/f7hsQi4QKi0wejzS4YNwKVf_AaYVjOjqZFdt5UcSvDc.original.fullsize.png){: width="40%"}  
+![img](/assets/images/mathpix/f7hsQi4QKi0wejzS4YNwKVf_AaYVjOjqZFdt5UcSvDc.webp){: width="40%"}  
 
 
 __Probability Calibration:__{: style="color: red"}  
@@ -33,7 +33,7 @@ They only respect the _mathematical definition_ (conditions) of what a probabili
 * __Calibration Curves__: A calibration curve plots the predicted probabilities against the actual rate of occurance.  
     I.E. It plots the *__predicted__* probabilities against the *__actual__* probabilities.  
     <button>Example: Rain Prediction with Naive Bayes Model</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/SgB0b51NGZ0_McTgF0d25jWXx43A-cA8MSSco6jvzZA.original.fullsize.png){: width="40%"}  
+    ![img](/assets/images/mathpix/SgB0b51NGZ0_McTgF0d25jWXx43A-cA8MSSco6jvzZA.webp){: width="40%"}  
 
 
 
@@ -47,7 +47,7 @@ They only respect the _mathematical definition_ (conditions) of what a probabili
     * __Platt Scaling__: Platt scaling basically fits a logistic regression on the original model's.  
         The closer the calibration curve is to a sigmoid, the more effective the scaling will be in correcting the model.  
         <button>Model Definition</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/F_DDq98LBIJPNFg6AjRQI4OpJJ_ozb4ZM1NdrOaxfOk.original.fullsize.png){: width="40%"}  
+        ![img](/assets/images/mathpix/F_DDq98LBIJPNFg6AjRQI4OpJJ_ozb4ZM1NdrOaxfOk.webp){: width="40%"}  
 
         * __Assumptions__:  
             The sigmoid method assumes the calibration curve can be corrected by applying a sigmoid function to the raw predictions.  
@@ -60,7 +60,7 @@ They only respect the _mathematical definition_ (conditions) of what a probabili
 
     * __Isotonic Method__:  The ‘isotonic’ method fits a non-parametric isotonic regressor, which outputs a step-wise non-decreasing function.  
         <button>Objective/Loss</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/XEjg4c6wis3M51_xsrTRzg00BRdtFK8_4CNOd7IcZ-I.original.fullsize.png){: width="40%"}  
+        ![img](/assets/images/mathpix/XEjg4c6wis3M51_xsrTRzg00BRdtFK8_4CNOd7IcZ-I.webp){: width="40%"}  
 
         This method is more general when compared to ‘sigmoid’ as the only restriction is that the mapping function is monotonically increasing. It is thus more powerful as it can correct any monotonic distortion of the un-calibrated model. However, it is more prone to overfitting, especially on small datasets.  
     
@@ -76,7 +76,7 @@ They only respect the _mathematical definition_ (conditions) of what a probabili
     E.g. _Platt Scaling_ works better the more the _calibration curve_ resembles a *__sigmoid__*.  
 
     <button>Example of Platt Scaling Failure</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/I8sRhwL5JnmbjJ39hRcuIc5jomlUD4O2rrC1wMA6H6M.original.fullsize.png){: width="40%"}  
+    ![img](/assets/images/mathpix/I8sRhwL5JnmbjJ39hRcuIc5jomlUD4O2rrC1wMA6H6M.webp){: width="40%"}  
 
 
 * [__Multi-Class Support:__](https://scikit-learn.org/stable/modules/calibration.html#multiclass-support){: style="color: blue"}  

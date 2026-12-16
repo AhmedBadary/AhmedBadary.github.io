@@ -132,7 +132,7 @@ prevLink: /work_files/research/theory.html
 
 
     <button>Example of Local Independence</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/wnxPRKkVBA88V1k3i4HdWBTtn0NQFBi5gdNkTLcCeFk.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/wnxPRKkVBA88V1k3i4HdWBTtn0NQFBi5gdNkTLcCeFk.webp){: width="100%" hidden=""}  
 
 
     __Methods for inferring Latent Variables:__{: style="color: red"}  
@@ -157,7 +157,7 @@ prevLink: /work_files/research/theory.html
         You *__"hypothesis"__* how the data might have been generated (by LVs).  
         Then, the LVs __generate__ the data/observations.  
         <button>Visualisation with Density (Generative) Models</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/ctljXHCOfIzpttSIOCsFbQxjFmjrEcf4a5Dr9KbWnTI.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/ctljXHCOfIzpttSIOCsFbQxjFmjrEcf4a5Dr9KbWnTI.webp){: width="100%" hidden=""}  
     * [**Latent Variable Models/Gaussian Mixture Models**](https://www.youtube.com/embed/I9dfOMAhsug){: value="show" onclick="iframePopA(event)"}
     <a href="https://www.youtube.com/embed/I9dfOMAhsug"></a>
         <div markdown="1"> </div>    

@@ -316,7 +316,7 @@ __Resources:__{: style="color: red"}
             I.E. sample $$X_j, X_k \sim p(X_j, X_k \vert X_{0}^t, \ldots, X_{n}^{t-1})$$ at the same time.  
             It is _more efficient_ than sampling from uni-dimensional conditional distributions, but generally harder.  
             <button>Sampling Paths</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/L1FMvW_bNnZNbzbulNgszJhCWqAVxFrX0TG1f5aO6yo.original.fullsize.png){: width="100%" hidden=""}  
+            ![img](/assets/images/mathpix/L1FMvW_bNnZNbzbulNgszJhCWqAVxFrX0TG1f5aO6yo.webp){: width="100%" hidden=""}  
             * Gibbs walks in a zig-zag pattern.  
             * MH walks in the diagonal direction but frequently goes off in the orthogonal direction (which have to be rejected).  
             * Hamiltonian MC, best of both worlds: walks in diagonal direction and accept a high proportion of steps).  
@@ -347,12 +347,12 @@ __Resources:__{: style="color: red"}
     The probability of going from one mode to a nearby mode within a given number of steps is _determined_ by the <span>_shape_ of the __“energy barrier”__</span>{: style="color: purple"} between these modes.  
     \- Transitions between two modes that are __separated by a high energy barrier__ (a region of low probability) are _exponentially less likely_ (in terms of the height of the energy barrier).  
     <button>Gibbs Algorithm Paths</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/2qEiOUCm6i-VjZCNSi3TqQgOyQXCZIEcMoKdIZmJAOM.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/2qEiOUCm6i-VjZCNSi3TqQgOyQXCZIEcMoKdIZmJAOM.webp){: width="100%" hidden=""}  
     The problem arises when there are <span>multiple modes with high probability that are separated by regions of low probability</span>{: style="color: purple"}, especially when each Gibbs sampling step must update only a small subset of variables whose values are largely determined by the other variables.  
 
     __Example and Analysis:__  
     <button>Example and Analysis</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/pIdAEPT0Unuz4oVxenQhB8_WBFtvwU60iA_LD7c4Rn8.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/pIdAEPT0Unuz4oVxenQhB8_WBFtvwU60iA_LD7c4Rn8.webp){: width="100%" hidden=""}  
 
     __Possible Solution - Block Gibbs Sampling:__  
     Sometimes this problem can be resolved by finding groups of highly dependent units and updating all of them simultaneously in a block. Unfortunately, when the dependencies are complicated, it can be computationally intractable to draw a sample from the group. After all, the problem that the Markov chain was originally introduced to solve is this problem of sampling from a large group of variables.  
@@ -369,7 +369,7 @@ __Resources:__{: style="color: red"}
     __In Boltzmann Machines:__  
     This situation arises frequently with Boltzmann machines-the sharper the distribution a Boltzmann machine learns, the harder it is for a Markov chain sampling from the model distribution to mix well.  
     <button>Slow Mixing in Deep Probabilistic Models - Illustration</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/JHPt1iCCZnS-q351i2PFJL8aeJd-2iUSU5nXxEbYYaA.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/JHPt1iCCZnS-q351i2PFJL8aeJd-2iUSU5nXxEbYYaA.webp){: width="100%" hidden=""}  
 
 
     __Summary - Takeaways:__{: style="color: red"}  

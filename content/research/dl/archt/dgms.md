@@ -108,7 +108,7 @@ __In situations respecting the following assumptions, Semi-Supervised Learning s
     * Flow-based Generative Model
 
     <button>A generative model for generative (graphical) models - Diagram</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/ZIHj9KE3aa7i-o5jSaxLD8fP-tDPzFtBf7ymVT8g2JQ.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/ZIHj9KE3aa7i-o5jSaxLD8fP-tDPzFtBf7ymVT8g2JQ.webp){: width="100%" hidden=""}  
 
     
 
@@ -308,7 +308,7 @@ __In situations respecting the following assumptions, Semi-Supervised Learning s
 
     This (the BN representation) yields __massive savings in the number of parameters to represent a joint distribution__.  
     <button>A Bayes Net over five variables</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/bkKsJ-vXI0OZXqG7-e5wqAW28DsUGsNKhz9VllwBvaE.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/bkKsJ-vXI0OZXqG7-e5wqAW28DsUGsNKhz9VllwBvaE.webp){: width="100%" hidden=""}  
 
     __Does this work in practice?__{: style="color: red"}  
     {: #lst-p}

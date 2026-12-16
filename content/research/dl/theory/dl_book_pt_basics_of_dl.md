@@ -25,7 +25,7 @@ prevLink: /work_files/research/dl/theory.html
 ***
 ***
 
-![img](https://cdn.mathpix.com/snip/images/xdjhM_cvHBtsMV1_70E_u-aDqFodvye8v9dcrB_QWDA.original.fullsize.png){: width="80%"}  
+![img](/assets/images/mathpix/xdjhM_cvHBtsMV1_70E_u-aDqFodvye8v9dcrB_QWDA.webp){: width="80%"}  
 
 ## Introduction: Deep Feedforward Neural Networks
 {: #content1}

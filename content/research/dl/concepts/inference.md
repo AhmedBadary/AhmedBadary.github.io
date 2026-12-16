@@ -92,7 +92,7 @@ __Resources:__{: style="color: red"}
             E.g. __Sparse Coding__  
 
     <button>Interactions in Graphical Models</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/1GkbyQub5WitledsQpfv77ARrYUn67NzFhCFy_TMeUc.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/1GkbyQub5WitledsQpfv77ARrYUn67NzFhCFy_TMeUc.webp){: width="100%" hidden=""}  
 
     __Computing the Likelihood of Observed Data:__  
     We usually want to compute the likelihood of the observed data $$p(\boldsymbol{v})$$, equivalently the log-likelihood $$\log p(\boldsymbol{v})$$.  
@@ -288,7 +288,7 @@ __Resources:__{: style="color: red"}
 
     __MAP Inference in Sparse Coding Models:__{: style="color: red"}{: #bodyContents15map_sc}  
     <button>Sparse Coding Discussion</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/xhMTHTt2HOc7OibASJ5OYwn0Dw0ck6ZFGalynC643GQ.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/xhMTHTt2HOc7OibASJ5OYwn0Dw0ck6ZFGalynC643GQ.webp){: width="100%" hidden=""}  
 
     __Summary:__{: style="color: red"}  
     Learning algorithms based on MAP inference enable us to <span>__learn using a *point estimate*__ of $$p(\boldsymbol{h} \vert \boldsymbol{v})$$ rather than inferring the entire distribution</span>{: style="color: goldenrod"}.  
@@ -411,7 +411,7 @@ __Resources:__{: style="color: red"}
     The General Equation tells us the <span>__functional form__ that the _optimal solution_ will take</span>{: style="color: purple"}, whether we arrive there by fixed-point equations or not.  
     <span>This means we can take the functional form from that equation but regard some of the values that appear in it as *__parameters__*, which we can optimize with any optimization algorithm we like.</span>{: style="color: goldenrod"}  
     <button>Example - Application:</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/YFBRwnXeoFZ7iB-yu4PE3Pszt1U5A8BGnc5ZhATfijg.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/YFBRwnXeoFZ7iB-yu4PE3Pszt1U5A8BGnc5ZhATfijg.webp){: width="100%" hidden=""}  
 
     For examples of real applications of variational learning with continuous variables in the context of deep learning, see _Goodfellow et al. (2013d)_.  
     <br>
@@ -472,7 +472,7 @@ __Resources:__{: style="color: red"}
 
     __Relation to Biological Dreaming:__  
     <button>Discussion</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/gAcJcN1TtW7H23J0TssVMLYjOufszOjoEigvRExEVeo.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/gAcJcN1TtW7H23J0TssVMLYjOufszOjoEigvRExEVeo.webp){: width="100%" hidden=""}  
 
 
     __Generative Modeling - Application:__{: style="color: red"}  

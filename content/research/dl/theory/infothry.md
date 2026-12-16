@@ -23,7 +23,7 @@ prevLink: /work_files/research/dl/theory.html
 [Information Theory | Statistics for Deep Learning (Blog)](https://medium.com/machine-learning-bootcamp/demystifying-information-theory-e21f3af09455)  
 
 
-![img](https://cdn.mathpix.com/snip/images/TNzZfbJuHJsESt3Ds0LpsEBVdRsi56VBP8RK7r54Vc0.original.fullsize.png){: width="80%"}  
+![img](/assets/images/mathpix/TNzZfbJuHJsESt3Ds0LpsEBVdRsi56VBP8RK7r54Vc0.webp){: width="80%"}  
 
 
 ## Information Theory
@@ -65,7 +65,7 @@ prevLink: /work_files/research/dl/theory.html
     Self-information deals only with a single outcome.  
 
     <button>Graph $$\log_2{1/x}$$</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/NQ7sPTwgM1cNWpDRoclXezOYWAE8lttajOy5ofO3UQ4.original.fullsize.png){: width="28%" hidden=""}  
+    ![img](/assets/images/mathpix/NQ7sPTwgM1cNWpDRoclXezOYWAE8lttajOy5ofO3UQ4.webp){: width="28%" hidden=""}  
     <br>
 
 4. **Shannon Entropy:**{: style="color: SteelBlue"}{: .bodyContents1 #bodyContents14}  
@@ -188,7 +188,7 @@ prevLink: /work_files/research/dl/theory.html
         <p>$${\displaystyle {\begin{aligned}\operatorname {I} (X;Y)&{}\equiv \mathrm {H} (X)-\mathrm {H} (X|Y)\\&{}\equiv \mathrm {H} (Y)-\mathrm {H} (Y|X)\\&{}\equiv \mathrm {H} (X)+\mathrm {H} (Y)-\mathrm {H} (X,Y)\\&{}\equiv \mathrm {H} (X,Y)-\mathrm {H} (X|Y)-\mathrm {H} (Y|X)\end{aligned}}}$$</p>  
         where $$\mathrm{H}(X)$$ and $$\mathrm{H}(Y)$$ are the marginal entropies, $$\mathrm{H}(X | Y)$$ and $$\mathrm{H}(Y | X)$$ are the conditional entopries, and $$\mathrm{H}(X, Y)$$ is the joint entropy of $$X$$ and $$Y$$.  
         * Note the _analogy to the **union, difference, and intersection of two sets**_:  
-            ![img](https://cdn.mathpix.com/snip/images/aT2_JfK4TlRP9b5JawVqQigLD7dzxOrFjDIapoSF-F4.original.fullsize.png){: width="35%" .center-image}  
+            ![img](/assets/images/mathpix/aT2_JfK4TlRP9b5JawVqQigLD7dzxOrFjDIapoSF-F4.webp){: width="35%" .center-image}  
     * __Related to KL-div of conditional distribution:__  
         <p>$$\mathrm{I}(X ; Y)=\mathbb{E}_{Y}\left[D_{\mathrm{KL}}\left(p_{X | Y} \| p_{X}\right)\right]$$</p>  
     * [MI (tutorial #1)](https://www.youtube.com/watch?v=U9h1xkNELvY)  
@@ -213,13 +213,13 @@ prevLink: /work_files/research/dl/theory.html
     __Independence assumptions and low-rank matrix approximation (alternative definition):__{: style="color: red"}  
     <button>show analysis</button>{: .showText value="show"  
      onclick="showTextPopHide(event);"}
-     ![img](https://cdn.mathpix.com/snip/images/jzmGBSoIKS4x2IrykIaQR3P21Y2z8RS_VmZNKkOfjZQ.original.fullsize.png){: width="100%" hidden=""}  
+     ![img](/assets/images/mathpix/jzmGBSoIKS4x2IrykIaQR3P21Y2z8RS_VmZNKkOfjZQ.webp){: width="100%" hidden=""}  
 
 
     __As a Metric (relation to Jaccard distance):__{: style="color: red"}  
     <button>show analysis</button>{: .showText value="show"  
      onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/dOB7qr575sMswJ1MPEbHmFvlqvJp8ncf9ulYlR4aKDY.original.fullsize.png){: width="100%" hidden=""}
+    ![img](/assets/images/mathpix/dOB7qr575sMswJ1MPEbHmFvlqvJp8ncf9ulYlR4aKDY.webp){: width="100%" hidden=""}
     <br>
 
 

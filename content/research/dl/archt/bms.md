@@ -95,7 +95,7 @@ __Resources:__{: style="color: red"}
     They are also able to <span>represent and solve (difficult) combinatoric problems</span>{: style="color: goldenrod"}.  
 
     __Structure:__{: style="color: red"}  
-    ![img](https://cdn.mathpix.com/snip/images/GcOUC--gwjuIgl1bAzFcW77LqLOD3siTNaol-pbyhV8.original.fullsize.png){: width="20%"}
+    ![img](/assets/images/mathpix/GcOUC--gwjuIgl1bAzFcW77LqLOD3siTNaol-pbyhV8.webp){: width="20%"}
     {: #lst-p}
     * __Input__:  
         BMs are defined over a $$d$$-dimensional __binary random vector__ $$\mathrm{x} \in\{0,1\}^{d}$$.  

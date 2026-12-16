@@ -39,7 +39,7 @@ prevLink: /work_files/research/ml.html
 
 33. **Choosing $$k$$:**{: style="color: SteelBlue"}{: .bodyContents1 #bodyContents133}  
     Nearest neighbors can produce very complex decision functions, and its behavior is highly dependent on the choice of $$k$$:  
-    ![img](https://cdn.mathpix.com/snip/images/vPHUZyVTNj4bOgDpPeCA-_KUR6QvlArX_yCy0FVeeNY.original.fullsize.png){: width="50%" .center-image}  
+    ![img](/assets/images/mathpix/vPHUZyVTNj4bOgDpPeCA-_KUR6QvlArX_yCy0FVeeNY.webp){: width="50%" .center-image}  
 
     Choosing $$k = 1$$, we achieve an _optimal training error_ of $$0$$ because each training point will classify as itself, thus achieving $$100\%$$ accuracy on itself.  
     However, $$k = 1$$ __overfits__ to the training data, and is a terrible choice in the context of the bias-variance tradeoff.  
@@ -50,7 +50,7 @@ prevLink: /work_files/research/ml.html
 
     In general, <span>we select $$k$$ using __cross-validation__</span>{: style="color: goldenrod"}.  
 
-    ![img](https://cdn.mathpix.com/snip/images/XaIAJQLphKue6B56LLdXoXM1UMsgVyKlXKkVeW1kjB0.original.fullsize.png){: width="50%" .center-image}  
+    ![img](/assets/images/mathpix/XaIAJQLphKue6B56LLdXoXM1UMsgVyKlXKkVeW1kjB0.webp){: width="50%" .center-image}  
     :   $$\text{Training and Test Errors as a function of } k \:\:\:\:\:\:\:\:\:\:\:\:$$
     {: style="margin-top: 0; font-size: 72%"}
 
@@ -122,7 +122,7 @@ prevLink: /work_files/research/ml.html
     Thus the __ratio of the volume of the inner ball to that of the outer ball__ is:  
     <p>$$\frac{(r-\epsilon)^{d}}{r^{d}}=\left(1-\frac{\epsilon}{r}\right)^{d} \approx e^{-\epsilon d / r} \underset{d \rightarrow \infty}{\longrightarrow} 0$$</p>  
     Hence as $$d$$ gets large, most of the volume of the outer ball is concentrated in the annular region $$\{x : r-\epsilon < x < r\}$$ instead of the inner ball.  
-    ![img](https://cdn.mathpix.com/snip/images/7N0Mv-hf0RhjKeHDEzLJuQuEtI156Jq8JjqeaD96PB0.original.fullsize.png){: width="70%" .center-image}  
+    ![img](/assets/images/mathpix/7N0Mv-hf0RhjKeHDEzLJuQuEtI156Jq8JjqeaD96PB0.webp){: width="70%" .center-image}  
 
 
     __Concentration of Measure:__  
@@ -136,7 +136,7 @@ prevLink: /work_files/research/ml.html
     Thus in the limit, the __squared radius is concentrated about its mean__{: style="color: goldenrod"}.  
 
     <button>Proof.</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/2sljiV63a9o4RE6sUbYN4yAl8yV0rgz0DCx15z1yTBM.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/2sljiV63a9o4RE6sUbYN4yAl8yV0rgz0DCx15z1yTBM.webp){: width="100%" hidden=""}  
 
     Thus a <span>random Gaussian will lie within a thin annular region away from the origin in high dimensions with high probability</span>{: style="color: goldenrod"}, even though _the mode of the Gaussian bell curve is at the origin_. This illustrates the phenomenon in _high dimensions_ where *__random data is spread very far apart__*.  
 

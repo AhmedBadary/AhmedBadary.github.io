@@ -40,7 +40,7 @@ __Invariance vs Disentangling:__{: style="color: red"}
     So, in particular, the kind of complex dependencies that we see in them, say, the pixel space will become easy to model maybe with linear models or factorize models in that space.  
 
 * __Latent Variables and Abstract Representations__{: style="color: red"}  
-    ![img](https://cdn.mathpix.com/snip/images/U0kEzjna1M_8C9ghlUyWNx7gHhJ0MsSdTljBuGio8uA.original.fullsize.png){: width="60%"}  
+    ![img](/assets/images/mathpix/U0kEzjna1M_8C9ghlUyWNx7gHhJ0MsSdTljBuGio8uA.webp){: width="60%"}  
     * __Encoder/decoder view__: maps between low $$\&$$ high-levels  
     * __Encoder does inference__: interpret the data at the abstract level 
     * __Decoder can generate new configurations__  
@@ -48,13 +48,13 @@ __Invariance vs Disentangling:__{: style="color: red"}
         Go from a _"spaghetti"_ of manifolds to, flat and separate manifolds.  
         * A big goal is: transform the _"curved"_ (data) manifold, into a *__flat__* manifold.  
             <button>Illustration</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/5Vkr6YgW9bq1o0ZSp1nEGuD5U7iUDtyJFEIa5PLLHuQ.original.fullsize.png){: width="60%" hidden=""}  
+            ![img](/assets/images/mathpix/5Vkr6YgW9bq1o0ZSp1nEGuD5U7iUDtyJFEIa5PLLHuQ.webp){: width="60%" hidden=""}  
         * __Checking that a manifold is *flat*__:  
             Simple Idea: Interpolate between two points on the manifold (average), if the middle point comes from the data distribution (e.g. image), then it is flat.  
             * Interpolating in h-space should give you e.g. either one image or the other, but not a blend (preserve identity).
             * Interpolating in X-space will give you e.g. a combination of the two images.  
             * <button>Illustration: from paper</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-                ![img](https://cdn.mathpix.com/snip/images/N0G8rIK-_pHhko9zKNfALbaaBQj6oLQkJf9F1XsH4V8.original.fullsize.png){: width="100%" hidden=""}  
+                ![img](/assets/images/mathpix/N0G8rIK-_pHhko9zKNfALbaaBQj6oLQkJf9F1XsH4V8.webp){: width="100%" hidden=""}  
     * Marginal independence in h-space
 
 

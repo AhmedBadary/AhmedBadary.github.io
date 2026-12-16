@@ -967,7 +967,7 @@ onclick="showText_withParent_PopHide(event);"}
             <p>$${\displaystyle {\begin{aligned}\operatorname {I} (X;Y)&{}\equiv \mathrm {H} (X)-\mathrm {H} (X|Y)\\&{}\equiv \mathrm {H} (Y)-\mathrm {H} (Y|X)\\&{}\equiv \mathrm {H} (X)+\mathrm {H} (Y)-\mathrm {H} (X,Y)\\&{}\equiv \mathrm {H} (X,Y)-\mathrm {H} (X|Y)-\mathrm {H} (Y|X)\end{aligned}}}$$</p>  
             where $$\mathrm{H}(X)$$ and $$\mathrm{H}(Y)$$ are the marginal entropies, $$\mathrm{H}(X | Y)$$ and $$\mathrm{H}(Y | X)$$ are the conditional entopries, and $$\mathrm{H}(X, Y)$$ is the joint entropy of $$X$$ and $$Y$$.  
             * Note the _analogy to the **union, difference, and intersection of two sets**_:  
-                ![img](https://cdn.mathpix.com/snip/images/aT2_JfK4TlRP9b5JawVqQigLD7dzxOrFjDIapoSF-F4.original.fullsize.png){: width="35%" .center-image}  
+                ![img](/assets/images/mathpix/aT2_JfK4TlRP9b5JawVqQigLD7dzxOrFjDIapoSF-F4.webp){: width="35%" .center-image}  
         * __Related to KL-div of conditional distribution:__  
             <p>$$\mathrm{I}(X ; Y)=\mathbb{E}_{Y}\left[D_{\mathrm{KL}}\left(p_{X | Y} \| p_{X}\right)\right]$$</p>  
     1. __Applications:__{: style="color: blue"}  
@@ -1082,7 +1082,7 @@ onclick="showText_withParent_PopHide(event);"}
     1. __Collinearity__ occurs when two predictor variables (e.g., $$x_1$$ and $$x_2$$) in a multiple regression have some correlation.  
     1. __Multicollinearity__ occurs when more than two predictor variables (e.g., $$x_1, x_2, \text{ and } x_3$$) are inter-correlated.  
 1. __What is data normalization and why do we need it?__{: style="color: red"}  
-    ![img](https://cdn.mathpix.com/snip/images/8aNuJetgTgCtv4pvqaI0dr96pDyUmfuX_d1aLK1lmaw.original.fullsize.png){: width="80%"}  
+    ![img](/assets/images/mathpix/8aNuJetgTgCtv4pvqaI0dr96pDyUmfuX_d1aLK1lmaw.webp){: width="80%"}  
 {: hidden=""}
 
 ***

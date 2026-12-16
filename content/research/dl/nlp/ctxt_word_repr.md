@@ -64,7 +64,7 @@ __Summary of Progress:__{: style="color: red"}
     {: #lst-p}
     * In a NLM, LSTM layers are trained to predict the next word, producing hidden/state vectors, that are basically __context-specific__ word representations, at each position  
         <button>LSTM Representations</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/wWkGdRomPB3JlxbnRWCNrAX8nfHerQyAymnxmTU6--Q.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/wWkGdRomPB3JlxbnRWCNrAX8nfHerQyAymnxmTU6--Q.webp){: width="100%" hidden=""}  
     <br>  
 
 2. **TagLM (Peters et al. 2017) — Pre-Elmo:**{: style="color: SteelBlue"}{: .bodyContents1 #bodyContents12}  
@@ -90,7 +90,7 @@ __Summary of Progress:__{: style="color: red"}
     <button>Tag LM Detailed</button>{: .showText value="show" onclick="showTextPopHide(event);"}
     ![img](/main_files/dl/nlp/ctxt_word_repr/3.png){: width="100%" hidden=""}  
     <button>TagLM step-by-step Overview</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/LZid2lHBZj9P1EQAOhHzDYxk6o_I0kh-gtfIBDbI6Rg.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/LZid2lHBZj9P1EQAOhHzDYxk6o_I0kh-gtfIBDbI6Rg.webp){: width="100%" hidden=""}  
     <br>
 
 3. **Cove - Pre-Elmo:**{: style="color: SteelBlue"}{: .bodyContents1 #bodyContents13}  
@@ -295,7 +295,7 @@ __Notes:__{: style="color: red"}
                 Attention is Cheap only if _length_ $$<<$$ _dim_.  
                 Length for images is $$32\times 32\times 3 = 3072$$:   
                 <button>Diagram</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-                ![img](https://cdn.mathpix.com/snip/images/zvEcczfCg3TLiJ76y0QohmJNP2V-OxYsYFCQTaHBy40.original.fullsize.png){: width="100%" hidden=""}  
+                ![img](/assets/images/mathpix/zvEcczfCg3TLiJ76y0QohmJNP2V-OxYsYFCQTaHBy40.webp){: width="100%" hidden=""}  
             * __Solution - Combining Locality with Self-Attention__:  
                 Restrict the attention windows to be local neighborhoods.  
                 Good assumption for images because of spatial locality.  

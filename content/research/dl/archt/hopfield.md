@@ -202,7 +202,7 @@ prevLink: /work_files/research/dl.html
     Hopfield nets have a scalar value associated with each state of the network, referred to as the __"energy", $$E$$,__ of the network, where:  
     <p>$$E=-\frac{1}{2} \sum_{i, j} w_{i j} s_{i} s_{j}+\sum_{i} \theta_{i} s_{i}$$</p>  
     <button>Energy Landscape of Hopfield Net</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/VgVFJGoT4ogbRvkb1SO-HbUS6i0M94Xte6gIgcYJUbw.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/VgVFJGoT4ogbRvkb1SO-HbUS6i0M94Xte6gIgcYJUbw.webp){: width="100%" hidden=""}  
     This quantity is called *__"energy"__* because it either decreases or stays the same upon network units being updated.  
     Furthermore, under repeated updating the network will eventually converge to a state which is a local minimum in the energy function.  
     Thus, <span>if a state is a __*local minimum* in the energy function__ it is a __*stable state* for the network__</span>{: style="color: purple"}.  
@@ -318,7 +318,7 @@ prevLink: /work_files/research/dl.html
     {: #lst-p}
     * Each time we memorize a configuration, we hope to create a new energy minimum.  
     * The problem is if <span>two nearby minima *__merge__* to create a minimum at an intermediate location</span>{: style="color: purple"}[^1]:  
-        ![img](https://cdn.mathpix.com/snip/images/UL_iey6sV1ZUu36LhhJrMDAivSzfUaZMyuxNMc2Y8BE.original.fullsize.png){: width="60%"}  
+        ![img](/assets/images/mathpix/UL_iey6sV1ZUu36LhhJrMDAivSzfUaZMyuxNMc2Y8BE.webp){: width="60%"}  
         * Then we would get a blend of them rather than individual memories.  
         * The __Merging of Nearby Minima__ limits the capacity of a Hopfield Net.  
 
@@ -332,7 +332,7 @@ prevLink: /work_files/research/dl.html
     * Let the net settle from a random initial state and then do __Unlearning__.  
         Whatever binary state it settles to, apply the opposite of the storage rule.  
         Starting from _red_ merged minimum, doing unlearning will produce the two separate minima:  
-        ![img](https://cdn.mathpix.com/snip/images/PNO7sSTFKv3MGDiAE5jxf3nTr4h7CBCNGS2rtI3erxA.original.fullsize.png){: width="40%"}  
+        ![img](/assets/images/mathpix/PNO7sSTFKv3MGDiAE5jxf3nTr4h7CBCNGS2rtI3erxA.webp){: width="40%"}  
     * This will get rid of deep, spurious minima and increase memory capacity.    
     * The strategy was shown to work but with no good analysis.  
 
@@ -393,7 +393,7 @@ prevLink: /work_files/research/dl.html
     * The __interpretation__ is represented by the _states_ of the _hidden units_.  
     * The __Quality__ of the interpretations is represented by the (negative) _Energy_ function.  
 
-    ![img](https://cdn.mathpix.com/snip/images/xkAmrsy0dyoXGJBvHVi4d1LDQKlWdZ3K_bP41Qvc7LI.original.fullsize.png){: width="40%"}  
+    ![img](/assets/images/mathpix/xkAmrsy0dyoXGJBvHVi4d1LDQKlWdZ3K_bP41Qvc7LI.webp){: width="40%"}  
 
     [__Example - Interpreting a Line Drawing__](https://www.youtube.com/watch?v=vVEju0zMCaA&list=PLoRl3Ht4JOcdU872GhiYWf6jwrk_SNhz9&index=52)  
 
@@ -422,7 +422,7 @@ prevLink: /work_files/research/dl.html
     The temperature in a physical system (or a simulated system with an Energy Function) affects the transition probabilities.  
     {: #lst-p}
     * __High Temperature System__:  
-        ![img](https://cdn.mathpix.com/snip/images/X1dg3rSIy6tVYNCyni5L1yVBoghnLIg88MFCCixV3Gc.original.fullsize.png){: width="60%"}  
+        ![img](/assets/images/mathpix/X1dg3rSIy6tVYNCyni5L1yVBoghnLIg88MFCCixV3Gc.webp){: width="60%"}  
         * The __probability of *crossing barriers*__ is <span>high</span>{: style="color: purple"}.  
             I.E. The __probability__ of going *__uphill__* from $$B$$ to $$A$$ is lower than the probability of going *__downhill__* from $$A$$ to $$B$$; but not much lower.  
             * In effect, the temperature _flattens the energy landscape_.    
@@ -431,7 +431,7 @@ prevLink: /work_files/research/dl.html
             * It is easy to cross barriers  
             * It is hard to stay in a deep minimum once you've got there  
     * __Low Temperature System__:  
-        ![img](https://cdn.mathpix.com/snip/images/slyGgdTvzQogdm6EhkfEUNolozpN8S9gmbTusznV714.original.fullsize.png){: width="60%"}  
+        ![img](/assets/images/mathpix/slyGgdTvzQogdm6EhkfEUNolozpN8S9gmbTusznV714.webp){: width="60%"}  
         * The __probability of *crossing barriers*__ is <span>much __smaller__</span>{: style="color: purple"}.  
             I.E. The __probability__ of  going *__uphill__* from $$B$$ to $$A$$ is _much_ lower than the probability of going *__downhill__* from $$A$$ to $$B$$.  
         * So, the __Ratio of the Probabilities__ is <span>much __higher__</span>{: style="color: purple"}.  
@@ -528,7 +528,7 @@ __How a Causal Model Generates Data:__{: style="color: red"}
     * First pick the hidden states from their prior distribution.  
         > in causal models, often __independent__ in the prior.  
     * Then pick the visible states from their conditional distribution given the hidden states.  
-    ![img](https://cdn.mathpix.com/snip/images/caikJVJyPI9RUHOvw_XhbndekKG1XMBtELTSeVDFC54.original.fullsize.png){: width="50%"}  
+    ![img](/assets/images/mathpix/caikJVJyPI9RUHOvw_XhbndekKG1XMBtELTSeVDFC54.webp){: width="50%"}  
 * The probability of generating a visible vector, $$\mathrm{v},$$ is computed by summing over all possible hidden states. Each hidden state is an 'explanation" of $$\mathrm{v}$$:  
     <p>$$p(\boldsymbol{v})=\sum_{\boldsymbol{h}} p(\boldsymbol{h}) p(\boldsymbol{v} | \boldsymbol{h})$$</p>  
 
@@ -560,7 +560,7 @@ __How a Boltzmann Machine Generates Data:__{: style="color: red"}
 
     where the _denomenators_ are the __partition function__ $$Z$$.  
     * <button>Example - How Weights define a Distribution</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/FlB10QoVtoitDn8bOQAx4Muo-Myp2aTQAKXFc_BPZEo.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/FlB10QoVtoitDn8bOQAx4Muo-Myp2aTQAKXFc_BPZEo.webp){: width="100%" hidden=""}  
 * __Sampling from the *Model*__:  
     * If there are <span>more than a few hidden units</span>{: style="color: purple"}, we cannot compute the normalizing term (the partition function) because it has *__exponentially__* many terms i.e. __intractable__.  
     * So we use Markov Chain Monte Carlo to get samples from the model starting from a random global configuration:  
@@ -587,7 +587,7 @@ This is Equivalent to maximizing the probability of obtaining exactly $$N$$ trai
 
 __Possible Difficulty in Learning - Global Information:__{: style="color: red"}  
 Consider a chain of units with visible units at the ends:  
-![img](https://cdn.mathpix.com/snip/images/vEznkdbLrzZMR8Tn76VEAv-iymx2azcZtYlDl76vYYQ.original.fullsize.png){: width="60%"}  
+![img](/assets/images/mathpix/vEznkdbLrzZMR8Tn76VEAv-iymx2azcZtYlDl76vYYQ.webp){: width="60%"}  
 If the training set is $$(1,0)$$ and $$(0,1)$$ we want the product of all the weights to be negative.  
 So to know how to change w1 or w5 we must know w3.  
 

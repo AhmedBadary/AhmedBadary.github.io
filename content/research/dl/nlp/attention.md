@@ -34,7 +34,7 @@ prevLink: /work_files/research/dl/nlp.html
 
 
 <button>Empirical advantages of Transformers vs LSTMs</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/beNMTU7r-w9Ej6gq5CUCmqseSNm5xio4zubEIbkeuuc.original.fullsize.png){: width="80%" hidden=""}  
+![img](/assets/images/mathpix/beNMTU7r-w9Ej6gq5CUCmqseSNm5xio4zubEIbkeuuc.webp){: width="80%" hidden=""}  
 
 
 ## Introduction
@@ -102,10 +102,10 @@ prevLink: /work_files/research/dl/nlp.html
         <p>$$a(q,k) = \dfrac{q^Tk}{\sqrt{\vert k \vert}}$$</p>  
 
     <button>Complete (List)</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/uapdC_biDofPElWdzYkFsWVdtGAOnTM720Bo8I5Q9Vg.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/uapdC_biDofPElWdzYkFsWVdtGAOnTM720Bo8I5Q9Vg.webp){: width="100%" hidden=""}  
 
     <button>Aggregation Functions</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/eCbLZeQ926y2I8BGSaDW9NV5_MIQyYy2XKuhT3IwFBY.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/eCbLZeQ926y2I8BGSaDW9NV5_MIQyYy2XKuhT3IwFBY.webp){: width="100%" hidden=""}  
     <br> 
             
                 

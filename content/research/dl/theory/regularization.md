@@ -413,7 +413,7 @@ __Notes:__{: style="color: red"}
 
     __Premise of Early Stopping:__{: style="color: red"}  
     For a model with high representational capacity, after a certain point of time during training, the training error continues to decrease but the validation error begins to increase (overfitting). In such a scenario, a better idea would be to return back to the point where the validation error was the least.  
-    ![img](https://cdn.mathpix.com/snip/images/nP6B2kfVhfI_4XZH9mE7IZUJYysgSD7xJwCHWWI1Zd8.original.fullsize.png){: width="50%" .center-image}  
+    ![img](/assets/images/mathpix/nP6B2kfVhfI_4XZH9mE7IZUJYysgSD7xJwCHWWI1Zd8.webp){: width="50%" .center-image}  
 
 
     __Algorithm:__{: style="color: red"}  
@@ -425,8 +425,8 @@ __Notes:__{: style="color: red"}
 
     __As Regularization:__{: style="color: red"}  
     Early Stopping affects the optimization procedure by restricting it to a small volume of the parameter space, in the neighbourhood of the initial parameter value $$\boldsymbol{\theta}_ {O}$$.  
-    ![img](https://cdn.mathpix.com/snip/images/OV_Sn63r2qP3Ke35-9vIewoMdlOaLcm7OjmDy2k-awc.original.fullsize.png){: width="45%" .center-image}
-    ![img](https://cdn.mathpix.com/snip/images/3GPG44-IDdIae6EJcN4XqM1xU8Tx3igHCBzrqbWFbJ4.original.fullsize.png){: width="48%" .center-image}  
+    ![img](/assets/images/mathpix/OV_Sn63r2qP3Ke35-9vIewoMdlOaLcm7OjmDy2k-awc.webp){: width="45%" .center-image}
+    ![img](/assets/images/mathpix/3GPG44-IDdIae6EJcN4XqM1xU8Tx3igHCBzrqbWFbJ4.webp){: width="48%" .center-image}  
     Let $$\tau$$ be the number of optimization steps taken ($$\tau$$ training iterations) with lr $$\epsilon$$. The product $$\epsilon\tau$$ can be seen as a __measure of effective capacity__{: style="color: goldenrod"}. Assuming the gradient is bounded, restricting both the number of iterations and the learning rate limits the volume of parameter space reachable from $$\boldsymbol{\theta}_ {O}$$; thus, $$\epsilon\tau$$ behaves as the reciprocal of the regularization coefficient for __weight decay__: $$\epsilon\tau \approx \dfrac{1}{\lambda}$$ $$\implies$$    
     The number of training iterations has a role *inversely proportional* to the __weight decay__ coefficient:  
     <p>$$\tau \approx \dfrac{1}{\epsilon\lambda}$$</p>    
@@ -441,8 +441,8 @@ __Notes:__{: style="color: red"}
 
     <button>Derivation</button>{: .showText value="show" onclick="showText_withParent_PopHide(event);"}  
 
-    ![img](https://cdn.mathpix.com/snip/images/huUJWa3v29VPPcKVQ8YFGh87GqYWSGjlHXdJBHLLHKw.original.fullsize.png){: width="100%"}  
-    ![img](https://cdn.mathpix.com/snip/images/PcTAhXy0F88H4S4L9wWe6TWynvWUd2Bqq9nig3sKujQ.original.fullsize.png){: width="100%"}  
+    ![img](/assets/images/mathpix/huUJWa3v29VPPcKVQ8YFGh87GqYWSGjlHXdJBHLLHKw.webp){: width="100%"}  
+    ![img](/assets/images/mathpix/PcTAhXy0F88H4S4L9wWe6TWynvWUd2Bqq9nig3sKujQ.webp){: width="100%"}  
     {: hidden=""}  
 
 
@@ -697,7 +697,7 @@ __Notes:__{: style="color: red"}
 
     __Adversarial Examples:__ are examples that are intentionally constructed by using an optimization procedure to search for an input $$\boldsymbol{x}^{\prime}$$ near a data point $$\boldsymbol{x}$$ such that the model output is very different at $$\boldsymbol{x}^{\prime} .$$ In many cases, $$\boldsymbol{x}^{\prime}$$ can be so similar to $$\boldsymbol{x}$$ that a human observer cannot tell the difference between the original example and the adversarial example, but the network can make highly different predictions.  
     _Szegedy et al. (2014b)_ found that even neural networks that perform at human level accuracy have a nearly $$100\%$$ error rate on __adversarial examples__.  
-    ![img](https://cdn.mathpix.com/snip/images/_TFBraSdZd9ZN5OC9dLMcF4oAZOmY2gY2_hVcnwVM5s.original.fullsize.png){: width="50%"}  
+    ![img](/assets/images/mathpix/_TFBraSdZd9ZN5OC9dLMcF4oAZOmY2gY2_hVcnwVM5s.webp){: width="50%"}  
 
 
     __Application in Regularization:__{: style="color: red"}  
@@ -741,7 +741,7 @@ __Notes:__{: style="color: red"}
     1. Use Autoencoders to learn the manifold structures using Unsupervised Learning.
     1. Use these learned manifolds with tangent prop.  
 
-    ![img](https://cdn.mathpix.com/snip/images/ouitJqqotxhESaIP5V6enbeHG7ELd2Ye7u3GfWW9RPg.original.fullsize.png){: width="65%"}  
+    ![img](/assets/images/mathpix/ouitJqqotxhESaIP5V6enbeHG7ELd2Ye7u3GfWW9RPg.webp){: width="65%"}  
     <br>
 
 

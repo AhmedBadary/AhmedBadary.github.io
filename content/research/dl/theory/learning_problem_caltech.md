@@ -33,7 +33,7 @@ prevLink: /work_files/research/dl/nlp.html
 __Fundamental Problem of Machine Learning: It is *Ill-Posed*:__{: style="color: red"}  
 Learning appears __impossible__: Learning a truly "unknown" function is __impossible__.  
 <button>Show Discussion</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/lgiqZ1ILbIe7TEciHCRsTgXrIfSDdrrpzvT078EloAI.original.fullsize.png){: width="100%" hidden=""}  
+![img](/assets/images/mathpix/lgiqZ1ILbIe7TEciHCRsTgXrIfSDdrrpzvT078EloAI.webp){: width="100%" hidden=""}  
 * __Solution: Work with a Restricted Hypothesis Space:__{: style="color: red"}  
     Either by <span>applying prior knowledge</span>{: style="color: purple"} or by <span>guessing</span>{: style="color: purple"}, we choose a space of hypotheses $$H$$ that is smaller than the space of all possible functions:  
     * simple conjunctive rules, linear functions, multivariate Gaussian joint probability distributions, etc.  
@@ -84,18 +84,18 @@ __A Framework for Hypothesis Spaces:__{: style="color: red"}
     * __Discrete parameters__ must be found by combinatorial search methods  
     * __Continuous parameters__ can be found by numerical search methods  
 * <button>Hypothesis Spaces Diagram</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/VFFJtf0S4AltKowR4d_7VR0v-ztBmt108ogBYAPDa5o.original.fullsize.png){: width="100%" hidden=""}  
+![img](/assets/images/mathpix/VFFJtf0S4AltKowR4d_7VR0v-ztBmt108ogBYAPDa5o.webp){: width="100%" hidden=""}  
     Note: __LTU__ == Linear Threshold Unit.  
 
 
 __A Framework for Learning Algorithms:__{: style="color: red"}  
 {: #lst-p}
 * <button>Show Discussion</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/jww-nPeIv3F0oytJ4PqraBXL49bL30kGCg4JwL1bi70.original.fullsize.png){: width="100%" hidden=""}  
+![img](/assets/images/mathpix/jww-nPeIv3F0oytJ4PqraBXL49bL30kGCg4JwL1bi70.webp){: width="100%" hidden=""}  
 * <button>Show Diagram</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/y1wmxHjLNnaAzMg3rojdoNoid06vpgoVp1NMIlt6-sk.original.fullsize.png){: width="100%" hidden=""}  
+![img](/assets/images/mathpix/y1wmxHjLNnaAzMg3rojdoNoid06vpgoVp1NMIlt6-sk.webp){: width="100%" hidden=""}  
 * <button>Three Components of Learning Algorithms</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/qsm50cMRH8q1Sr5QTJWNWDf4kFrhGIZTZjvjWRlN0aw.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/qsm50cMRH8q1Sr5QTJWNWDf4kFrhGIZTZjvjWRlN0aw.webp){: width="100%" hidden=""}  
 
 
 

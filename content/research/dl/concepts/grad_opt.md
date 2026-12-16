@@ -226,7 +226,7 @@ prevLink: /work_files/research/dl/concepts.html
 5. **Choosing (tuning) the hyperparameters:**{: style="color: SteelBlue"}{: .bodyContents2 #bodyContents25}  
     We can set/tune most hyperparameters by reasoning about their effect on __model capacity__.  
     <button>Effect of HPs on model capacity</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/uEjsgHkxOZlxf4mXE6XnJYqegpjvoQfKG28_A4nG0Fk.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/uEjsgHkxOZlxf4mXE6XnJYqegpjvoQfKG28_A4nG0Fk.webp){: width="100%" hidden=""}  
 
     __Important HPs:__  
     {: #lst-p}
@@ -306,7 +306,7 @@ There are three variants of gradient descent, which differ in the amount of data
 ## Gradient Descent "Optimization"
 {: #content4}
 
-![img](https://cdn.mathpix.com/snip/images/CPfGpiDoF2QyJoFL6LpF-cNWlH9CKUf7yA2trb3mxVE.original.fullsize.png){: width="30%"}  
+![img](/assets/images/mathpix/CPfGpiDoF2QyJoFL6LpF-cNWlH9CKUf7yA2trb3mxVE.webp){: width="30%"}  
 $$\:$$ _Evolutionary Map Of Optimizers_
 
 1. **Challenges in vanilla approaches to gradient descent:**{: style="color: SteelBlue"}{: .bodyContents4 #bodyContents41}  
@@ -332,7 +332,7 @@ $$\:$$ _Evolutionary Map Of Optimizers_
     <p>$$v_{100} = (1-\beta) \theta_{100} + (1-\beta)\beta \theta_{99} + (1-\beta)\beta^{2} \theta_{98} + (1-\beta)\beta^{3} \theta_{97} + (1-\beta)\beta^{4} \theta_{96} + \ldots + (1-\beta)\beta^{100} \theta_{1}$$</p>  
     * It is an element-wise product between the values of $$\theta_i$$ and an __exponentially decaying__ function $$v(i)$$.  
         For _$$ T=100, \beta=0.9$$_:  
-        ![img](https://cdn.mathpix.com/snip/images/e4SvtXH_4R88TdhgIJmfbhSMgTqc4lt5QJOnpi-hBuw.original.fullsize.png){: width="34%"}  
+        ![img](/assets/images/mathpix/e4SvtXH_4R88TdhgIJmfbhSMgTqc4lt5QJOnpi-hBuw.webp){: width="34%"}  
     * The sum of the coefficients of $$\theta_i$$ is equal to $$\approx 1$$   
         > But not exactly $$1$$ which is why __bias correction__ is needed.  
     * It takes about $$(1-\beta)^{\dfrac{1}{\beta}}$$ time-steps for $$v$$ to decay to about a third of its peak value. So, after $$(1-\beta)^{\dfrac{1}{\beta}}$$ steps, the weight decays to about a third of the weight of the current time-step $$\theta$$ value.  
@@ -346,7 +346,7 @@ $$\:$$ _Evolutionary Map Of Optimizers_
 
     __The Problem:__{: style="color: brown"}  
     The estimate of the first value $$\theta_1$$ will not be a good estimate of because it will be multiplied by $$(1-\beta) << 1$$. This will be a much lower estimate especially during the initial phase of the estimate. It will produce the _purple_ curve instead of the _green_ curve:  
-    ![img](https://cdn.mathpix.com/snip/images/_IAbXpX9_bnr1pvchJG3UxN-354OAsrmDoFpFYocI8g.original.fullsize.png){: width="50%"}  
+    ![img](/assets/images/mathpix/_IAbXpX9_bnr1pvchJG3UxN-354OAsrmDoFpFYocI8g.webp){: width="50%"}  
 
     __Bias Correction:__{: style="color: brown"}    
     Replace $$v_t$$ with:  
@@ -366,7 +366,7 @@ $$\:$$ _Evolutionary Map Of Optimizers_
     <p>$$\begin{aligned} v_{t} &=\gamma v_{t-1}+\eta \nabla_{\theta} J(\theta) \\ \theta &=\theta-v_{t} \end{aligned}$$</p>  
     > Note: Some implementations exchange the signs in the equations. The momentum term $$\gamma$$ is usually set to $$0.9$$ or a similar value, and $$v_0 = 0$$.  
 
-    ![img](https://cdn.mathpix.com/snip/images/jnTKkZmZsRZXw_8BNtgUxb7tZEg68sgRCspxVOmTw0I.original.fullsize.png){: width="70%"}  
+    ![img](/assets/images/mathpix/jnTKkZmZsRZXw_8BNtgUxb7tZEg68sgRCspxVOmTw0I.webp){: width="70%"}  
 
     Essentially, when using momentum, we push a ball down a hill. The ball accumulates momentum as it rolls downhill, becoming faster and faster on the way (until it reaches its terminal velocity if there is air resistance, i.e.  $$\gamma < 1$$). The same thing happens to our parameter updates: The momentum term increases for dimensions whose gradients point in the same directions and reduces updates for dimensions whose gradients change directions. As a result, we gain faster convergence and reduced oscillation.  
     In this case we think of the equation as:  
@@ -408,7 +408,7 @@ $$\:$$ _Evolutionary Map Of Optimizers_
     > $$\gamma = 0.9$$,  
 
     While Momentum first computes the current gradient (small blue vector) and then takes a big jump in the direction of the updated accumulated gradient (big blue vector), NAG first makes a big jump in the direction of the previous accumulated gradient (brown vector), measures the gradient and then makes a correction (red vector), which results in the complete NAG update (green vector). This anticipatory update prevents us from going too fast and results in increased responsiveness, which has significantly increased the performance of RNNs on a number of tasks[^7].  
-    ![img](https://cdn.mathpix.com/snip/images/Gf7UUuUreRzopC-75FXkehiXbEkrtVJjiwIDSMBtJzw.original.fullsize.png){: width="40%"}  
+    ![img](/assets/images/mathpix/Gf7UUuUreRzopC-75FXkehiXbEkrtVJjiwIDSMBtJzw.webp){: width="40%"}  
 
     __Notes:__{: style="color: red"}  
     {: #lst-p}
@@ -508,7 +508,7 @@ $$\:$$ _Evolutionary Map Of Optimizers_
     Hinton, actually, thought of RMSprop as a way of extending _Rprop_ to work with __mini-batches__.  
     <button>Why Rprop does not work with mini-batches?</button>{: .showText value="show"
      onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/KxK61epXdFZw6Rqb7mwqXSIDUouk-TWeNdLu3M_wBFU.original.fullsize.png){: width="60%" hidden=""}  
+    ![img](/assets/images/mathpix/KxK61epXdFZw6Rqb7mwqXSIDUouk-TWeNdLu3M_wBFU.webp){: width="60%" hidden=""}  
 
     __Rprop:__ is equivalent to using the gradient but also dividing by the magnitude of the gradient.  
     The problem with mini-batch rprop is that we divide by a different number for each mini-batch.  

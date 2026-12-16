@@ -42,7 +42,7 @@ prevLink: /work_files/research/dl/archits.html
 
 
     <button>Example of Local Independence</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/wnxPRKkVBA88V1k3i4HdWBTtn0NQFBi5gdNkTLcCeFk.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/wnxPRKkVBA88V1k3i4HdWBTtn0NQFBi5gdNkTLcCeFk.webp){: width="100%" hidden=""}  
 
 
     __Methods for inferring Latent Variables:__{: style="color: red"}  
@@ -67,7 +67,7 @@ prevLink: /work_files/research/dl/archits.html
         You *__"hypothesis"__* how the data might have been generated (by LVs).  
         Then, the LVs __generate__ the data/observations.  
         <button>Visualisation with Density (Generative) Models</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/ctljXHCOfIzpttSIOCsFbQxjFmjrEcf4a5Dr9KbWnTI.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/ctljXHCOfIzpttSIOCsFbQxjFmjrEcf4a5Dr9KbWnTI.webp){: width="100%" hidden=""}  
     * [**Latent Variable Models/Gaussian Mixture Models**](https://www.youtube.com/embed/I9dfOMAhsug){: value="show" onclick="iframePopA(event)"}
     <a href="https://www.youtube.com/embed/I9dfOMAhsug"></a>
         <div markdown="1"> </div>    
@@ -117,7 +117,7 @@ prevLink: /work_files/research/dl/archits.html
         where the noise is typically __Gaussian__ and __diagonal__ (independent across dimensions).  
 
     <button>Illustration</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/rrWlVKLy8vrKZTdgB-eLoAFHVMFAc39GG7nXAO80a3Q.original.fullsize.png){: width="100%" hidden=""}<br>
+    ![img](/assets/images/mathpix/rrWlVKLy8vrKZTdgB-eLoAFHVMFAc39GG7nXAO80a3Q.webp){: width="100%" hidden=""}<br>
 
 2. **Factor Analysis:**{: style="color: SteelBlue"}{: .bodyContents2 #bodyContents22}  
     __Probabilistic PCA (principal components analysis)__, __Factor Analysis__ and other __linear factor models__ are special cases of the above equations (1 and 2) and only differ in the choices made for the *__noise distribution__* and the model’s *__prior over latent variables__* $$\boldsymbol{h}$$ before observing $$\boldsymbol{x}$$.  
@@ -183,7 +183,7 @@ prevLink: /work_files/research/dl/archits.html
     Linear factor models including PCA and factor analysis can be interpreted as <span>learning a __manifold__</span>{: style="color: goldenrod"} _(Hinton et al., 1997)_.  
     We can view __PPCA__ as <span>defining a __thin pancake-shaped region of high probability__</span>{: style="color: purple"}—a __Gaussian distribution__ that is very narrow along some axes, just as a pancake is very flat along its vertical axis, but is elongated along other axes, just as a pancake is wide along its horizontal axes.  
     <button>Illustration</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/ayo7yf-CBpBA38gdTlc0sCPWk9gG0PhFSpXzfSOp1HU.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/ayo7yf-CBpBA38gdTlc0sCPWk9gG0PhFSpXzfSOp1HU.webp){: width="100%" hidden=""}  
     __PCA__ can be interpreted as <span>aligning this pancake with a linear manifold in a higher-dimensional space</span>{: style="color: goldenrod"}.  
     This interpretation applies not just to traditional PCA but also to any __linear autoencoder__ that learns matrices $$\boldsymbol{W}$$ and $$\boldsymbol{V}$$ with the goal of making the reconstruction of $$x$$ lie as close to $$x$$ as possible:  
     {: #lst-p}
@@ -295,7 +295,7 @@ prevLink: /work_files/research/dl/archits.html
     {: #lst-p}
     * Sparse coding, like other linear factor models, often produces poor samples.  
         <button>Examples</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/dnnZUyAMmMg__pGi1O1os8yQXGUu0lY3LcpuWtWKTok.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/dnnZUyAMmMg__pGi1O1os8yQXGUu0lY3LcpuWtWKTok.webp){: width="100%" hidden=""}  
     * This happens even when the model is able to reconstruct the data well and provide useful features for a classifier.  
         * The __reason__ is that <span>each individual feature may be learned well</span>{: style="color: purple"}, but the <span>__factorial prior__ on the __hidden code__ results in the model including __*random* subsets__ of __*all*__ of the __features__ in each generated sample</span>{: style="color: goldenrod"}.  
     * __Motivating Deep Models:__{: style="color: red"}  

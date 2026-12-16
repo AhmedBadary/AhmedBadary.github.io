@@ -294,48 +294,48 @@ __Notes:__{: style="color: red"}
 
 * __pictures from lecture__:  
     w2v:  
-    ![img](https://cdn.mathpix.com/snip/images/CnpPio89XcVhh7FJBmhg10S69rz4rVqWNGA15kn-eHY.original.fullsize.png){: width="80%"} 
+    ![img](/assets/images/mathpix/CnpPio89XcVhh7FJBmhg10S69rz4rVqWNGA15kn-eHY.webp){: width="80%"} 
 
     Softmax:  
-    ![img](https://cdn.mathpix.com/snip/images/SWQOg_enivGhPERNS2C6CUQIKcI-hpxPdGPonFNYMF0.original.fullsize.png){: width="80%"}  
+    ![img](/assets/images/mathpix/SWQOg_enivGhPERNS2C6CUQIKcI-hpxPdGPonFNYMF0.webp){: width="80%"}  
 
     Training/Optimization:  
-    ![img](https://cdn.mathpix.com/snip/images/gWFGQZmJrCZo7DEtMg-hm1nTpT9j7HrQzvfmoPGhv_A.original.fullsize.png){: width="80%"}   
+    ![img](/assets/images/mathpix/gWFGQZmJrCZo7DEtMg-hm1nTpT9j7HrQzvfmoPGhv_A.webp){: width="80%"}   
 
 
     Optimization - GD:  
-    ![img](https://cdn.mathpix.com/snip/images/L7qtJIlEs4StLvX-GJL6PKsUGQQJB4YCgIIxzYwxgfM.original.fullsize.png){: width="80%"}  
+    ![img](/assets/images/mathpix/L7qtJIlEs4StLvX-GJL6PKsUGQQJB4YCgIIxzYwxgfM.webp){: width="80%"}  
 
         GD
-        ![img](https://cdn.mathpix.com/snip/images/L7qtJIlEs4StLvX-GJL6PKsUGQQJB4YCgIIxzYwxgfM.original.fullsize.png){: width="80%"}  
+        ![img](/assets/images/mathpix/L7qtJIlEs4StLvX-GJL6PKsUGQQJB4YCgIIxzYwxgfM.webp){: width="80%"}  
 
         SGD:  
-        ![img](https://cdn.mathpix.com/snip/images/9rpsoP8b_iWjln2LNvVQC15kbtz2UF92hZlFbxlgy_Q.original.fullsize.png){: width="80%"}  
+        ![img](/assets/images/mathpix/9rpsoP8b_iWjln2LNvVQC15kbtz2UF92hZlFbxlgy_Q.webp){: width="80%"}  
 
         <button>SGD</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/8gsRPhIgUpvNtGPSYeQm03D0H_v-9_AzvcvjNp2OHqo.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/8gsRPhIgUpvNtGPSYeQm03D0H_v-9_AzvcvjNp2OHqo.webp){: width="100%" hidden=""}  
 
         <button>SGD</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/_e3VK3CbGswucKUcjKFG9cpxFFBpxatSqasKFFfL6Nc.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/_e3VK3CbGswucKUcjKFG9cpxFFBpxatSqasKFFfL6Nc.webp){: width="100%" hidden=""}  
         Note: rows can be accessed as a _contiguous block in memory_ (so if row is a word, you can access it much more efficiently)  
 
 
 
     <button>W2V Algorithm Family</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/HHe9can9yavDU3eK19CwGh1IpPU8fuVF-GAPYqYiuXU.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/HHe9can9yavDU3eK19CwGh1IpPU8fuVF-GAPYqYiuXU.webp){: width="100%" hidden=""}  
 
     <button>Negative Sampling</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/voYzk_m1ItyxN6fdK4hYBYDxkgdvIQ2wtMbOrzSCv5k.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/voYzk_m1ItyxN6fdK4hYBYDxkgdvIQ2wtMbOrzSCv5k.webp){: width="100%" hidden=""}  
 
     <button>Skip-gram with NS - Paper Notation (maximize $$J$$)</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/xUx8GtdqzfnxTw3ZcE5zTd6H6luC8DjWQt4OQwqTEaU.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/xUx8GtdqzfnxTw3ZcE5zTd6H6luC8DjWQt4OQwqTEaU.webp){: width="100%" hidden=""}  
 
     <button>Skip-gram with NS - Stanford Notation (minimize $$J$$)</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/cvr3_P4m9ZSv8EKN8TzBS5a8NdTWxPxghGRR_1jqHGo.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/cvr3_P4m9ZSv8EKN8TzBS5a8NdTWxPxghGRR_1jqHGo.webp){: width="100%" hidden=""}  
 
     * __Unigram Distribution__: A distribution of words based on how many times each word appeared in a corpus is called unigram distribution.  
         <button>Unigram Distribution and smoothing</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/9KY0Ksh9IjPSh5oJZxuZUo1TRZVxHikZpBX3D6hyqUA.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/9KY0Ksh9IjPSh5oJZxuZUo1TRZVxHikZpBX3D6hyqUA.webp){: width="100%" hidden=""}  
 
     * __Noise Distribution__:   
 

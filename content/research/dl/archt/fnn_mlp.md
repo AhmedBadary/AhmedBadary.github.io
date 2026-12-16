@@ -21,7 +21,7 @@ prevLink: /work_files/research/dl/archits.html
 ***
 ***
 
-![img](https://cdn.mathpix.com/snip/images/ijocrRQow82xG79k_kuSaZuJgOPfpPW4v8SYvbHSXXU.original.fullsize.png){: width="80%"}  
+![img](/assets/images/mathpix/ijocrRQow82xG79k_kuSaZuJgOPfpPW4v8SYvbHSXXU.webp){: width="80%"}  
 
 
 ## FeedForward Neural Network
