@@ -90,12 +90,12 @@ prevLink: /work_files/research/conv_opt.html
     proof. <br />
         Induct on $$x(k) = Ax(k-1) + Bu(k-1)$$,  
         $$ 
-        \begin{align}
+        \begin{aligned}
         &= A\left(\sum_{i=0}^{k-2} A^iBu((k-2)-i)\right) + Bu(k-1) \\
         &= \left(\sum_{i=0}^{k-2} A^{(i+1)}Bu((k-2)-i)\right) + Bu(k-1) \\
         &= \left(\sum_{i=1}^{k-1} A^{i}Bu((k-1)-i)\right) + Bu(k-1), \:\: (\text{shifting the index}) \\
         &= \sum_{i=0}^{k-1} A^iBu((k-1)-i), \:\:\:\:\:\:\:\:\: (Bu(k-1)\text{ is the first element}) \\
-        \end{align}
+        \end{aligned}
         \\
         \:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\: \mathbf{Q.E.D}
         $$ 
@@ -123,14 +123,14 @@ prevLink: /work_files/research/conv_opt.html
     $$\operatorname{tr} (A)$$  
     <p>  
     $${\displaystyle
-    \begin{align}
+    \begin{aligned}
     &= \operatorname{tr}(UDU^T) \:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\: &(A \text{is symmetric}) \\
     &= \operatorname{tr}(U^TUD) \:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\: &(\text{Cyclic property of Trace}) \\
     &= \operatorname{tr}(I_nD) \:\:\:\:\:\:\:\:\:\:\:\:\:\: &(\text{Orthogonality of} U) \\
     &= \operatorname{tr}(D) \\
     &= \sum_{i=1}^{d} \lambda_i \:\:\:\:\:\:\:\:\:\:\:\:\:\: &(\text{def. of Trace}) \\
-    &= \vec{\lambda}^T\cdot\vec{1} \:\:\:\:\:\:\:\:\:\:\:\:\:\: &(\text{where$$ \lambda $$is vec of eigenvalues}) \\
-    \end{align}
+    &= \vec{\lambda}^T\cdot\vec{1} \:\:\:\:\:\:\:\:\:\:\:\:\:\: &(\text{where } \lambda \text{ is vec of eigenvalues}) \\
+    \end{aligned}
     }
     $$  
     </p>
@@ -138,7 +138,7 @@ prevLink: /work_files/research/conv_opt.html
     <p>  
     $$
     {\displaystyle
-    \begin{align}
+    \begin{aligned}
     &= {\sqrt {\sum _{i=1}^{m}\sum _{j=1}^{n}|a_{ij}|^{2}}} \:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\: &(\text{def.}) \\
     &= {\sqrt{\langle A, B \rangle}} \:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\:\: &(\text{Scalar product}) \\
     &= {\sqrt{\operatorname{tr}(A^TA)}} \:\:\:\:\:\:\:\:\:\:\:\:\:\: &(\text{Sum of the diagonal entries}) \\
@@ -149,7 +149,7 @@ prevLink: /work_files/research/conv_opt.html
     &= {\sqrt{\operatorname{tr}(\Lambda^2)}} \:\:\:\:\:\:\:\:\:\:\:\:\:\: &(\text{from the first part}) \\
     &= {\sqrt {\sum _{i=1}^{n} \lambda_{i}^{2}(A)}} \\
     &= {\sqrt {\vec{\lambda}*\vec{\lambda}\cdot\vec{1}}} \:\:\:\:\:\:\:\:\:\:\:\:\:\: &(\text{element-wise product}) \\
-    \end{align}
+    \end{aligned}
     }
     $$  
     </p>

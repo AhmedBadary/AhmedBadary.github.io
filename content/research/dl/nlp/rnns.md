@@ -182,7 +182,7 @@ prevLink: /work_files/research/dl/nlp.html
     * __Factorize the output vocabulary__: the idea is to decompose the (one big) softmax into a series of softmaxes (2 in this case). We map words to a set of classes, then we, first, predict which class the word is in, and then we predict the right word from the words in that class.  
         One level factorization works well (Brown clustering is a good choice, frequency binning is not):  
         <p>$$p\left(w_{n} | \hat{p}_{n}^{\text { class }}, \hat{p}_{n}^{\text { word }}\right)=p\left(\operatorname{class}\left(w_{n}\right) | \hat{p}_{n}^{\text { class }}\right) \times p\left(w_{n} | \operatorname{class}\left(w_{n}\right), \hat{p}_ {n}^{\text { word }}\right)$$</p>  
-        where the function $$\text{ class}(\cdot)$$ maps each word to one class. Assuming balanced classes, this gives a quadratic, $$\root{V}$$ speedup.  
+        where the function $$\text{ class}(\cdot)$$ maps each word to one class. Assuming balanced classes, this gives a quadratic, $$\sqrt{V}$$ speedup.  
         * [**Binary Tree Factorization for $$\log{V} Speedup**](https://www.youtube.com/embed/eDUaRvMDs-s?start=2818){: value="show" onclick="iframePopA(event)"}
         <a href="https://www.youtube.com/embed/eDUaRvMDs-s?start=2818"></a>
             <div markdown="1"> </div>   
