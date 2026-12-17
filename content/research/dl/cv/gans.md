@@ -2,6 +2,7 @@
 layout: NotesPage
 title: Generative Adversarial Networks
 permalink: /work_files/research/dl/archits/gans
+redirect_from: /work_files/research/dl/gans
 prevLink: /work_files/research/dl/cv.html
 ---
 
@@ -141,7 +142,7 @@ __Notes:__{: style="color: red"}
     * [Do GANs actually do distribution learning? (3) (Blog+Paper!)](http://www.offconvex.org/2017/07/06/GANs3/)  
     * [Generative Adversarial Networks (2), Some Open Questions (Blog+Paper)](http://www.offconvex.org/2017/03/15/GANs/)  
     * [Generalization and Equilibrium in Generative Adversarial Networks (1) (Blog+Papers)](http://www.offconvex.org/2017/03/30/GANs2/)  
-    * [GANs are Broken in More than One Way: The Numerics of GANs (Blog!)](inference.vc/my-notes-on-the-numerics-of-gans/)  
+    * [GANs are Broken in More than One Way: The Numerics of GANs (Blog!)](https://www.inference.vc/my-notes-on-the-numerics-of-gans/)  
 * __Cool GAN papers__:  
     Cycle-GAN, BigGAN, PGGAN, WGAN-GP, StyleGAN, SGAN, 
 * [GAN discussion usefulness and applications (twitter)](https://twitter.com/fhuszar/status/1046469743480373248)  

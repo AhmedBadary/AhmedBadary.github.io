@@ -2,6 +2,7 @@
 layout: NotesPage
 title: Variational Auto-Encoders
 permalink: /work_files/research/dl/archits/vae
+redirect_from: /work_files/research/dl/vae
 prevLink: /work_files/research/dl/cv.html
 ---
 

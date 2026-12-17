@@ -2,6 +2,7 @@
 layout: NotesPage
 title: Regularization
 permalink: /work_files/research/dl/theory/regularization
+redirect_from: /work_files/research/dl/theory/dl_book_regularization
 prevLink: /work_files/research/dl/theory.html
 ---
 

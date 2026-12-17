@@ -2,6 +2,7 @@
 layout: NotesPage
 title: PGMs <br /> Probabilistic Graphical Models
 permalink: /work_files/research/dl/archits/pgm
+redirect_from: /work_files/research/dl/nlp/pgm
 prevLink: /work_files/research/dl/nlp.html
 ---
 

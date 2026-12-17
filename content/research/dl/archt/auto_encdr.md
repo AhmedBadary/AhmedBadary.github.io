@@ -2,6 +2,7 @@
 layout: NotesPage
 title: Auto-Encoders
 permalink: /work_files/research/dl/archits/aencdrs
+redirect_from: /work_files/research/dl/aencdrs
 prevLink: /work_files/research/dl.html
 ---
 

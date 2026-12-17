@@ -27,7 +27,32 @@
   <h2 class="project-tagline">{{ page.tagline }}</h2>
   <a href="/#" class="btn">Home</a>
   <a href="/work" class="btn">Work-Space</a>
-  <a href= {{ page.prevLink }} class="btn">Previous</a>
+  {%- comment -%}
+    "Previous" goes up to the note's section page (prevLink). Several of those
+    pages no longer exist, so the button only appears when its target does.
+  {%- endcomment -%}
+  {%- assign prev = page.prevLink | default: "" | strip -%}
+  {%- assign prev_ok = false -%}
+  {%- if prev == "/" or prev == "/#" -%}
+    {%- assign prev_ok = true -%}
+  {%- elsif prev != "" -%}
+    {%- assign prev_bare = prev | split: "#" | first | replace: ".html", "" -%}
+    {%- assign prev_last = prev_bare | slice: -1 -%}
+    {%- if prev_last == "/" -%}
+      {%- assign prev_slash = prev_bare -%}
+      {%- assign n = prev_bare.size | minus: 1 -%}
+      {%- assign prev_bare = prev_bare | slice: 0, n -%}
+    {%- else -%}
+      {%- assign prev_slash = prev_bare | append: "/" -%}
+    {%- endif -%}
+    {%- assign prev_html = prev_bare | append: ".html" -%}
+    {%- assign hits_a = site.pages | where: "url", prev_bare -%}
+    {%- assign hits_b = site.pages | where: "url", prev_slash -%}
+    {%- assign hits_c = site.pages | where: "url", prev_html -%}
+    {%- assign hit_count = hits_a.size | plus: hits_b.size | plus: hits_c.size -%}
+    {%- if hit_count > 0 -%}{%- assign prev_ok = true -%}{%- endif -%}
+  {%- endif %}
+  {% if prev_ok %}<a href="{{ prev }}" class="btn">Previous</a>{% endif %}
 </section>
 
 <!-- <div>
