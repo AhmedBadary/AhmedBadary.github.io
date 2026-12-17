@@ -40,7 +40,7 @@ __Resources:__{: style="color: red"}
 {: #content1}
 
 <button>Taxonomy of Graphical Models</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](/assets/images/mathpix/_wohJaHgQzjzawD16m9vaHl-7jvkyn4IcpBHGDltoKc.webp){: width="100%" hidden=""}  
+![img](/assets/images/mathpix/mp_wohJaHgQzjzawD16m9vaHl-7jvkyn4IcpBHGDltoKc.webp){: width="100%" hidden=""}  
 
 
 0. **Motivation:**{: style="color: SteelBlue"}{: .bodyContents1 #bodyContents10}  

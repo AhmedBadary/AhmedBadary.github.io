@@ -225,7 +225,7 @@ prevLink: /work_files/research/dl/nlp.html
         ![img](/assets/images/mathpix/7d1c_Jc99wme2hsbF5ZWTRQb9W-uxU3un8jJ_CNRDUY.webp){: width="100%" hidden=""}  
 
         <button>Breaks second rule</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](/assets/images/mathpix/_P-t1J52sWH0fgXer96UEQ77TyCA8vIuDU5OsUhnZGs.webp){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/mp_P-t1J52sWH0fgXer96UEQ77TyCA8vIuDU5OsUhnZGs.webp){: width="100%" hidden=""}  
 
         <button>Breaks first rule but only on diagonal lines</button>{: .showText value="show" onclick="showTextPopHide(event);"}
         ![img](/assets/images/mathpix/btfvED_Np-hxPIysD2KKYi7suvwZLlRJtBzGxqAmDVc.webp){: width="100%" hidden=""}  

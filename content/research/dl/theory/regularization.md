@@ -697,7 +697,7 @@ __Notes:__{: style="color: red"}
 
     __Adversarial Examples:__ are examples that are intentionally constructed by using an optimization procedure to search for an input $$\boldsymbol{x}^{\prime}$$ near a data point $$\boldsymbol{x}$$ such that the model output is very different at $$\boldsymbol{x}^{\prime} .$$ In many cases, $$\boldsymbol{x}^{\prime}$$ can be so similar to $$\boldsymbol{x}$$ that a human observer cannot tell the difference between the original example and the adversarial example, but the network can make highly different predictions.  
     _Szegedy et al. (2014b)_ found that even neural networks that perform at human level accuracy have a nearly $$100\%$$ error rate on __adversarial examples__.  
-    ![img](/assets/images/mathpix/_TFBraSdZd9ZN5OC9dLMcF4oAZOmY2gY2_hVcnwVM5s.webp){: width="50%"}  
+    ![img](/assets/images/mathpix/mp_TFBraSdZd9ZN5OC9dLMcF4oAZOmY2gY2_hVcnwVM5s.webp){: width="50%"}  
 
 
     __Application in Regularization:__{: style="color: red"}  

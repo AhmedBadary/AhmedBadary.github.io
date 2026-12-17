@@ -257,7 +257,7 @@ prevLink: /work_files/research/dl/concepts.html
 
     __Mixing Evaluation:__  
     <button>Discussion</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](/assets/images/mathpix/_cahz7TXWFoCdoaiMM2HIkj1xdkm-xzvhcWJXQ7woNs.webp){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/mp_cahz7TXWFoCdoaiMM2HIkj1xdkm-xzvhcWJXQ7woNs.webp){: width="100%" hidden=""}  
 
     __Sample Evaluation:__  
     <button>Discussion</button>{: .showText value="show" onclick="showTextPopHide(event);"}

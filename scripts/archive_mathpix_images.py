@@ -38,7 +38,10 @@ SKIP_PREFIXES = ("_site/", "vendor/", ".mathpix-cache/", "scripts/")
 
 
 def image_id(url):
-    return url.rsplit("/", 1)[1].split(".", 1)[0]
+    snip = url.rsplit("/", 1)[1].split(".", 1)[0]
+    # Jekyll never publishes files whose names start with "_" or ".", so
+    # those snips get a prefix to keep them visible on the site.
+    return "mp" + snip if snip[0] in "_." else snip
 
 
 def tracked_text_files():

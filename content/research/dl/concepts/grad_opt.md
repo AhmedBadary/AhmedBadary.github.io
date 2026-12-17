@@ -346,7 +346,7 @@ $$\:$$ _Evolutionary Map Of Optimizers_
 
     __The Problem:__{: style="color: brown"}  
     The estimate of the first value $$\theta_1$$ will not be a good estimate of because it will be multiplied by $$(1-\beta) << 1$$. This will be a much lower estimate especially during the initial phase of the estimate. It will produce the _purple_ curve instead of the _green_ curve:  
-    ![img](/assets/images/mathpix/_IAbXpX9_bnr1pvchJG3UxN-354OAsrmDoFpFYocI8g.webp){: width="50%"}  
+    ![img](/assets/images/mathpix/mp_IAbXpX9_bnr1pvchJG3UxN-354OAsrmDoFpFYocI8g.webp){: width="50%"}  
 
     __Bias Correction:__{: style="color: brown"}    
     Replace $$v_t$$ with:  

@@ -316,7 +316,7 @@ __Notes:__{: style="color: red"}
         ![img](/assets/images/mathpix/8gsRPhIgUpvNtGPSYeQm03D0H_v-9_AzvcvjNp2OHqo.webp){: width="100%" hidden=""}  
 
         <button>SGD</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](/assets/images/mathpix/_e3VK3CbGswucKUcjKFG9cpxFFBpxatSqasKFFfL6Nc.webp){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/mp_e3VK3CbGswucKUcjKFG9cpxFFBpxatSqasKFFfL6Nc.webp){: width="100%" hidden=""}  
         Note: rows can be accessed as a _contiguous block in memory_ (so if row is a word, you can access it much more efficiently)  
 
 
