@@ -1,0 +1,55 @@
+---
+layout: null
+permalink: /search.json
+sitemap: false
+---
+{%- comment -%}
+  Index for the site search in js/site.js. Built by Liquid, so it works on the
+  standard GitHub Pages build with no plugins.
+
+  Shape: [[page title, url, intro text, [[section id, section title, text], ...]], ...]
+  A section is each **Title:**{: .bodyContentsN #bodyContentsNM} label in a note;
+  its text runs to the next label. The search links straight to #bodyContentsNM.
+
+  This file sits in the site root on purpose: Jekyll renders root pages after
+  the pages in folders, so p.content below is already HTML.
+
+  Leave a page out with `search: false` in its front matter, or list a URL
+  prefix under `search_exclude` in _config.yml.
+{%- endcomment -%}
+{%- assign sep = "" -%}
+[
+{%- for p in site.pages -%}
+  {%- unless p.title -%}{%- continue -%}{%- endunless -%}
+  {%- if p.search == false -%}{%- continue -%}{%- endif -%}
+  {%- unless p.url contains "/" -%}{%- continue -%}{%- endunless -%}
+  {%- assign skip = false -%}
+  {%- for pre in site.search_exclude -%}
+    {%- assign head = p.url | slice: 0, pre.size -%}
+    {%- if head == pre -%}{%- assign skip = true -%}{%- break -%}{%- endif -%}
+  {%- endfor -%}
+  {%- if skip -%}{%- continue -%}{%- endif -%}
+  {%- assign ext = p.url | split: "." | last -%}
+  {%- if ext == "json" or ext == "xml" or ext == "txt" or ext == "css" or ext == "js" -%}{%- continue -%}{%- endif -%}
+  {%- assign title = p.title | replace: "<br />", " — " | replace: "<br/>", " — " | replace: "<br>", " — " | replace: "<br >", " — " | strip_html | normalize_whitespace | strip -%}
+  {%- assign url = p.url | replace: ".html", "" -%}
+  {%- assign chunks = p.content | split: 'id="bodyContents' -%}
+  {%- assign intro = chunks.first | append: ">" | strip_html | normalize_whitespace | truncate: 300 -%}
+  {{ sep }}[{{ title | jsonify }},{{ url | jsonify }},{{ intro | jsonify }},[
+  {%- assign ssep = "" -%}
+  {%- for c in chunks offset: 1 -%}
+    {%- assign sid = c | split: '"' | first -%}
+    {%- assign headhtml = c | split: "</strong>" | first -%}
+    {%- assign firstseg = headhtml | split: ">" | first -%}
+    {%- assign stitle = headhtml | remove_first: firstseg | remove_first: ">" | strip_html | normalize_whitespace | strip -%}
+    {%- assign last = stitle | slice: -1 -%}
+    {%- if last == ":" -%}{%- assign n = stitle.size | minus: 1 -%}{%- assign stitle = stitle | slice: 0, n | strip -%}{%- endif -%}
+    {%- assign rest = c | remove_first: headhtml | append: ">" | strip_html | normalize_whitespace | truncate: 600 -%}
+    {%- if stitle == "" -%}{%- continue -%}{%- endif -%}
+    {{ ssep }}[{{ sid | jsonify }},{{ stitle | jsonify }},{{ rest | jsonify }}]
+    {%- assign ssep = "," -%}
+  {%- endfor -%}
+  ]]
+  {%- assign sep = "," -%}
+{%- endfor -%}
+]
