@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 'Ahmad Badray'
+title: 'Ahmad Badary'
 tagline: 'Main Page'
 ---
 
