@@ -364,6 +364,59 @@
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
 
+  // Homepage: a big search box above the topic cards.
+  if (body.classList.contains('page-home') && mainContent) {
+    var hs = el('button', { type: 'button', 'class': 'home-search' },
+      '<i class="fa fa-search" aria-hidden="true"></i><span>Search every note and section…</span><kbd>/</kbd>');
+    hs.addEventListener('click', openSearch);
+    mainContent.insertBefore(hs, mainContent.firstChild);
+  }
+  // 404: suggest notes that live near the missing address, and offer a
+  // search seeded with the words from it.
+  if (body.classList.contains('page-404')) {
+    var GENERIC = /^(work|files|work_files|research|content|html|dl|index|\d+)$/i;
+    var segs = decodeURIComponent(location.pathname).replace(/\.html$/, '').split('/').filter(Boolean);
+    var words = [];
+    segs.join(' ').split(/[\s_\-.&]+/).forEach(function (w) {
+      w = w.toLowerCase();
+      if (w && !GENERIC.test(w) && words.indexOf(w) < 0) words.push(w);
+    });
+    var b404 = document.querySelector('.search-404');
+    if (b404) b404.addEventListener('click', function () {
+      openSearch();
+      if (!input.value && words.length) { input.value = words.slice(-2).join(' '); loadIndex().then(render); }
+    });
+    var box = document.querySelector('.suggest-404');
+    if (box && segs.length && segs[0] !== '404.html') loadIndex().then(function (idx) {
+      if (!idx) return;
+      var cands = [];
+      idx.forEach(function (r) {
+        if (r.head) return;                       // whole pages only
+        var us = r.url.split('/').filter(Boolean), k = 0, s = 0;
+        while (k < us.length && k < segs.length && us[k] === segs[k]) { if (!GENERIC.test(us[k])) s += 4; k++; }
+        words.forEach(function (w) {
+          if (r.ht.indexOf(w) >= 0) s += 4;
+          else if (r.url.toLowerCase().indexOf(w) >= 0) s += 2;
+        });
+        if (/\bTITLE\b/.test(r.page)) s = 0;      // unfinished stub pages
+        if (s >= 2) cands.push([s, r]);
+      });
+      cands.sort(function (a, b) {
+        return b[0] - a[0] || a[1].url.localeCompare(b[1].url, undefined, { numeric: true });
+      });
+      var ul = box.querySelector('ul');
+      cands.slice(0, 8).forEach(function (c) {
+        var li = el('li');
+        var a = el('a', { href: c[1].url });
+        a.textContent = c[1].page;
+        li.appendChild(a);
+        li.appendChild(el('code', null, escapeHtml(c[1].url)));
+        ul.appendChild(li);
+      });
+      if (ul.children.length) box.hidden = false;
+    });
+  }
+
   var debounce = null;
   input.addEventListener('input', function () { clearTimeout(debounce); debounce = setTimeout(render, 80); });
   input.addEventListener('keydown', function (e) {

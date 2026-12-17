@@ -2,7 +2,10 @@
 <html lang="en-us">
   {% include head.html %}
 
-  <body>
+  {%- assign body_class = "" -%}
+  {%- if page.url == "/" or page.url == "/index.html" -%}{%- assign body_class = "page-home" -%}{%- endif -%}
+  {%- if page.url == "/404.html" -%}{%- assign body_class = "page-404" -%}{%- endif %}
+  <body{% if body_class != "" %} class="{{ body_class }}"{% endif %}>
     {% include page-header.html %}
 
 
