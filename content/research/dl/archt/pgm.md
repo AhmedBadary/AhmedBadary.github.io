@@ -2,6 +2,7 @@
 layout: NotesPage
 title: PGMs <br /> Probabilistic Graphical Models
 permalink: /work_files/research/dl/archits/pgm
+redirect_from: /work_files/research/dl/nlp/pgm
 prevLink: /work_files/research/dl/nlp.html
 ---
 
@@ -40,7 +41,7 @@ __Resources:__{: style="color: red"}
 {: #content1}
 
 <button>Taxonomy of Graphical Models</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/_wohJaHgQzjzawD16m9vaHl-7jvkyn4IcpBHGDltoKc.original.fullsize.png){: width="100%" hidden=""}  
+![img](/assets/images/mathpix/mp_wohJaHgQzjzawD16m9vaHl-7jvkyn4IcpBHGDltoKc.webp){: width="100%" hidden=""}  
 
 
 0. **Motivation:**{: style="color: SteelBlue"}{: .bodyContents1 #bodyContents10}  
@@ -201,7 +202,7 @@ __Resources:__{: style="color: red"}
     * The __acyclicity__ gives an order to the (order-less) chain-rule of conditional probabilities  
     * Think of the conditional distribution for each node as a _description of a noisy "causal" process_  
     * The graph of the BN represents certain independencies directly, but also contains extra independence assumptions that can be "inferred" from the shape of the graph  
-        ![img](https://cdn.mathpix.com/snip/images/kZDOC0zRNk2bHppVoSor5oVJXp1YkcVdem6Sqd77bCE.original.fullsize.png){: width="34%"}  
+        ![img](/assets/images/mathpix/kZDOC0zRNk2bHppVoSor5oVJXp1YkcVdem6Sqd77bCE.webp){: width="34%"}  
     * There could be extra independence relationships in the distribution that are not represented by the BN graph structure but can be read in the CPT. This happens when the structure of the BN is not "optimal" for the assumptions between the variables.  
     <br>
 
@@ -213,13 +214,13 @@ __Resources:__{: style="color: red"}
 
     
     __Causal Chains:__{: style="color: red"}  
-    ![img](https://cdn.mathpix.com/snip/images/C14nDRwzxp3kdGjCGvBCfdT5wQT3-5ejjNUWa6aCElg.original.fullsize.png){: width="34%"}  
+    ![img](/assets/images/mathpix/C14nDRwzxp3kdGjCGvBCfdT5wQT3-5ejjNUWa6aCElg.webp){: width="34%"}  
     A Causal Chain is a configuration of __three nodes__ that expresses the following representation of the joint distribution over $$X$$, $$Y$$ and $$Z$$:  
     <p>$$P(x, y, z)=P(z \vert y) P(y \vert x) P(x)$$</p>  
 
     Let's try to see if we can guarantee independence between $$X$$ and $$Z$$:  
     * __No Observations:__  
-        ![img](https://cdn.mathpix.com/snip/images/vCusDjGbyWit9iVXoCw-ZDdK5JGdx32uk7qsKe0xCAc.original.fullsize.png){: width="38%"}  
+        ![img](/assets/images/mathpix/vCusDjGbyWit9iVXoCw-ZDdK5JGdx32uk7qsKe0xCAc.webp){: width="38%"}  
         $$X$$ and $$Z$$ are __not guaranteed independent__.  
         * __Proof__:  
             By Counterexample:  
@@ -227,7 +228,7 @@ __Resources:__{: style="color: red"}
             $$\text { In this case, } P(z \vert x)=1 \text { if } x=z \text { and } 0 \text { otherwise, so } X \text { and } Z \text { are not independent.}$$  
 
     * __$$Y$$ Observed:__  
-        ![img](https://cdn.mathpix.com/snip/images/W1ji7bFRCqCmTeO_sFPz3BZXnIaY2zRlLtpv1vIKiUw.original.fullsize.png){: width="38%"}  
+        ![img](/assets/images/mathpix/W1ji7bFRCqCmTeO_sFPz3BZXnIaY2zRlLtpv1vIKiUw.webp){: width="38%"}  
         $$X$$ and $$Z$$ are __independent given $$Y$$__. i.e. $$P(X \vert Z, Y)=P(X \vert Y)$$  
         * __Proof:__  
             <p>$$\begin{aligned} P(X \vert Z, y) &=\frac{P(X, Z, y)}{P(Z, y)}=\frac{P(Z \vert y) P(y \vert X) P(X)}{\sum_{x} P(X, y, Z)}=\frac{P(Z \vert y) P(y \vert X) P(X)}{P(Z \vert y) \sum_{x} P(y \vert x) P(x)} \\ &=\frac{P(y \vert X) P(X)}{\sum_{x} P(y \vert x) P(x)}=\frac{P(y \vert X) P(X)}{P(y)}=P(X \vert y) \end{aligned}$$</p>  
@@ -245,11 +246,11 @@ __Resources:__{: style="color: red"}
     __Common Cause:__{: style="color: red"}  
     __Common Cause__ is another configuration for a triple. It expresses the following representation:  
     <p>$$P(x, y, z)=P(x \vert y) P(z \vert y) P(y)$$</p>  
-    ![img](https://cdn.mathpix.com/snip/images/CduaPDNSTAmqr_VCjz80jm0h8KUAPQogTozW5-zxe8s.original.fullsize.png){: width="34%"}  
+    ![img](/assets/images/mathpix/CduaPDNSTAmqr_VCjz80jm0h8KUAPQogTozW5-zxe8s.webp){: width="34%"}  
 
     Let's try to see if we can guarantee independence between $$X$$ and $$Z$$:  
     * __No Observations:__  
-        ![img](https://cdn.mathpix.com/snip/images/5WPHMjwgo5l-on6MzOi4urmfDQixe1crSlo38pSfhDY.original.fullsize.png){: width="38%"}  
+        ![img](/assets/images/mathpix/5WPHMjwgo5l-on6MzOi4urmfDQixe1crSlo38pSfhDY.webp){: width="38%"}  
         $$X$$ and $$Z$$ are __not guaranteed independent__.  
         * __Proof__:  
             By Counterexample:  
@@ -257,7 +258,7 @@ __Resources:__{: style="color: red"}
             \text { Then } P(x \vert z)=1 \text { if } x=z \text { and } 0 \text { otherwise, so } X \text { and } Z \text { are not independent. }  
 
     * __$$Y$$ Observed:__  
-        ![img](https://cdn.mathpix.com/snip/images/Uu8LonpCanIwyab_QKVW_DDx6GR8z7d2fvl1oh5uNtc.original.fullsize.png){: width="38%"}  
+        ![img](/assets/images/mathpix/Uu8LonpCanIwyab_QKVW_DDx6GR8z7d2fvl1oh5uNtc.webp){: width="38%"}  
         $$X$$ and $$Z$$ are __independent given $$Y$$__. i.e. $$P(X \vert Z, Y)=P(X \vert Y)$$  
         * __Proof:__  
             <p>$$P(X \vert Z, y)=\frac{P(X, Z, y)}{P(Z, y)}=\frac{P(X \vert y) P(Z \vert y) P(y)}{P(Z \vert y) P(y)}=P(X \vert y)$$</p>  
@@ -272,15 +273,15 @@ __Resources:__{: style="color: red"}
     __Common Effect:__{: style="color: red"}  
     __Common Effect__ is the last configuration for a triplet. Expressing the representation:  
     <p>$$P(x, y, z)=P(y \vert x, z) P(x) P(z)$$</p>  
-    ![img](https://cdn.mathpix.com/snip/images/bHoFq74CVLvVJNrj13GmsoiVlJrVuskee1qaDPB5ZZc.original.fullsize.png){: width="34%"}  
+    ![img](/assets/images/mathpix/bHoFq74CVLvVJNrj13GmsoiVlJrVuskee1qaDPB5ZZc.webp){: width="34%"}  
 
     Let's try to see if we can guarantee independence between $$X$$ and $$Z$$:  
     * __No Observations:__  
-        ![img](https://cdn.mathpix.com/snip/images/CTuUmWXjwo4kqxrotATNnYossKNqwl6mfjB2H7OPQi8.original.fullsize.png){: width="38%"}  
+        ![img](/assets/images/mathpix/CTuUmWXjwo4kqxrotATNnYossKNqwl6mfjB2H7OPQi8.webp){: width="38%"}  
         $$X$$ and $$Z$$ are, readily, __guaranteed to be independent__: $$X \perp Z$$.  
 
     * __$$Y$$ Observed:__  
-        ![img](https://cdn.mathpix.com/snip/images/wfOTQbsydA4ZTpN0tW0tQtRbfDyNGrokp1xk9nC8JfE.original.fullsize.png){: width="38%"}  
+        ![img](/assets/images/mathpix/wfOTQbsydA4ZTpN0tW0tQtRbfDyNGrokp1xk9nC8JfE.webp){: width="38%"}  
         $$X$$ and $$Z$$ are __not necessarily independent given $$Y$$__. i.e. $$P(X \vert Z, Y)\neq P(X \vert Y)$$  
         * __Proof:__  
             By Counterexample:  
@@ -294,7 +295,7 @@ __Resources:__{: style="color: red"}
     Common Effect can be viewed as __"opposite" to Causal Chains and Common Cause__-$$X$$ and $$Z$$ are guaranteed to be independent if $$Y$$ is not conditioned on. But when conditioned on $$Y, X$$ and $$Z$$ may be dependent depending on the specific probability values for $$P(Y \vert X, Z)$$).  
 
     This same logic applies when conditioning on descendants of $$Y$$ in the graph. If one of $$Y$$ 's descendent nodes is observed, as in Figure $$7, X$$ and $$Z$$ are not guaranteed to be independent.  
-    ![img](https://cdn.mathpix.com/snip/images/UBploFCx8ITyj_Yp20s9iAS_tXmj-0-DmF2neJp2alY.original.fullsize.png){: width="34%"}  
+    ![img](/assets/images/mathpix/UBploFCx8ITyj_Yp20s9iAS_tXmj-0-DmF2neJp2alY.webp){: width="34%"}  
 
     > Observing an effect activates influence between possible causes.  
 
@@ -322,7 +323,7 @@ __Resources:__{: style="color: red"}
     Any path in a graph from $$X$$ to $$Y$$ can be decomposed into a set of 3 consecutive nodes and 2 edges - each of which is called a triple. A triple is active or inactive depending on whether or not the middle node is observed. If all triples in a path are active, then the path is active and $$d$$ -connects $$X$$ to $$Y,$$ meaning $$X$$ is not guaranteed to be conditionally independent of $$Y$$ given the observed nodes. If all paths from $$X$$ to $$Y$$ are inactive, then $$X$$ and $$Y$$ are conditionally independent given the observed nodes.  
 
     __Active Triples:__ We can enumerate all possibilities of active and inactive triples using the three canonical graphs we presented above in Figure 8 and 9.  
-    ![img](https://cdn.mathpix.com/snip/images/-833dBM_DnuIFc9csn1KJYNu-IH-4TntVXDfprkEvTk.original.fullsize.png){: width="80%" .center-image}  
+    ![img](/assets/images/mathpix/-833dBM_DnuIFc9csn1KJYNu-IH-4TntVXDfprkEvTk.webp){: width="80%" .center-image}  
 
     * [**General Case and D-Separation (188)**](https://www.youtube.com/embed/FUnOdyZZAaE?start=2331){: value="show" onclick="iframePopA(event)"}
     <a href="https://www.youtube.com/embed/FUnOdyZZAaE?start=2331"></a>
@@ -332,11 +333,11 @@ __Resources:__{: style="color: red"}
     __Examples:__  
     {: #lst-p}
     * <button>Ex.1</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/vveQfEygnrmDXO3u1dmq5qIg0WFuLlgUwuli1UuWGWE.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/vveQfEygnrmDXO3u1dmq5qIg0WFuLlgUwuli1UuWGWE.webp){: width="100%" hidden=""}  
     * <button>Ex.2</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/6kxQgkDxD1oQVhNBNOdEG9Knv0aVcsL6lbHBOpB-opk.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/6kxQgkDxD1oQVhNBNOdEG9Knv0aVcsL6lbHBOpB-opk.webp){: width="100%" hidden=""}  
     * <button>Ex.3</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/LpfPhSioro_8eMua-mQ6oQ9yFtbmHEnaXhJWaOmXGss.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/LpfPhSioro_8eMua-mQ6oQ9yFtbmHEnaXhJWaOmXGss.webp){: width="100%" hidden=""}  
     * [**Examples (188)**](https://www.youtube.com/embed/FUnOdyZZAaE?start=2840){: value="show" onclick="iframePopA(event)"}
     <a href="https://www.youtube.com/embed/FUnOdyZZAaE?start=2840"></a>
         <div markdown="1"> </div>    
@@ -349,7 +350,7 @@ __Resources:__{: style="color: red"}
 
     __Topology Limits Distributions:__{: style="color: red"}  
     {: #lst-p}
-    ![img](https://cdn.mathpix.com/snip/images/gyXj8tjBdUlkWuBYJvVScXjnh_Qsvb7cj6LKTqQL9pc.original.fullsize.png){: width="60%"}  
+    ![img](/assets/images/mathpix/gyXj8tjBdUlkWuBYJvVScXjnh_Qsvb7cj6LKTqQL9pc.webp){: width="60%"}  
     * Given some graph topology $$G$$, only certain joint distributions can be encoded  
     * The graph structure guarantees certain (conditional) independences
     * (There might be more independence)
@@ -431,7 +432,7 @@ __Resources:__{: style="color: red"}
     __Inference by Enumeration__ is very *__slow__*: You must join up the whole joint distribution before you sum out the hidden variables.  
     __Variable Elimination:__ Interleave __joining__ and __marginalization__.  
     Still NP-hard, but usually much faster.  
-    ![img](https://cdn.mathpix.com/snip/images/X9wU1le8_K5c9X2lm59mNGaEkJW8DZnnWHiz-3h4eVw.original.fullsize.png){: width="70%"}  
+    ![img](/assets/images/mathpix/X9wU1le8_K5c9X2lm59mNGaEkJW8DZnnWHiz-3h4eVw.webp){: width="70%"}  
     Notice that $$\sum_r P(r) P(t \vert r) = P(t)$$, thus, in VE, you end up with $$\sum_{t} P(L \vert t) P(t)$$.   
 
 
@@ -450,7 +451,7 @@ __Resources:__{: style="color: red"}
             We can reduce *__3-Sat__* to a BN-Inference problem.  
             We can encode a _Constrained Satisfiability Problem (CSP)_ in a BN and use it to give a solution to the CSP; if the CSP consists of 3 clauses, then finding a solution for the CSP via BN-Inference is equivalent to solving 3-Sat.  
             <button>Analysis</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/8ZMywFLFKbZr7mhjmbryM_Mr7sny3j2Bmjb_-gr2kS0.original.fullsize.png){: width="100%" hidden=""}  
+            ![img](/assets/images/mathpix/8ZMywFLFKbZr7mhjmbryM_Mr7sny3j2Bmjb_-gr2kS0.webp){: width="100%" hidden=""}  
     * Thus, __inference in Bayes’ nets is NP-hard__{: style="color: goldenrod"}.  
         __No known efficient probabilistic inference in general.__  
 
@@ -479,7 +480,7 @@ __Resources:__{: style="color: red"}
     {: #lst-p}
     * Get sample $$u$$ from __uniform distribution__ over $$[0,1)$$  
     * Convert this sample $$u$$ into an outcome for the given distribution by having each target outcome associated with a sub-interval of $$[0,1)$$ with sub-interval size equal to probability of the outcome  
-    ![img](https://cdn.mathpix.com/snip/images/64k37lx3GpRcNnLpuyn9WgIzIN6GUi1kC3GisMc-iEo.original.fullsize.png){: width="70%"}  
+    ![img](/assets/images/mathpix/64k37lx3GpRcNnLpuyn9WgIzIN6GUi1kC3GisMc-iEo.webp){: width="70%"}  
 
     __Sampling Algorithms in BNs:__  
     {: #lst-p}
@@ -589,7 +590,7 @@ __Resources:__{: style="color: red"}
 
     __Algorithm by Example:__  
     {: #lst-p}
-    ![img](https://cdn.mathpix.com/snip/images/KSV3YwhhYal5g8aKVludJcV2vA6BYyBsUPJxVmHP_h4.original.fullsize.png){: width="80%"}  
+    ![img](/assets/images/mathpix/KSV3YwhhYal5g8aKVludJcV2vA6BYyBsUPJxVmHP_h4.webp){: width="80%"}  
 
     __Efficient Resampling of One Variable:__   
     {: #lst-p}
@@ -601,7 +602,7 @@ __Resources:__{: style="color: red"}
 
     __Bayes’ Net Sampling Summary:__{: style="color: red"}  
     <button>Summary</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/U2mYDfFzMnaqL7fI4uA1hSlp5XWAq2OXLYW9RN9JlsA.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/U2mYDfFzMnaqL7fI4uA1hSlp5XWAq2OXLYW9RN9JlsA.webp){: width="100%" hidden=""}  
     <br>
 
 5. **Decision Networks / VPI (Value of Perfect Information):**{: style="color: SteelBlue"}{: .bodyContents2 #bodyContents25}  
@@ -640,7 +641,7 @@ __Resources:__{: style="color: red"}
 {: #content4}
 
 <button>Discriminative/Generative Model Relationships</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/VLm509wFwY3vY91C6YDrgt2hv1cE5YrjCnwC5LkFDS0.original.fullsize.png){: width="100%" hidden=""}  
+![img](/assets/images/mathpix/VLm509wFwY3vY91C6YDrgt2hv1cE5YrjCnwC5LkFDS0.webp){: width="100%" hidden=""}  
 
 * [An Introduction to Conditional Random Fields & graphical models (Thesis!)](https://www.research.ed.ac.uk/portal/files/10482724/crftut_fnt.pdf)  
 * [Classical Probabilistic Models and Conditional Random Fields (Technical Report!)](https://my.eng.utah.edu/~cs6961/papers/klinger-crf-intro.pdf)  

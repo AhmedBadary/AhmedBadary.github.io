@@ -162,7 +162,7 @@ prevLink: /work_files/research/dl/theory.html
 {: #content4}
 
 1. **Logical Reasoning:**{: style="color: SteelBlue"}{: .bodyContents4 #bodyContents41}  
-    ![img](https://cdn.mathpix.com/snip/images/vIoP1W7b3o_HHfP_qSux2x4EbCcJGoF2TPL2moWAUeQ.original.fullsize.png){: width="80%"}  
+    ![img](/assets/images/mathpix/vIoP1W7b3o_HHfP_qSux2x4EbCcJGoF2TPL2moWAUeQ.webp){: width="80%"}  
 
     * __Inductive Learning__ is the process of using observations to draw conclusions  
         * It is a method of reasoning in which the __premises are viewed as supplying <span>some</span>{: style="color: goldenrod"} evidence__ for the truth of the conclusion.  
@@ -204,9 +204,9 @@ prevLink: /work_files/research/dl/theory.html
     __Transductive Learning__ is only concerned with the *__unlabeled__* data.   
 
     __Transductive Learning:__  
-    ![img](https://cdn.mathpix.com/snip/images/vJc503Mbxku0OQ6C3ctRjIGvz5QVc56Z5ksmjxn_gi4.original.fullsize.png){: width="50%"}  
+    ![img](/assets/images/mathpix/vJc503Mbxku0OQ6C3ctRjIGvz5QVc56Z5ksmjxn_gi4.webp){: width="50%"}  
     __Inductive Learning:__  
-    ![img](https://cdn.mathpix.com/snip/images/HcXQ1dT1_y6Vdxsm8TZL7jU408bHTuHLn492WVe3B-Q.original.fullsize.png){: width="50%"}  
+    ![img](/assets/images/mathpix/HcXQ1dT1_y6Vdxsm8TZL7jU408bHTuHLn492WVe3B-Q.webp){: width="50%"}  
 
     __Notes:__{: style="color: red"}  
     {: #lst-p}

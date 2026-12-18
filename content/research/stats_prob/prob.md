@@ -195,7 +195,7 @@ prevLink: /work_files/research/dl/theory.html
     {: #lst-p}
     * __Marginal Distribution of a variable__: is just the prior distr of the variable  
     * __Marginal Likelihood__: also known as the evidence, or model evidence, is the denominator of the Bayes equation. Its only role is to guarantee that the posterior is a valid probability by making its area sum to 1.  
-        ![Example](https://cdn.mathpix.com/snip/images/UPUhBUhhUivvvIHO3nt5S52UcqPkSMS_eZEg3mhDXhk.original.fullsize.png)  
+        ![Example](/assets/images/mathpix/UPUhBUhhUivvvIHO3nt5S52UcqPkSMS_eZEg3mhDXhk.webp)  
     * __both terms above are the same__  
     * __Marginal Distr VS Prior__:  
         * [Discussion](https://stats.stackexchange.com/questions/249275/whats-the-difference-between-prior-and-marginal-probabilities?rq=1)  

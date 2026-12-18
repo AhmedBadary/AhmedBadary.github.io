@@ -155,7 +155,7 @@ prevLink: /work_files/research/dl/concepts.html
 
     <button>Show Paper</button>{: .showText value="show"
      onclick="showText_withParent_PopHide(event);"}
-    <p hidden=""><img style="float: left" width="45%" src="https://cdn.mathpix.com/snip/images/iQfN-SDV0z9nzlyRhX8oUuX8ZUgxd9kuAjmpKhROwBk.original.fullsize.png" />
+    <p hidden=""><img style="float: left" width="45%" src="/assets/images/mathpix/iQfN-SDV0z9nzlyRhX8oUuX8ZUgxd9kuAjmpKhROwBk.webp" />
     <iframe src="https://docs.google.com/viewerng/viewer?url=https://arxiv.org/pdf/1502.03167.pdf&amp;embedded=true" frameborder="0" height="535" width="415" title="Batch Normalization" scrolling="auto"></iframe></p>  
 
     __Notes:__{: style="color: red"}  
@@ -352,7 +352,7 @@ prevLink: /work_files/research/dl/concepts.html
 
     <button>BN vs LN Illustration</button>{: .showText value="show"
      onclick="showTextPopHide(event);"}
-    ![LN vs BN](https://cdn.mathpix.com/snip/images/oLjDSgRfXNgvvaobfQKjDuNfUhcjce-K7TKcX8-DjWM.original.fullsize.png){: width="70%" hidden=""}  
+    ![LN vs BN](/assets/images/mathpix/oLjDSgRfXNgvvaobfQKjDuNfUhcjce-K7TKcX8-DjWM.webp){: width="70%" hidden=""}  
     In batch normalization, the statistics are computed across the batch and are the same for each example in the batch. In contrast, in layer normalization, the statistics are computed across each feature and are __independent of other examples__.  
 
     This means that layer normalization is __not a simple reparameterization of the network__, unlike the case of weight normalization and batch normalization, which both have the same expressive power as an unnormalized neural network. The layer normalized model, thus, has __different invariance properties than the other methods__.   

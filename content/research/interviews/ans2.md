@@ -434,7 +434,7 @@ onclick="showText_withParent_PopHide(event);"}
         Formally,  
         <p>$$\min_w \dfrac{1}{2}w^Tw \:\:\: : \:\: y_i(wX_i + b) \geq 1, \forall i \in [1,n]$$</p>  
     1. __The Optimization Method:__{: style="color: blue"}  
-        The SVM optimization problem reduces to a [Quadratic Program](work_files/research/conv_opt/3_3).  
+        The SVM optimization problem reduces to a [Quadratic Program](/work_files/research/conv_opt/3_3).  
 1. __Elaborate on the generalization analysis:__{: style="color: red"}  
     We notice that, geometrically, the hyperplane (the maximum margin classifier) is completely characterized by the _support vectors_ (the vectors that lie on the margin).  
     A very important conclusion arises.  
@@ -559,7 +559,7 @@ onclick="showText_withParent_PopHide(event);"}
         <p>$$\min_w \dfrac{1}{2}w^Tw \:\:\: : \:\: y_i(wX_i + b) \geq 1 - \zeta_i, 
         \:\: \zeta_i \geq 0, \forall i \in [1,n]$$</p>  
     1. __The Optimization Method:__{: style="color: blue"}  
-        The SVM optimization problem reduces to a [Quadratic Program](work_files/research/conv_opt/3_3) in $$d + n + 1$$-dimensions and $$2n$$-constraints.  
+        The SVM optimization problem reduces to a [Quadratic Program](/work_files/research/conv_opt/3_3) in $$d + n + 1$$-dimensions and $$2n$$-constraints.  
     1. __Properties:__{: style="color: blue"}  
         1. The Soft-Margin SVM will converge on non-linearly separable data.  
 1. __Specify the effects of the regularization hyperparameter $$C$$:__{: style="color: red"}  

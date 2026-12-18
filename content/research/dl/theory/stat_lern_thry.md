@@ -61,7 +61,7 @@ __Notes:__{: style="color: red"}
 * The VC dimension doesn’t just determine __learnability__, it also gives a <span>bound on the sample complexity</span>{: style="color: goldenrod"} (which can be shown to be __tight__{: style="color: goldenrod"}).  
 * [Lecture Slides (ref)](https://www.cs.toronto.edu/~jlucas/teaching/csc411/lectures/lec23_24_handout.pdf)  
 * <button>Extra Notes (what you should know)</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/9bYxbit2n1mvyrttH3CzgI-2CgdrrDNVkejd1fP5-AU.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/9bYxbit2n1mvyrttH3CzgI-2CgdrrDNVkejd1fP5-AU.webp){: width="100%" hidden=""}  
 
 
 
@@ -325,7 +325,7 @@ __Theoretical Concepts:__{: style="color: red"}
     * __Low Variance__: simple models, lead to *__underfitting__*{: style="color: red"}.  
 
     * <button>__The Tradeoff:__</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![The Tradeoff](https://cdn.mathpix.com/snip/images/Z32r3Oyv4h7fVJP0r73zfDIMSmMTIzJH3RDGgLqozWQ.original.fullsize.png){: width="80%"}  
+        ![The Tradeoff](/assets/images/mathpix/Z32r3Oyv4h7fVJP0r73zfDIMSmMTIzJH3RDGgLqozWQ.webp){: width="80%"}  
     * [Bias-Variance Example End2End](https://youtu.be/zrEyxfl2-a8?t=1860)  
     <br>
 
@@ -352,9 +352,9 @@ __Theoretical Concepts:__{: style="color: red"}
 4. **Results and Takeaways of the Decomposition:**{: style="color: SteelBlue"}{: .bodyContents3 #bodyContents34}  
     Match the __"Model Complexity"__ to the *__Data Resources__*, NOT to the _Target Complexity_.  
     ![img](/main_files/dl/theory/stat_lern_thry/1.png){: width="80%"}  
-    ![img](https://cdn.mathpix.com/snip/images/6obGTZZntd7tBrbKS6Kdw6TElQHxeSsgKerCNm-G_OI.original.fullsize.png){: width="80%""}  
-    ![img](https://cdn.mathpix.com/snip/images/bgXvOhxcfLQ2kWBkuIWRFoGT8gAFhjTKfbYqwiLmPLA.original.fullsize.png){: width="80%""}  
-    ![img](https://cdn.mathpix.com/snip/images/lkARUPobs-Pf3UMgURmEFZnawKzhtHgpEaXTVafJFds.original.fullsize.png){: width="85%""}  
+    ![img](/assets/images/mathpix/6obGTZZntd7tBrbKS6Kdw6TElQHxeSsgKerCNm-G_OI.webp){: width="80%""}  
+    ![img](/assets/images/mathpix/bgXvOhxcfLQ2kWBkuIWRFoGT8gAFhjTKfbYqwiLmPLA.webp){: width="80%""}  
+    ![img](/assets/images/mathpix/lkARUPobs-Pf3UMgURmEFZnawKzhtHgpEaXTVafJFds.webp){: width="85%""}  
 
     <button>Analogy to the Approximation-Generalization Tradeoff</button>{: .showText value="show"
     onclick="showText_withParent_PopHide(event);"}
@@ -414,7 +414,7 @@ __Theoretical Concepts:__{: style="color: red"}
     <br>    
             
 77. **Bias-Variance Decomposition Analysis vs. VC-Analysis:**{: style="color: SteelBlue"}{: .bodyContents3 #bodyContents38}  
-    ![VC vs. Bias-Variance](https://cdn.mathpix.com/snip/images/mBGCV2Vs9VP6gYfSpPSF2Pg594cyXl3xLOp4A7BpdWc.original.fullsize.png)   
+    ![VC vs. Bias-Variance](/assets/images/mathpix/mBGCV2Vs9VP6gYfSpPSF2Pg594cyXl3xLOp4A7BpdWc.webp)   
     * [Caltech Comparison on Learning Curves](https://youtu.be/zrEyxfl2-a8?t=3020)  
     * [Example on Linear Regression (Caltech)](https://youtu.be/zrEyxfl2-a8?t=3271)  
 

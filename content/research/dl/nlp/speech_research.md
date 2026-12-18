@@ -92,7 +92,7 @@ prevLink: /work_files/research/dl/nlp.html
         * A *__CTC__* __Loss Function__ $$\mathcal{L}(\hat{y}, y)$$  
         * An *__N-gram Language Model__* 
         * A __combined Objective Function__:  
-    :   $$Q(c) = \log (P(x \vert x)) + \alpha \log (P_{\text{LM}}(c) + \beta \text{word_count}(c))$$   
+    :   $$Q(c) = \log (P(x \vert x)) + \alpha \log (P_{\text{LM}}(c) + \beta \text{word\_count}(c))$$   
     :   ![img](/main_files/dl/nlp/speech_research/1.png){: width="80%"}    
 
 8. **Algorithm:**{: style="color: SteelBlue"}{: .bodyContents1 #bodyContents18}  
@@ -100,7 +100,7 @@ prevLink: /work_files/research/dl/nlp.html
             1. The RNN Output
             2. The Language Model  
         * We maximize the combined objective:  
-            $$Q(c) = \log (P(x \vert x)) + \alpha \log (P_{\text{LM}}(c) + \beta \text{word_count}(c))$$  
+            $$Q(c) = \log (P(x \vert x)) + \alpha \log (P_{\text{LM}}(c) + \beta \text{word\_count}(c))$$  
             where the term $$P_{\text{lm}} denotes the probability of the sequence $$c$$ according to the N-gram model.  
         * The objective is maximized using a highly optimized __beam search__ algorithm  
             > beam size: 1000-8000
@@ -401,14 +401,14 @@ prevLink: /work_files/research/dl/nlp.html
         * A *__CTC__* __Loss Function__ $$\mathcal{L}(\hat{y}, y)$$  
         * An *__N-gram Language Model__* 
         * A __combined Objective Function__:  
-    :   $$Q(c) = \log (P(x \vert x)) + \alpha \log (P_{\text{LM}}(c) + \beta \text{word_count}(c))$$   
+    :   $$Q(c) = \log (P(x \vert x)) + \alpha \log (P_{\text{LM}}(c) + \beta \text{word\_count}(c))$$   
     :   ![img](/main_files/dl/nlp/speech_research/1.png){: width="80%"}    
 8. **Algorithm:**{: style="color: SteelBlue"}{: .bodyContents5 #bodyContents58}  
     :   * Given the output $$P(c \vert x)$$ of the RNN: perform a __search__ to find the sequence of characters $$c_1, c_2, ...$$ that is most probable according to both:  
             1. The RNN Output
             2. The Language Model  
         * We maximize the combined objective:  
-            $$Q(c) = \log (P(x \vert x)) + \alpha \log (P_{\text{LM}}(c) + \beta \text{word_count}(c))$$  
+            $$Q(c) = \log (P(x \vert x)) + \alpha \log (P_{\text{LM}}(c) + \beta \text{word\_count}(c))$$  
             where the term $$P_{\text{lm}} denotes the probability of the sequence $$c$$ according to the N-gram model.  
         * The objective is maximized using a highly optimized __beam search__ algorithm  
             > beam size: 1000-8000

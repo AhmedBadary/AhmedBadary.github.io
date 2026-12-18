@@ -850,17 +850,21 @@ onclick="showText_withParent_PopHide(event);"}
     1. __How to identify a good classifier:__{: style="color: blue"}  
     1. __How to identify a bad classifier:__{: style="color: blue"}  
     1. __What is its application in tuning the model?__{: style="color: blue"}  
+    [answer](/concepts_#bodyContents41)
 1. __AUC - AUROC:__{: style="color: red"}  
     1. __Definition:__{: style="color: blue"}  
     1. __Range:__{: style="color: blue"}  
     1. __What does it measure:__{: style="color: blue"}  
     1. __Usage in ML:__{: style="color: blue"}  
+    [answer](/concepts_#bodyContents42)
 1. __Define Statistical Efficiency (of an estimator)?__{: style="color: red"}  
+    [answer](/concepts_#bodyContents43)
     1. __Intuitive Difference:__{: style="color: blue"}  
     1. __How do we define Efficiency?__{: style="color: blue"}  
     1. __What's the difference between an efficient and inefficient estimators?__{: style="color: blue"}  
     1. __How's the use of an inefficient estimator bad compared to an efficient one?__{: style="color: blue"}  
 1. __Whats the difference between *Errors* and *Residuals*:__{: style="color: red"}  
+    [answer](/concepts_#bodyContents44)
     1. __Compute the statistical errors and residuals of the univariate, normal distribution defined as $$X_{1}, \ldots, X_{n} \sim N\left(\mu, \sigma^{2}\right)$$:__{: style="color: blue"}  
 1. __What is a biased estimator?__{: style="color: red"}  
     1. __Why would we prefer biased estimators in some cases?__{: style="color: blue"}  

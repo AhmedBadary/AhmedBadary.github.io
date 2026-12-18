@@ -123,7 +123,7 @@ prevLink: /work_files/research/nlp.html
         * Calculate $$P(c_j)$$ terms  
             * For each $$c_j \in C$$ do  
                 * $$\text{docs}_j \leftarrow$$ all docs with class $$=c_j$$  
-                * $$P(c_j) \leftarrow \dfrac{\|\text{docs}_j\|}{\|\text{total # docs}\|}$$
+                * $$P(c_j) \leftarrow \dfrac{\|\text{docs}_j\|}{\|\text{total \# docs}\|}$$
         * Calculate $$P(w_k \| c_j)$$ terms  
             * $$\text{Text}_j \leftarrow$$ single doc containing all $$\text{docs}_j$$  
             * For each word $$w_k \in$$ Vocab.  

@@ -436,7 +436,7 @@ onclick="showText_withParent_PopHide(event);"}
         Formally,  
         <p>$$\min_w \dfrac{1}{2}w^Tw \:\:\: : \:\: y_i(wX_i + b) \geq 1, \forall i \in [1,n]$$</p>  
     1. __The Optimization Method:__{: style="color: blue"}  
-        The SVM optimization problem reduces to a [Quadratic Program](work_files/research/conv_opt/3_3).  
+        The SVM optimization problem reduces to a [Quadratic Program](/work_files/research/conv_opt/3_3).  
 1. __Elaborate on the generalization analysis:__{: style="color: red"}  
     We notice that, geometrically, the hyperplane (the maximum margin classifier) is completely characterized by the _support vectors_ (the vectors that lie on the margin).  
     A very important conclusion arises.  
@@ -561,7 +561,7 @@ onclick="showText_withParent_PopHide(event);"}
         <p>$$\min_w \dfrac{1}{2}w^Tw \:\:\: : \:\: y_i(wX_i + b) \geq 1 - \zeta_i, 
         \:\: \zeta_i \geq 0, \forall i \in [1,n]$$</p>  
     1. __The Optimization Method:__{: style="color: blue"}  
-        The SVM optimization problem reduces to a [Quadratic Program](work_files/research/conv_opt/3_3) in $$d + n + 1$$-dimensions and $$2n$$-constraints.  
+        The SVM optimization problem reduces to a [Quadratic Program](/work_files/research/conv_opt/3_3) in $$d + n + 1$$-dimensions and $$2n$$-constraints.  
     1. __Properties:__{: style="color: blue"}  
         1. The Soft-Margin SVM will converge on non-linearly separable data.  
 1. __Specify the effects of the regularization hyperparameter $$C$$:__{: style="color: red"}  
@@ -963,7 +963,7 @@ onclick="showText_withParent_PopHide(event);"}
             <p>$${\displaystyle {\begin{aligned}\operatorname {I} (X;Y)&{}\equiv \mathrm {H} (X)-\mathrm {H} (X|Y)\\&{}\equiv \mathrm {H} (Y)-\mathrm {H} (Y|X)\\&{}\equiv \mathrm {H} (X)+\mathrm {H} (Y)-\mathrm {H} (X,Y)\\&{}\equiv \mathrm {H} (X,Y)-\mathrm {H} (X|Y)-\mathrm {H} (Y|X)\end{aligned}}}$$</p>  
             where $$\mathrm{H}(X)$$ and $$\mathrm{H}(Y)$$ are the marginal entropies, $$\mathrm{H}(X | Y)$$ and $$\mathrm{H}(Y | X)$$ are the conditional entopries, and $$\mathrm{H}(X, Y)$$ is the joint entropy of $$X$$ and $$Y$$.  
             * Note the _analogy to the **union, difference, and intersection of two sets**_:  
-                ![img](https://cdn.mathpix.com/snip/images/aT2_JfK4TlRP9b5JawVqQigLD7dzxOrFjDIapoSF-F4.original.fullsize.png){: width="35%" .center-image}  
+                ![img](/assets/images/mathpix/aT2_JfK4TlRP9b5JawVqQigLD7dzxOrFjDIapoSF-F4.webp){: width="35%" .center-image}  
         * __Related to KL-div of conditional distribution:__  
             <p>$$\mathrm{I}(X ; Y)=\mathbb{E}_{Y}\left[D_{\mathrm{KL}}\left(p_{X | Y} \| p_{X}\right)\right]$$</p>  
     1. __Applications:__{: style="color: blue"}  

@@ -2,6 +2,7 @@
 layout: NotesPage
 title: Variational Auto-Encoders
 permalink: /work_files/research/dl/archits/vae
+redirect_from: /work_files/research/dl/vae
 prevLink: /work_files/research/dl/cv.html
 ---
 
@@ -101,10 +102,10 @@ Auto-Encoders generate __Features__ that capture _factors of variation_ in the t
 
 11. **Training:**{: style="color: SteelBlue"}{: .bodyContents4 #bodyContents411}  
     __Computing the bound (forward pass) for a given minibatch of input data:__  
-    ![img](https://cdn.mathpix.com/snip/images/AqnvjBWU8hztHMIccTxpe8mMqP4GTJ6b5Rfv79r8Lzk.original.fullsize.png){: width="80%"}  
+    ![img](/assets/images/mathpix/AqnvjBWU8hztHMIccTxpe8mMqP4GTJ6b5Rfv79r8Lzk.webp){: width="80%"}  
 
 12. **Generation:**{: style="color: SteelBlue"}{: .bodyContents4 #bodyContents412}  
-    ![img](https://cdn.mathpix.com/snip/images/UvH6YyerATQDxb9M3fUbaWhbi9axEdZ5Z-1w_HCR0zM.original.fullsize.png){: width="40%"}  
+    ![img](/assets/images/mathpix/UvH6YyerATQDxb9M3fUbaWhbi9axEdZ5Z-1w_HCR0zM.webp){: width="40%"}  
 
     \- Diagonal prior on $$\boldsymbol{z} \implies$$ independent latent variables  
     \- Different dimensions of $$\boldsymbol{z}$$ encode interpretable factors of variation  
@@ -114,7 +115,7 @@ Auto-Encoders generate __Features__ that capture _factors of variation_ in the t
     __Examples:__  
     {: #lst-p} 
     * __MNIST:__  
-        ![img](https://cdn.mathpix.com/snip/images/B0FCHMcL0yTM4eJ7si-sE23Z8GEoXDh7XU1XVstRzZ0.original.fullsize.png){: width="30%"}  
+        ![img](/assets/images/mathpix/B0FCHMcL0yTM4eJ7si-sE23Z8GEoXDh7XU1XVstRzZ0.webp){: width="30%"}  
     * __CelebA__:  
         ![img](/main_files/cs231n/13/9.png){: width="30%"}  
 

@@ -1,48 +1,60 @@
-# Setup
+# Site
 title:               Ahmad Badary
 tagline:             'Main Page'
-description:         'A place where I deploy my projects and ideas, and scribble my notes.<br /> Made by <a href="https://www.linkedin.com/in/" target="_blank">@Ahmad-Badary</a>.'
-gems: [jekyll-paginate, jekyll-sitemap]
-# paginate: 5
-# paginate_path: "page:num"
-exclude: [node_modules]
+description:         'A place where I deploy my projects and ideas, and scribble my notes.'
+url:                 https://ahmedbadary.github.io
+baseurl:             ""
 
-# About/contact
+# About / contact
+# Leave a social key out (or blank) and its link is not shown anywhere.
 author:
   name:              Ahmad Badary
   url:               https://ahmedbadary.github.io/
   email:             badary.ahmad@gmail.com
   github:            https://github.com/AhmedBadary/
-  facebook:          https://www.facebook.com/
-github_username:      AhmedBadary
-linkedin_username:    /
-facebook_username:    /
+github_username:     AhmedBadary
 
+# Build
+# GitHub Pages builds with the `github-pages` gem (see Gemfile), so only the
+# plugins it allows will run there.
+# GitHub Pages fixes kramdown's options (GFM input, MathJax math), so none are set here.
+markdown:            kramdown
+permalink:           pretty
 plugins:
   - jekyll-sitemap
+  - jekyll-redirect-from   # `redirect_from:` keeps old note URLs working
 
+# Site search (search.json + js/site.js) skips pages whose URL starts with one
+# of these. A single page can also opt out with `search: false`.
+search_exclude:
+  - /content/
+  - /unfinished
+  - /old_index
+  - /test
+  - /work_files/ping
+  - /main_files/
 
-# Gems
-gems:
-  # - jekyll-paginate
-  - jekyll-sitemap
+# Local `jekyll serve` port
+port:                8889
 
-#Others
-markdown: kramdown
-
-port: 8889
-
-# gems: [jekyll-paginate]
-# paginate: 5
-# paginate_path: "page:num"
-
-# Permalinks
-#
-# Use of `relative_permalinks` ensures post links from the index work properly.
-permalink:           pretty
-# relative_permalinks: true
+# Files that are in the repo but must not be published.
+# Setting `exclude` replaces Jekyll's own list, so its defaults are repeated here.
+exclude:
+  - .sass-cache
+  - .jekyll-cache
+  - .jekyll-metadata
+  - .mathpix-cache
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - scripts
+  - README.md
+  - LICENSE
+  # Scratch files kept in the repo but not published
+  - jekyll-cayman-theme.gemspec
+  - untitled.py
+  - "Given the Recurrence:"
 
 # Custom vars
 version:             1.0.0
-
-exclude: [vendor]

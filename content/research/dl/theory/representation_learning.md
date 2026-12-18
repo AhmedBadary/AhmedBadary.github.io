@@ -144,7 +144,7 @@ __Notes (Move Inside):__{: style="color: red"}
     * <span>__“What is a *"salient factor"*?”__</span>{: style="color: purple"}   
         * A __*"salient factor"*__ is a causal factor (latent variable) that explains, *__well__*, the observed variations in $$X$$.  
             * <button>Illustration: Statistical Saliency</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-                ![img](https://cdn.mathpix.com/snip/images/TTMVZWgnTfvYTrRbqLCW5VGoOZSUPC21oMaPDhijp-c.original.fullsize.png){: width="100%" hidden=""}  
+                ![img](/assets/images/mathpix/TTMVZWgnTfvYTrRbqLCW5VGoOZSUPC21oMaPDhijp-c.webp){: width="100%" hidden=""}  
             * What makes a feature _"salient"_ for humans?  
                 It could be something really simple like __correlation__ or __predictive power__.  
                 Ears are a salient feature of Humans because in a majority of cases, presence of one implies presence of another.  
@@ -179,12 +179,12 @@ __Notes (Move Inside):__{: style="color: red"}
             * An example of a __distributed representation__ is a <span>vector of $$n$$ binary features</span>{: style="color: purple"}.  
                 It can take $$2^{n}$$ configurations, each potentially corresponding to a different region in input space.  
                 <button>Illustration</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-                ![img](https://cdn.mathpix.com/snip/images/aSpsvuJ06k0ls64IxpaAcv31EdfpEubzymZhuD6H5ZE.original.fullsize.png){: width="100%" hidden=""}  
+                ![img](/assets/images/mathpix/aSpsvuJ06k0ls64IxpaAcv31EdfpEubzymZhuD6H5ZE.webp){: width="100%" hidden=""}  
             * An example of a __symbolic representation__, is <span>one-hot representation</span>{: style="color: purple"}[^6] where the input is associated with a single symbol or category.  
                 If there are $$n$$ symbols in the dictionary, one can imagine $$n$$ feature detectors, each corresponding to the detection of the presence of the associated category.  
                 In that case only $$n$$ different configurations of the representation space are possible, carving $$n$$ different regions in input space.  
                 <button>Illustration</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-                ![img](https://cdn.mathpix.com/snip/images/LENWWJMJ5SNBNMLyIzxdYGLIMVqSEk9fGtkv0XQoi5s.original.fullsize.png){: width="100%" hidden=""}  
+                ![img](/assets/images/mathpix/LENWWJMJ5SNBNMLyIzxdYGLIMVqSEk9fGtkv0XQoi5s.webp){: width="100%" hidden=""}  
                 A symbolic representation is a specific example of the broader class of non-distributed representations, which are representations that may contain many entries but without significant meaningful separate control over each entry.  
         * __Generalization__:  
             An important related concept that distinguishes a distributed representation from a symbolic one is that <span>__generalization__ arises due to *__shared attributes between different concepts__*</span>{: style="color: purple"}.  
@@ -265,7 +265,7 @@ __Notes (Move Inside):__{: style="color: red"}
         * _Radford et al. (2015)_ demonstrated that a __generative model__ can <span>learn a representation of images of faces, with separate directions in representation space capturing different underlying factors of variation</span>{: style="color: purple"}.  
             The following illustration demonstrates that one direction in representation space corresponds to whether the person is male or female, while another corresponds to whether the person is wearing glasses.  
             <button>Illustration: linear structure of latent variables</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/zCy3LJD1DqrdXwzCvbZeuG1DyuuPwR6xdHZoClbwN4o.original.fullsize.png){: width="100%" hidden=""}  
+            ![img](/assets/images/mathpix/zCy3LJD1DqrdXwzCvbZeuG1DyuuPwR6xdHZoClbwN4o.webp){: width="100%" hidden=""}  
             These features were discovered automatically, not fixed a priori.  
             There is no need to have labels for the hidden unit classifiers: gradient descent on an objective function of interest naturally learns semantically interesting features, so long as the task requires such features.  
             We can learn about the distinction between male and female, or about the presence or absence of glasses, without having to characterize all of the configurations of the $$n − 1$$ other features by examples covering all of these combinations of values.  
@@ -370,7 +370,7 @@ __Notes (Move Inside):__{: style="color: red"}
 
     __Algorithm/Procedure:__{: style="color: red"}  
     <button>Algorithm</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/1wrL7C3u0dxHDgsAnbJi7tXljo56azdawSlLh7m1tk4.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/1wrL7C3u0dxHDgsAnbJi7tXljo56azdawSlLh7m1tk4.webp){: width="100%" hidden=""}  
     {: #lst-p}
     * __Supervised Learning Phase:__  
         It may involve:  
@@ -467,7 +467,7 @@ __Notes (Move Inside):__{: style="color: red"}
 * [A Comprehensive Hands-on Guide to Transfer Learning with Real-World Applications in Deep Learning (blog)](https://towardsdatascience.com/a-comprehensive-hands-on-guide-to-transfer-learning-with-real-world-applications-in-deep-learning-212bf3b2f27a)  
 {: hidden=""}
 
-![img](https://cdn.mathpix.com/snip/images/Qk1gQN3lvxom7rIa4o9ZUDHnlPfJZCVDiM6pAvkiq3s.original.fullsize.png){: width="50%"}  
+![img](/assets/images/mathpix/Qk1gQN3lvxom7rIa4o9ZUDHnlPfJZCVDiM6pAvkiq3s.webp){: width="50%"}  
 
 1. **Introduction - Transfer Learning and Domain Adaptation:**{: style="color: SteelBlue"}{: .bodyContents4 #bodyContents41}  
     __Transfer Learning__ and __Domain Adaptation__ refer to the situation where what has been learned in one setting (i.e., distribution $$P_{1}$$) is exploited to improve generalization in another setting (say distribution $$P_{2}$$).  
@@ -487,7 +487,7 @@ __Notes (Move Inside):__{: style="color: red"}
     __Shared Representations__ are useful to handle multiple modalities or domains, or to transfer learned knowledge to tasks for which few or no examples are given but a task representation exists.  
 
     <button>Transfer Learning</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/VNQ1uX35tE4SKhEHGuTA53A03GOb9Ttb_LWI6QdOjkg.original.fullsize.png){: width="80%"}  
+    ![img](/assets/images/mathpix/VNQ1uX35tE4SKhEHGuTA53A03GOb9Ttb_LWI6QdOjkg.webp){: width="80%"}  
     <br>
 
 
@@ -533,7 +533,7 @@ __Notes (Move Inside):__{: style="color: red"}
         $$\mathcal{D}_ {S} \neq \mathcal{D}_ {T} \:\:\: \text{  and  }\:\:\: \mathcal{T}_ {S} \neq \mathcal{T}_ {T}$$  
         __e.g.__ $$\left(\mathcal{D}_ {S} = \text{ Animals}\right) \neq \left(\mathcal{D}_ {T} = \text{ Cars}\right) \: \text{  and  } \: \left(\mathcal{T}_ {S} = \text{ Recog.}\right) \neq \left(\mathcal{T}_ {T} = \text{ Detection}\right)$$  
     * <button>Transfer Learning</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/VNQ1uX35tE4SKhEHGuTA53A03GOb9Ttb_LWI6QdOjkg.original.fullsize.png){: width="60%" hidden=""}  
+        ![img](/assets/images/mathpix/VNQ1uX35tE4SKhEHGuTA53A03GOb9Ttb_LWI6QdOjkg.webp){: width="60%" hidden=""}  
 
     
     __Concept Drift:__{: style="color: red"}  
@@ -582,7 +582,7 @@ __Notes (Move Inside):__{: style="color: red"}
     It is a *__parallel__* process.  
 
     __Multitask vs Transfer Learning:__{: style="color: red"}  
-    ![img](https://cdn.mathpix.com/snip/images/Qk1gQN3lvxom7rIa4o9ZUDHnlPfJZCVDiM6pAvkiq3s.original.fullsize.png){: width="50%"}
+    ![img](/assets/images/mathpix/Qk1gQN3lvxom7rIa4o9ZUDHnlPfJZCVDiM6pAvkiq3s.webp){: width="50%"}
     1. __Multi-Task Learning__: general term for training on multiple tasks  
         1. __Joint Learning:__ by choosing mini-batches from two different tasks simultaneously/alternately
         1. __Pre-Training:__ first train on one task, then train on another  
@@ -607,7 +607,7 @@ __Notes (Move Inside):__{: style="color: red"}
         </div>
         In this case, we __share__ the __*lower* layers__, and have a __task-dependent__ __*upper* layers__.  
         <button>Illustration:</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/717fBbHzwKW71RWB9Lc6gA8gdFmVzymEWs_klK6t-w4.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/717fBbHzwKW71RWB9Lc6gA8gdFmVzymEWs_klK6t-w4.webp){: width="100%" hidden=""}  
     * __Shared *Output* Semantics__:  
         <button>E.g. __Speech Recognition Systems__</button>{: .showText value="show" onclick="showTextPopHide(event);"}
         <div hidden="" markdown="1">
@@ -615,7 +615,7 @@ __Notes (Move Inside):__{: style="color: red"}
         </div>
         In cases like these, it makes more sense to __share__ the __*upper* layers__ (near the output) of the neural network, and have a __task-specific__ *__preprocessing__*.  
         <button>Illustration:</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/pFAT7AVYii3xvvOrZvGwn_lcnTZV4EVqCacUebAegYc.original.fullsize.png){: width="100%" hidden=""}
+        ![img](/assets/images/mathpix/pFAT7AVYii3xvvOrZvGwn_lcnTZV4EVqCacUebAegYc.webp){: width="100%" hidden=""}
     <br>
 
 6. **K-Shot Learning:**{: style="color: SteelBlue"}{: .bodyContents4 #bodyContents46}  
@@ -628,7 +628,7 @@ __Notes (Move Inside):__{: style="color: red"}
 
 
     __Comparison to alternative Learning Paradigms:__{: style="color: red"}  
-    ![img](https://cdn.mathpix.com/snip/images/UcWrNybNWHVrfmFVHkf69cc6UiIivyatymeq-e99MSI.original.fullsize.png){: width="60%"}  
+    ![img](/assets/images/mathpix/UcWrNybNWHVrfmFVHkf69cc6UiIivyatymeq-e99MSI.webp){: width="60%"}  
 
 
     __As Transfer Learning:__{: style="color: red"}  
@@ -684,7 +684,7 @@ __Notes (Move Inside):__{: style="color: red"}
     In particular, <span>Transfer learning between two domains $$x$$ and $$y$$ enables zero-shot learning</span>{: style="color: goldenrod"}.  
 
     <button>Illustration</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/FhmatT_1_acHctjXuwq9kRjPlpqPCwLyOnMP0aSHzXI.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/FhmatT_1_acHctjXuwq9kRjPlpqPCwLyOnMP0aSHzXI.webp){: width="100%" hidden=""}  
 
 
     __Zero-Shot Learning in Machine Translation:__  
@@ -773,7 +773,7 @@ __Notes (Move Inside):__{: style="color: red"}
             Consider the case where $$x$$ arises from a mixture, with one mixture component per value of $$y$$.  
             If the mixture components are __well-separated__, then modeling $$p(x)$$ reveals precisely where each component is, and <span>a __single labeled example__ of *each class* will then be *__enough__* to perfectly __learn__ $$p(\mathbf{y} \vert \mathbf{x})$$</span>{: style="color: purple"}.    
             <button>Illustration: Well-Separated Mixture</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/ctuu5i3mZUhHsIdzpRMp4SJXHz_iWb_5_YnCfWXuCZg.original.fullsize.png){: width="100%" hidden=""}  
+            ![img](/assets/images/mathpix/ctuu5i3mZUhHsIdzpRMp4SJXHz_iWb_5_YnCfWXuCZg.webp){: width="100%" hidden=""}  
             </div>
 
         <div class="borderexample" markdown="1">
@@ -860,7 +860,7 @@ __Notes (Move Inside):__{: style="color: red"}
             * E.g. MSE applied to the pixels of an image implicitly specifies that an underlying cause is only salient if it significantly changes the brightness of a large number of pixels.  
                 This can be problematic if the task we wish to solve involves interacting with small objects.  
                 <button>Illustration: AutoEncoder w/ MSE</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-                ![img](https://cdn.mathpix.com/snip/images/mEJX8pk5A1QENzLNvH4WLOzEzWaH61y-wpq6iIraGA0.original.fullsize.png){: width="100%" hidden=""}  
+                ![img](/assets/images/mathpix/mEJX8pk5A1QENzLNvH4WLOzEzWaH61y-wpq6iIraGA0.webp){: width="100%" hidden=""}  
     * __Learned (pattern-based) "Saliency"__:  
         Certain factors could be considered *"salient"* if they follow a __*highly recognizable* pattern__.  
         E.g. if a group of pixels follow a highly recognizable pattern, even if that pattern does not involve extreme brightness or darkness, then that pattern could be considered extremely salient.  
@@ -874,7 +874,7 @@ __Notes (Move Inside):__{: style="color: red"}
             _Lotter et al. (2015)_ showed that models trained to generate images of human heads will often neglect to generate the ears when trained with mean squared error, but will successfully generate the ears when trained with the adversarial framework.  
             Because the ears are not extremely bright or dark compared to the surrounding skin, they are not especially salient according to mean squared error loss, but their highly recognizable shape and consistent position means that a feedforward network can easily learn to detect them, making them highly salient under the generative adversarial framework.    
             <button>Illustration: Generating Faces w/ Ears</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/f23z_MZr459udxGiWj0dqEV7ai-QcU9ru7a67utkDJ8.original.fullsize.png){: width="100%" hidden=""}  
+            ![img](/assets/images/mathpix/f23z_MZr459udxGiWj0dqEV7ai-QcU9ru7a67utkDJ8.webp){: width="100%" hidden=""}  
             </div>
     
     Generative adversarial networks are only one step toward __determining *which factors should be represented*__.  
@@ -940,12 +940,12 @@ __Notes (Move Inside):__{: style="color: red"}
                     <span>Content-based __Attention__</span>{: style="color: goldenrod"}.  
                     * Thus, <span>__Abstraction__ is *related to* __Attention__:</span>{: style="color: purple"}  
                         <button>Relation between __Abstraction__ and __Attention__</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-                        ![img](https://cdn.mathpix.com/snip/images/f-kwoXKJhtC3oGzLt8HQfdcl3-x8T9-aULdanqZaqnI.original.fullsize.png){: width="100%" hidden=""}  
+                        ![img](/assets/images/mathpix/f-kwoXKJhtC3oGzLt8HQfdcl3-x8T9-aULdanqZaqnI.webp){: width="100%" hidden=""}  
                 * __Two Levels of Representations__:  
                     * High-dimensional abstract representation space (all known concepts and factors) $$h$$  
                     * Low-dimensional conscious thought $$c,$$ extracted from $$h$$  
                         * $$c$$ includes names (keys) and values of factors  
-                    ![img](https://cdn.mathpix.com/snip/images/TwwbkSLzeI_DT6oFP1Y1DWkIQXjQOsHGs9bcT3f4cfE.original.fullsize.png){: width="50%"}  
+                    ![img](/assets/images/mathpix/TwwbkSLzeI_DT6oFP1Y1DWkIQXjQOsHGs9bcT3f4cfE.webp){: width="50%"}  
                     * The __Goal__ of <span>using attention on the unconscious states</span>{: style="color: purple"}:  
                         is to put pressure (constraint) on the _mapping between input and representations (Encoder)_ and the _unconscious states representations $$h$$_ such that the Encoder is encouraged to learn representations that have the property that <span>that if I pick just a few elements of it, I can make a true statement or very highly probable statement about the world, (e.g. a highly probable prediction)</span>{: style="color: purple"}.  
                 {: hidden=""}
@@ -971,7 +971,7 @@ __Notes (Move Inside):__{: style="color: red"}
     </div>
 
     <button>Algorithms/Methods for Drift Detection (implemented by `alibi-detect`)</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/pV_6RMU3FAfIMHKj6mFPOONJmQkiHzEPnkpX3wv3y_o.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/pV_6RMU3FAfIMHKj6mFPOONJmQkiHzEPnkpX3wv3y_o.webp){: width="100%" hidden=""}  
 
 
 <!-- 5. **Asynchronous:**{: style="color: SteelBlue"}{: .bodyContents5 #bodyContents55} -->

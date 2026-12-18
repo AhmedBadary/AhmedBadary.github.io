@@ -1,18 +1,85 @@
 <head>
   <meta charset="UTF-8">
-  <title>{{ site.title }}</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#157878">
-  <link rel="stylesheet" href="{{ site.baseurl }}/css/normalize.css">
-  <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,700' rel='stylesheet' type='text/css'>
-  <link rel="stylesheet" href="{{ site.baseurl }}/css/cayman.css">
-  <link rel="stylesheet" href="{{ site.baseurl }}/css/style.css">
-  <link rel="shortcut icon" href="/main_files/favicon.ico" />
-  <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css">
-  <link rel="stylesheet" href="{{ site.baseurl }}/css/customStyle.css">
-  <title> » Ahmad Badary</title>
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
-  <script type="text/javascript" async
-  src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-MML-AM_CHTML">
+  {%- capture page_title -%}
+    {{ page.title | replace: '<br />', ' — ' | replace: '<br/>', ' — ' | replace: '<br>', ' — ' | strip_html | normalize_whitespace }}
+  {%- endcapture -%}
+  {%- assign page_title = page_title | strip %}
+  <title>{% if page_title != "" and page_title != site.title %}{{ page_title | escape }} · {% endif %}{{ site.title | escape }}</title>
+  {%- assign page_desc = page.description %}
+  {%- if page_desc == nil and content contains 'id="bodyContents' %}
+    {%- comment %} Notes: describe the page with the text of its first section. {% endcomment %}
+    {%- assign first_sec = content | split: 'id="bodyContents' %}
+    {%- assign first_sec = first_sec[1] %}
+    {%- assign first_head = first_sec | split: '</strong>' | first %}
+    {%- assign page_desc = first_sec | remove_first: first_head | append: '>' | strip_html | normalize_whitespace | strip %}
+  {%- endif %}
+  {%- assign page_desc = page_desc | default: site.description | strip_html | normalize_whitespace | truncate: 180 %}
+  {%- assign canonical = page.url | replace: 'index.html', '' | replace: '.html', '' | absolute_url %}
+  <meta name="description" content="{{ page_desc | escape }}">
+  <meta name="author" content="{{ site.author.name | escape }}">
+  <link rel="canonical" href="{{ canonical }}">
+  <meta property="og:site_name" content="{{ site.title | escape }}">
+  <meta property="og:title" content="{% if page_title != '' %}{{ page_title | escape }}{% else %}{{ site.title | escape }}{% endif %}">
+  <meta property="og:description" content="{{ page_desc | escape }}">
+  <meta property="og:url" content="{{ canonical }}">
+  <meta property="og:type" content="{% if page.url == '/' %}website{% else %}article{% endif %}">
+  <meta name="twitter:card" content="summary">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#157878" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14181f" media="(prefers-color-scheme: dark)">
+
+  <!-- Apply the saved light/dark choice before anything paints. -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
   </script>
+
+  <link rel="stylesheet" href="{{ '/css/normalize.css' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700&display=swap">
+  <link rel="stylesheet" href="{{ '/css/cayman.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/css/style.css' | relative_url }}">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="{{ '/css/customStyle.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <link rel="shortcut icon" href="{{ '/main_files/favicon.ico' | relative_url }}">
+
+  <!-- jQuery stays synchronous: the notes' inline scripts call $ as the page loads. -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+  <!-- MathJax 4. The options keep MathJax 2's behaviour that the notes rely on. -->
+  <script>
+    window.MathJax = {
+      loader: { load: ['[tex]/colorv2', '[tex]/noerrors'] },
+      tex: {
+        packages: { '[+]': ['colorv2', 'noerrors'] },
+        // \color{red}{x} colours only x, as it did in MathJax 2
+        autoload: { color: [], colorv2: ['color'] },
+        // MathJax 2 left \$ alone; keep it that way
+        processEscapes: false
+      },
+      output: {
+        // Long display equations wrap on narrow screens instead of overflowing
+        displayOverflow: 'linebreak',
+        linebreaks: { inline: true }
+      },
+      options: {
+        // Leave the search box alone
+        ignoreHtmlClass: 'tex2jax_ignore|no-math',
+        // MathJax 4 builds speech and Braille for every equation by default,
+        // which took ~3 s of extra work on the longer notes. Readers can still
+        // turn these on from the right-click menu; hidden MathML for screen
+        // readers stays on.
+        menuOptions: { settings: { enrich: false, speech: false, braille: false, collapsible: false } }
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script defer src="{{ '/js/site.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </head>

@@ -52,7 +52,7 @@ prevLink: /work_files/research/dl/ml.html
     1. __Internal Nodes:__ test feature values (usually just $$1$$) and branch accordingly  
     2. __Leaf Nodes:__ specify class $$h(\mathbf{x})$$  
 
-    ![img](https://cdn.mathpix.com/snip/images/tt_eQrxZmN0-fp6GnvjzbJm76S63axyRXQSsJN5egd0.original.fullsize.png){: width="80%"}  
+    ![img](/assets/images/mathpix/tt_eQrxZmN0-fp6GnvjzbJm76S63axyRXQSsJN5egd0.webp){: width="80%"}  
     <br>
 
 11. **CART (Classification And Regression Trees) Learning:**{: style="color: SteelBlue"}{: .bodyContents1 #bodyContents111}  
@@ -80,7 +80,7 @@ prevLink: /work_files/research/dl/ml.html
     * Interpretable results (inference)
     * Decision boundary can be arbitrarily complicated (increase number of nodes to split on)  
         * Linear Classifiers VS Decision Trees ($$x$$ axis) \| Linear VS Non-Linear data ($$y$$ axis)  
-            ![img](https://cdn.mathpix.com/snip/images/-MrzU9U6VLcqC8ca6cZ5mg3aUws5XJGnRG1Q-7BFrJo.original.fullsize.png){: width="50%"}  
+            ![img](/assets/images/mathpix/-MrzU9U6VLcqC8ca6cZ5mg3aUws5XJGnRG1Q-7BFrJo.webp){: width="50%"}  
     <br>
 
 3. **Classification Learning Algorithm:**{: style="color: SteelBlue"}{: .bodyContents1 #bodyContents13}  
@@ -88,7 +88,7 @@ prevLink: /work_files/research/dl/ml.html
     Let $$S \subseteq\{1,2, \ldots, n\}$$ be set of sample point indices.  
     Top-level call: $$S=\{1,2, \ldots, n\} .$$  
     __Algorithm:__{: style="color: red"}  
-    ![img](https://cdn.mathpix.com/snip/images/67ZJ9vY4y4bOWqkNaUm5DAt5KveQsfsg_5-_jddkSVI.original.fullsize.png){: width="80%"}  
+    ![img](/assets/images/mathpix/67ZJ9vY4y4bOWqkNaUm5DAt5KveQsfsg_5-_jddkSVI.webp){: width="80%"}  
     * [[**Algo (189)**]](https://www.youtube.com/embed/-blJnZPNwf8?start=968)  
 
     __(*) How to choose best split?:__{: style="color: red"}  

@@ -149,7 +149,7 @@ prevLink: /work_files/research/dl/concepts.html
             We interpret the negative phase as <span>__pushing up on the energy__ of samples drawn from the models</span>{: style="color: purple"}.  
 
     <button>Illustration - Phase Learning</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/HEn1uNFj_rtWwuNKaHdn8DyPvb-SM69ZsL4zwjdXXsU.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/HEn1uNFj_rtWwuNKaHdn8DyPvb-SM69ZsL4zwjdXXsU.webp){: width="100%" hidden=""}  
     <br>
 
 
@@ -160,7 +160,7 @@ prevLink: /work_files/research/dl/concepts.html
     The naive way to compute the identity above, is to approximate it by __burning in a set of Markov Chains__ from a **_random initialization_** everytime the gradient is needed.  
     When learning is performed using __stochastic gradient descent__, this means <span>the chains must be *__burned in once per gradient step__*</span>{: style="color: purple"}.  
     <button>Naive MCMC Algorithm</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/1pNcMVQ9WFqRWUxnrWlKyHq9GCOpAFUKtQJnxze1MeI.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/1pNcMVQ9WFqRWUxnrWlKyHq9GCOpAFUKtQJnxze1MeI.webp){: width="100%" hidden=""}  
     The __high cost of burning in the Markov chains__ in the _inner loop_ makes this procedure __computationally infeasible__.  
 
     __Learning Intuition (from naive algorithm):__  
@@ -196,7 +196,7 @@ prevLink: /work_files/research/dl/concepts.html
     \- Fortunately, the positive phase can still accurately increase the model’s probability of the data.  
     \- After the positive phase has had some time to act, the model distribution is closer to the data distribution, and the negative phase starts to become accurate.  
     <button>Contrastive Divergence Algorithm</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/Tq22qSUmQjXraJOE0tlRAbIrIZdYn-zv8-3bZUrKCi8.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/Tq22qSUmQjXraJOE0tlRAbIrIZdYn-zv8-3bZUrKCi8.webp){: width="100%" hidden=""}  
 
     __Drawbacks:__  
     {: #lst-p}
@@ -204,7 +204,7 @@ prevLink: /work_files/research/dl/concepts.html
         Since CD is still an approximation to the correct negative phase, it results in __spurious modes__; i.e. <span>fails to suppress regions of high probability that are far from actual training examples</span>{: style="color: purple"}.  
         __Spurious Modes:__ are those regions that have _high probability under the model_ but _low probability under the data-generating distribution_.  
         <button>Spurious Modes - Illustration</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/Pcv0tGJ87LYdEOkXI-4Rx37TW7_-WoaeJUj9xjfSZyU.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/Pcv0tGJ87LYdEOkXI-4Rx37TW7_-WoaeJUj9xjfSZyU.webp){: width="100%" hidden=""}  
         \- Modes in the distribution that are __far from the data distribution__ will *__not be visited__* by Markov chains initialized at _training points_, unless $$k$$ is very large.  
     * __CD as a Biased Estimator in RBMs and Boltzmann Machines:__  
         \- _Carreira-Perpiñan and Hinton (2005)_ showed experimentally that the CD estimator is *__biased__* for __RBMs__ and __fully visible Boltzmann machines__, in that it _converges to different points than the maximum likelihood estimator_.  
@@ -239,7 +239,7 @@ prevLink: /work_files/research/dl/concepts.html
     * The basic idea of this approach is that, as long as the steps taken by the stochastic gradient algorithm are small, the model from the previous step will be similar to the model from the current step.  
     * It follows that the samples from the previous model’s distribution will be very close to being fair samples from the current model’s distribution, so a Markov chain initialized with these samples will not require much time to mix.  
     <button>SML/PCD Algorithm</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/wB9YjPq8Dl4HNJQT-H-G4TBa4h1Uji6nKFe8K6vPtgc.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/wB9YjPq8Dl4HNJQT-H-G4TBa4h1Uji6nKFe8K6vPtgc.webp){: width="100%" hidden=""}  
 
     __Advantages:__  
     {: #lst-p}
@@ -257,7 +257,7 @@ prevLink: /work_files/research/dl/concepts.html
 
     __Mixing Evaluation:__  
     <button>Discussion</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/_cahz7TXWFoCdoaiMM2HIkj1xdkm-xzvhcWJXQ7woNs.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/mp_cahz7TXWFoCdoaiMM2HIkj1xdkm-xzvhcWJXQ7woNs.webp){: width="100%" hidden=""}  
 
     __Sample Evaluation:__  
     <button>Discussion</button>{: .showText value="show" onclick="showTextPopHide(event);"}
@@ -282,7 +282,7 @@ prevLink: /work_files/research/dl/concepts.html
         __FPCD__ is such a method that involves replacing the parameters $$\boldsymbol{\theta}$$ of a traditional model with an expression:  
         <p>$$\boldsymbol{\theta}=\boldsymbol{\theta}^{(\mathrm{slow})}+\boldsymbol{\theta}^{(\mathrm{fast})}$$</p>  
         <button>Discussion</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/LM2-pHOcdnMiHYxNHo5Uee7iwKEy__DYiik76SIhymw.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/LM2-pHOcdnMiHYxNHo5Uee7iwKEy__DYiik76SIhymw.webp){: width="100%" hidden=""}  
 
 
     __Training with Positive Phase Estimators (bound-based, variational methods):__{: style="color: red"}  
@@ -310,7 +310,7 @@ prevLink: /work_files/research/dl/concepts.html
     {: #lst-p}
     * The pseudolikelihood is based on the observation that conditional probabilities take this ratio-based form and thus can be computed without knowledge of the partition function.  
     * <button>Derivation</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/u8dif-AW7sUp2ySsRfu3DdAgIe1VSJjept2ielw2PLY.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/u8dif-AW7sUp2ySsRfu3DdAgIe1VSJjept2ielw2PLY.webp){: width="100%" hidden=""}  
 
     __Computational Cost:__  
     {: #lst-p}
@@ -368,7 +368,7 @@ prevLink: /work_files/research/dl/concepts.html
 
     __Denoising Score Matching:__{: style="color: red"}  
     <button>Denoising Score Matching - Discussion</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/3yUoSuXqxsiW13WrbGbRNpvujyqSAhz5af0MLcXZrX8.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/3yUoSuXqxsiW13WrbGbRNpvujyqSAhz5af0MLcXZrX8.webp){: width="100%" hidden=""}  
     <br>
 
 7. **Noise-Contrastive Estimation (NCE):**{: style="color: SteelBlue"}{: .bodyContents1 #bodyContents17}  
@@ -418,7 +418,7 @@ prevLink: /work_files/research/dl/concepts.html
                     &= \sigma\left(\log p_{\text {model }}(\mathbf{x})-\log p_{\text {noise}}(\mathbf{x})\right) 
                     \end{aligned}$$</p>     
     * <button>Different Derivation</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/xhM0Q_ZbT3N-zobKCCyKe2mFA3OAyDatXGYFkok0H3Q.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/xhM0Q_ZbT3N-zobKCCyKe2mFA3OAyDatXGYFkok0H3Q.webp){: width="100%" hidden=""}  
 
     __Summary:__  
     {: #lst-p}

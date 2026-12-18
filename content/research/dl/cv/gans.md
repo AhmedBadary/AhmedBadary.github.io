@@ -2,6 +2,7 @@
 layout: NotesPage
 title: Generative Adversarial Networks
 permalink: /work_files/research/dl/archits/gans
+redirect_from: /work_files/research/dl/gans
 prevLink: /work_files/research/dl/cv.html
 ---
 
@@ -42,7 +43,7 @@ prevLink: /work_files/research/dl/cv.html
     * __Problem__: we want to sample from complex, high-dimensional training distribution; there is no direct way of doing this.  
     * __Solution__: we sample from a simple distribution (e.g. random noise) and learn a transformation that maps to the training distribution, by using a __neural network__.  
 
-    ![img](https://cdn.mathpix.com/snip/images/28l-qxaMy4eTm9gBce5VKfd4K98boqFs0eNOTCkMnog.original.fullsize.png){: width="40%"}  
+    ![img](/assets/images/mathpix/28l-qxaMy4eTm9gBce5VKfd4K98boqFs0eNOTCkMnog.webp){: width="40%"}  
 
 
     * __Generative VS Discriminative__: discriminative models had much more success because deep generative models suffered due to the difficulty of approximating many intractable probabilistic computations that arise in maximum likelihood estimation and related strategies, and due to difficulty of leveraging the benefits of piecewise linear units in the generative context.  
@@ -60,7 +61,7 @@ prevLink: /work_files/research/dl/cv.html
 4. **Training:**{: style="color: SteelBlue"}{: .bodyContents1 #bodyContents14}  
     __Generator network:__ try to fool the discriminator by generating real-looking images  
     __Discriminator network:__ try to distinguish between real and fake images  
-    ![img](https://cdn.mathpix.com/snip/images/12HQ0mKEIlrX4e2EanOSjUhjgdTpW6nV2gyn8G7-s0A.original.fullsize.png){: width="67%"}  
+    ![img](/assets/images/mathpix/12HQ0mKEIlrX4e2EanOSjUhjgdTpW6nV2gyn8G7-s0A.webp){: width="67%"}  
 
     * Train __jointly__ in __minimax game__.  
         * Minimax objective function:  
@@ -78,13 +79,13 @@ prevLink: /work_files/research/dl/cv.html
 
     __GAN Training Algorithm:__{: style="color: red"}  
     <button>Algorithm</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/vJzBJcFh5ASuKowEV6B5OMklS-PPNIgqvnnDclMMu3g.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/vJzBJcFh5ASuKowEV6B5OMklS-PPNIgqvnnDclMMu3g.webp){: width="100%" hidden=""}  
     \- __\# of Training steps $$\mathrm{k}$$:__ some find $$\mathrm{k}=1$$ more stable, others use $$\mathrm{k}>1$$ no best rule.  
     {: #lst-p}
     * Recent work (e.g. Wasserstein GAN) alleviates this problem, better stability!  
 
 
-    ![img](https://cdn.mathpix.com/snip/images/nFIqQ5afG4h-GIcPQSbOwUxro5zj55HY9rAOf_f3C_Q.original.fullsize.png){: width="67%"}  
+    ![img](/assets/images/mathpix/nFIqQ5afG4h-GIcPQSbOwUxro5zj55HY9rAOf_f3C_Q.webp){: width="67%"}  
 
 
     __Notes:__{: style="color: red"}  
@@ -100,16 +101,16 @@ prevLink: /work_files/research/dl/cv.html
     * Jointly training two networks is challenging, can be unstable. Choosing objectives with better loss landscapes helps training, is an active area of research.  
     * __The representations have nice structure:__  
         * Average $$\boldsymbol{z}$$ vectors, do arithmetic:  
-            ![img](https://cdn.mathpix.com/snip/images/iNB2WF_B-fA6AUeNPkqjaPCQRzCi1iEp9O7AmNsNGX0.original.fullsize.png){: width="40%"}  
+            ![img](/assets/images/mathpix/iNB2WF_B-fA6AUeNPkqjaPCQRzCi1iEp9O7AmNsNGX0.webp){: width="40%"}  
             <button>Glasses</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/It81yGTPcd7AtoxXUL6zmFRv475nN_ryCP8EL2SsPUs.original.fullsize.png){: width="60%" hidden=""}  
+            ![img](/assets/images/mathpix/It81yGTPcd7AtoxXUL6zmFRv475nN_ryCP8EL2SsPUs.webp){: width="60%" hidden=""}  
         * Interpolating between random points in latent space is possible  
     <br>
 
 5. **Generative Adversarial Nets: Convolutional Architectures:**{: style="color: SteelBlue"}{: .bodyContents1 #bodyContents15}  
     \- __Discriminator__ is a standard __convolutional network__.  
     \- __Generator__ is an __upsampling network__ with __fractionally-strided convolutions__.  
-    ![img](https://cdn.mathpix.com/snip/images/sPjqzCuh41DM_xCX9RYshgKPi1TDZsFpZxELmngXn9g.original.fullsize.png){: width="40%"}  
+    ![img](/assets/images/mathpix/sPjqzCuh41DM_xCX9RYshgKPi1TDZsFpZxELmngXn9g.webp){: width="40%"}  
 
     __Architecture guidelines for stable Deep Convolutional GANs:__{: style="color: red"}  
     {: #lst-p}
@@ -141,7 +142,7 @@ __Notes:__{: style="color: red"}
     * [Do GANs actually do distribution learning? (3) (Blog+Paper!)](http://www.offconvex.org/2017/07/06/GANs3/)  
     * [Generative Adversarial Networks (2), Some Open Questions (Blog+Paper)](http://www.offconvex.org/2017/03/15/GANs/)  
     * [Generalization and Equilibrium in Generative Adversarial Networks (1) (Blog+Papers)](http://www.offconvex.org/2017/03/30/GANs2/)  
-    * [GANs are Broken in More than One Way: The Numerics of GANs (Blog!)](inference.vc/my-notes-on-the-numerics-of-gans/)  
+    * [GANs are Broken in More than One Way: The Numerics of GANs (Blog!)](https://www.inference.vc/my-notes-on-the-numerics-of-gans/)  
 * __Cool GAN papers__:  
     Cycle-GAN, BigGAN, PGGAN, WGAN-GP, StyleGAN, SGAN, 
 * [GAN discussion usefulness and applications (twitter)](https://twitter.com/fhuszar/status/1046469743480373248)  

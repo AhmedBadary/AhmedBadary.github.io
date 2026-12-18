@@ -25,14 +25,14 @@ prevLink: /work_files/research/dl/theory.html
 1. **Types of SHIFT:**{: style="color: SteelBlue"}{: .bodyContents1 #bodyContents11}  
     * __Covariate Shift:__  
 
-        ![img](https://cdn.mathpix.com/snip/images/q4r9dKK9TcR2xk-GzjpGu9ufWzttm4idv18GCoz86eM.original.fullsize.png){: width="40%"}  
+        ![img](/assets/images/mathpix/q4r9dKK9TcR2xk-GzjpGu9ufWzttm4idv18GCoz86eM.webp){: width="40%"}  
 
     * __Prior Probability Shift__: $$P(x)$$  
-        ![img](https://cdn.mathpix.com/snip/images/Qoxi81pa3lGfWuHOpMAKeth3IJZxA0UubqgBip2oWTU.original.fullsize.png){: width="40%"}  
+        ![img](/assets/images/mathpix/Qoxi81pa3lGfWuHOpMAKeth3IJZxA0UubqgBip2oWTU.webp){: width="40%"}  
 
     * __Covariate Shift__:  
 
-        ![img](https://cdn.mathpix.com/snip/images/SnCgPXP8t5kPsPh2XMo4elCO87crgEgXzFdmCV3P7vs.original.fullsize.png){: width="40%"}  
+        ![img](/assets/images/mathpix/SnCgPXP8t5kPsPh2XMo4elCO87crgEgXzFdmCV3P7vs.webp){: width="40%"}  
 
     * __Internal CS__:  
         Researchers found that due to the variation in the distribution of activations from the output of a given hidden layer, which are used as the input to a subsequent layer, the network layers can suffer from covariate shift which can impede the training of deep neural networks.
@@ -54,10 +54,10 @@ prevLink: /work_files/research/dl/theory.html
     * 
 
 3. **Causes of SHIFT:**{: style="color: SteelBlue"}{: .bodyContents1 #bodyContents13}  
-    ![img](https://cdn.mathpix.com/snip/images/kOrj05WvKP5Za6xCtyQNlLv6kDvfErHCPWjVcCkWGt4.original.fullsize.png){: width="40%"}  
+    ![img](/assets/images/mathpix/kOrj05WvKP5Za6xCtyQNlLv6kDvfErHCPWjVcCkWGt4.webp){: width="40%"}  
     * Dataset shift resulting from sample selection bias is especially relevant when dealing with imbalanced classification, because, in highly imbalanced domains, the minority class is particularly sensitive to singular classification errors, due to the typically low number of samples it presents.
 
-    ![img](https://cdn.mathpix.com/snip/images/COPV9jUSmrT5WdsWaBhrUuzZKrdh2GmlL3uLwREiUqw.original.fullsize.png){: width="40%"}  
+    ![img](/assets/images/mathpix/COPV9jUSmrT5WdsWaBhrUuzZKrdh2GmlL3uLwREiUqw.webp){: width="40%"}  
 
 
     * __IN CREDIT__{: style="color: red"}  
@@ -69,8 +69,8 @@ prevLink: /work_files/research/dl/theory.html
     2. HANDLING  
 
     * __DETECTION:__{: style="color: blue"}  
-        ![img](https://cdn.mathpix.com/snip/images/Doczy4vS_FRRoH_miFbRcraLdzirPt8RHaWrNym5ReU.original.fullsize.png){: width="40%"}  
-        ![img](https://cdn.mathpix.com/snip/images/38j2j-H44tajU8k5Khp1RVA7C42q1-Gb2Ga0LD2BDZ0.original.fullsize.png){: width="40%"}  
+        ![img](/assets/images/mathpix/Doczy4vS_FRRoH_miFbRcraLdzirPt8RHaWrNym5ReU.webp){: width="40%"}  
+        ![img](/assets/images/mathpix/38j2j-H44tajU8k5Khp1RVA7C42q1-Gb2Ga0LD2BDZ0.webp){: width="40%"}  
         * monitor your model’s accuracy-related metrics30 in production to see whether they have changed.
             * When ground truth labels are unavailable or too delayed to be useful, we can monitor other distributions of interest instead. The distributions of interest are the input distribution P(X), the label distribution P(Y), and the conditional distributions P(X|Y) and P(Y|X).  
             * In research, there have been efforts to understand and detect label shifts without labels from the target distribution. One such effort is Black Box Shift Estimation by Lipton et al., 2018.  
@@ -137,7 +137,7 @@ prevLink: /work_files/research/dl/theory.html
     * __Whitening__:  Centering + Sphering (also known as *__Decorrelating feature space__*)  
 
     __Why Normalize the Data/Signal?__  
-    ![img](https://cdn.mathpix.com/snip/images/8aNuJetgTgCtv4pvqaI0dr96pDyUmfuX_d1aLK1lmaw.original.fullsize.png){: width="40%"}  
+    ![img](/assets/images/mathpix/8aNuJetgTgCtv4pvqaI0dr96pDyUmfuX_d1aLK1lmaw.webp){: width="40%"}  
 
 3. **Linear Algebra:**{: style="color: SteelBlue"}{: .bodyContents5 #bodyContents53}  
 
@@ -181,7 +181,7 @@ prevLink: /work_files/research/dl/theory.html
     * __AUC__: The AUC is also the probability that a randomly selected positive example has a higher score than a randomly selected negative example.
 
     <button>AUC Reliability (Equal AUC - different models)</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/GAyvZvN61xzDjklTeVepqrYYuWrXXfPnEHkNwM80p6k.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/GAyvZvN61xzDjklTeVepqrYYuWrXXfPnEHkNwM80p6k.webp){: width="100%" hidden=""}  
 
 
 3. **AUC:**{: style="color: SteelBlue"}{: .bodyContents6 #bodyContents63}  
@@ -322,7 +322,7 @@ prevLink: /work_files/research/dl/theory.html
 3. **prediction interval estimation:**{: style="color: SteelBlue"}{: .bodyContents11 #bodyContents113}  
 
 4. **Linear Models in Credit Analysis:**{: style="color: SteelBlue"}{: .bodyContents11 #bodyContents114}  
-    ![img](https://cdn.mathpix.com/snip/images/fa_yKNL9BXfeHhGkOvnXhNmgSYR8TF0B-hCfZn-0whc.original.fullsize.png){: width="40%"}  s
+    ![img](/assets/images/mathpix/fa_yKNL9BXfeHhGkOvnXhNmgSYR8TF0B-hCfZn-0whc.webp){: width="40%"}  s
 
 
 5. **Errors vs Residuals:**{: style="color: SteelBlue"}{: .bodyContents11 #bodyContents115}  
@@ -343,7 +343,7 @@ prevLink: /work_files/research/dl/theory.html
 3. **prediction interval estimation:**{: style="color: SteelBlue"}{: .bodyContents12 #bodyContents123}  
 
 4. **Linear Models in Credit Analysis:**{: style="color: SteelBlue"}{: .bodyContents12 #bodyContents124}  
-    ![img](https://cdn.mathpix.com/snip/images/fa_yKNL9BXfeHhGkOvnXhNmgSYR8TF0B-hCfZn-0whc.original.fullsize.png){: width="40%"}  s
+    ![img](/assets/images/mathpix/fa_yKNL9BXfeHhGkOvnXhNmgSYR8TF0B-hCfZn-0whc.webp){: width="40%"}  s
 
 
 
@@ -352,7 +352,7 @@ prevLink: /work_files/research/dl/theory.html
 ***
 
 
-![img](https://cdn.mathpix.com/snip/images/TNzZfbJuHJsESt3Ds0LpsEBVdRsi56VBP8RK7r54Vc0.original.fullsize.png){: width="80%"}  
+![img](/assets/images/mathpix/TNzZfbJuHJsESt3Ds0LpsEBVdRsi56VBP8RK7r54Vc0.webp){: width="80%"}  
 
 
 ## Information Theory
@@ -394,7 +394,7 @@ prevLink: /work_files/research/dl/theory.html
     Self-information deals only with a single outcome.  
 
     <button>Graph $$\log_2{1/x}$$</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/NQ7sPTwgM1cNWpDRoclXezOYWAE8lttajOy5ofO3UQ4.original.fullsize.png){: width="28%" hidden=""}  
+    ![img](/assets/images/mathpix/NQ7sPTwgM1cNWpDRoclXezOYWAE8lttajOy5ofO3UQ4.webp){: width="28%" hidden=""}  
     <br>
 
 4. **Shannon Entropy:**{: style="color: SteelBlue"}{: .bodyContents1 #bodyContents14}  
@@ -517,7 +517,7 @@ prevLink: /work_files/research/dl/theory.html
         <p>$${\displaystyle {\begin{aligned}\operatorname {I} (X;Y)&{}\equiv \mathrm {H} (X)-\mathrm {H} (X|Y)\\&{}\equiv \mathrm {H} (Y)-\mathrm {H} (Y|X)\\&{}\equiv \mathrm {H} (X)+\mathrm {H} (Y)-\mathrm {H} (X,Y)\\&{}\equiv \mathrm {H} (X,Y)-\mathrm {H} (X|Y)-\mathrm {H} (Y|X)\end{aligned}}}$$</p>  
         where $$\mathrm{H}(X)$$ and $$\mathrm{H}(Y)$$ are the marginal entropies, $$\mathrm{H}(X | Y)$$ and $$\mathrm{H}(Y | X)$$ are the conditional entopries, and $$\mathrm{H}(X, Y)$$ is the joint entropy of $$X$$ and $$Y$$.  
         * Note the _analogy to the **union, difference, and intersection of two sets**_:  
-            ![img](https://cdn.mathpix.com/snip/images/aT2_JfK4TlRP9b5JawVqQigLD7dzxOrFjDIapoSF-F4.original.fullsize.png){: width="35%" .center-image}  
+            ![img](/assets/images/mathpix/aT2_JfK4TlRP9b5JawVqQigLD7dzxOrFjDIapoSF-F4.webp){: width="35%" .center-image}  
     * __Related to KL-div of conditional distribution:__  
         <p>$$\mathrm{I}(X ; Y)=\mathbb{E}_{Y}\left[D_{\mathrm{KL}}\left(p_{X | Y} \| p_{X}\right)\right]$$</p>  
     * [MI (tutorial #1)](https://www.youtube.com/watch?v=U9h1xkNELvY)  
@@ -542,13 +542,13 @@ prevLink: /work_files/research/dl/theory.html
     __Independence assumptions and low-rank matrix approximation (alternative definition):__{: style="color: red"}  
     <button>show analysis</button>{: .showText value="show"  
      onclick="showTextPopHide(event);"}
-     ![img](https://cdn.mathpix.com/snip/images/jzmGBSoIKS4x2IrykIaQR3P21Y2z8RS_VmZNKkOfjZQ.original.fullsize.png){: width="100%" hidden=""}  
+     ![img](/assets/images/mathpix/jzmGBSoIKS4x2IrykIaQR3P21Y2z8RS_VmZNKkOfjZQ.webp){: width="100%" hidden=""}  
 
 
     __As a Metric (relation to Jaccard distance):__{: style="color: red"}  
     <button>show analysis</button>{: .showText value="show"  
      onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/dOB7qr575sMswJ1MPEbHmFvlqvJp8ncf9ulYlR4aKDY.original.fullsize.png){: width="100%" hidden=""}
+    ![img](/assets/images/mathpix/dOB7qr575sMswJ1MPEbHmFvlqvJp8ncf9ulYlR4aKDY.webp){: width="100%" hidden=""}
     <br>
 
 
@@ -988,16 +988,16 @@ __Resources:__
     __Miscalibration:__ is the discrepancy between model confidence and model accuracy.  
     You assume that if a model gives $$80\%$$ confidence for 100 images, then $$80$$ of them will be accurate and the other $$20$$ will be inaccurate.  
     <button>Miscalibration in Modern Neural Networks</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/boMaW8Wx2tXfUYTJpd-rhcVGWnrtpC4_2AGbXPxtocc.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/boMaW8Wx2tXfUYTJpd-rhcVGWnrtpC4_2AGbXPxtocc.webp){: width="100%" hidden=""}  
 
     __Model Confidence:__ probability of correctness.  
     __Calibrated Confidence (softmax scores) $$\hat{p}$$:__ $$\hat{p}$$ represents a true probability.  
 
     <button>Bias of Different Classical ML Models</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/m91-I3AcQ52sbAjr2gzeBlv_SlmZSh5Hb_knOLkTOMk.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/m91-I3AcQ52sbAjr2gzeBlv_SlmZSh5Hb_knOLkTOMk.webp){: width="100%" hidden=""}  
 
     <button>Summary On Practical Use of Model Scores (sklearn)</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/f7hsQi4QKi0wejzS4YNwKVf_AaYVjOjqZFdt5UcSvDc.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/f7hsQi4QKi0wejzS4YNwKVf_AaYVjOjqZFdt5UcSvDc.webp){: width="100%" hidden=""}  
 
 
     __Probability Calibration:__{: style="color: red"}  
@@ -1009,7 +1009,7 @@ __Resources:__
     * __Calibration Curves__: A calibration curve plots the predicted probabilities against the actual rate of occurance.  
         I.E. It plots the *__predicted__* probabilities against the *__actual__* probabilities.  
         <button>Example: Rain Prediction with Naive Bayes Model</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/SgB0b51NGZ0_McTgF0d25jWXx43A-cA8MSSco6jvzZA.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/SgB0b51NGZ0_McTgF0d25jWXx43A-cA8MSSco6jvzZA.webp){: width="100%" hidden=""}  
 
 
 
@@ -1023,7 +1023,7 @@ __Resources:__
         * __Platt Scaling__: Platt scaling basically fits a logistic regression on the original model's.  
             The closer the calibration curve is to a sigmoid, the more effective the scaling will be in correcting the model.  
             <button>Model Definition</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/F_DDq98LBIJPNFg6AjRQI4OpJJ_ozb4ZM1NdrOaxfOk.original.fullsize.png){: width="100%" hidden=""}  
+            ![img](/assets/images/mathpix/F_DDq98LBIJPNFg6AjRQI4OpJJ_ozb4ZM1NdrOaxfOk.webp){: width="100%" hidden=""}  
 
             * __Assumptions__:  
                 The sigmoid method assumes the calibration curve can be corrected by applying a sigmoid function to the raw predictions.  
@@ -1036,7 +1036,7 @@ __Resources:__
 
         * __Isotonic Method__:  The ‘isotonic’ method fits a non-parametric isotonic regressor, which outputs a step-wise non-decreasing function.  
             <button>Objective/Loss</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/XEjg4c6wis3M51_xsrTRzg00BRdtFK8_4CNOd7IcZ-I.original.fullsize.png){: width="100%" hidden=""}  
+            ![img](/assets/images/mathpix/XEjg4c6wis3M51_xsrTRzg00BRdtFK8_4CNOd7IcZ-I.webp){: width="100%" hidden=""}  
 
             This method is more general when compared to ‘sigmoid’ as the only restriction is that the mapping function is monotonically increasing. It is thus more powerful as it can correct any monotonic distortion of the un-calibrated model. However, it is more prone to overfitting, especially on small datasets.  
         
@@ -1052,7 +1052,7 @@ __Resources:__
         E.g. _Platt Scaling_ works better the more the _calibration curve_ resembles a *__sigmoid__*.  
 
         <button>Example of Platt Scaling Failure</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/I8sRhwL5JnmbjJ39hRcuIc5jomlUD4O2rrC1wMA6H6M.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/I8sRhwL5JnmbjJ39hRcuIc5jomlUD4O2rrC1wMA6H6M.webp){: width="100%" hidden=""}  
 
 
     * [__Multi-Class Support:__](https://scikit-learn.org/stable/modules/calibration.html#multiclass-support){: style="color: blue"}  
@@ -1176,31 +1176,31 @@ Note:
 * __AUC__: The AUC is also the probability that a randomly selected positive example has a higher score than a randomly selected negative example.
 
 <button>AUC Reliability (Equal AUC - different models)</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/GAyvZvN61xzDjklTeVepqrYYuWrXXfPnEHkNwM80p6k.original.fullsize.png){: width="100%" hidden=""}  
+![img](/assets/images/mathpix/GAyvZvN61xzDjklTeVepqrYYuWrXXfPnEHkNwM80p6k.webp){: width="100%" hidden=""}  
 
 
 <button>ROC Diagonal</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/GPRX_7Ca-eJdTm04-HQO1Mc8E0cLi1FbFqjnp1z04Yk.original.fullsize.png){: width="100%" hidden=""}  
+![img](/assets/images/mathpix/GPRX_7Ca-eJdTm04-HQO1Mc8E0cLi1FbFqjnp1z04Yk.webp){: width="100%" hidden=""}  
 
 <button>Comparing Thresholds on an ROC</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/QPD_iV87ZGNW8Mpk-apO69uGKfiy400nrHgO8Cuc-cc.original.fullsize.png){: width="100%" hidden=""}  
+![img](/assets/images/mathpix/QPD_iV87ZGNW8Mpk-apO69uGKfiy400nrHgO8Cuc-cc.webp){: width="100%" hidden=""}  
 
 <button>AUC to Compare two Classifiers</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/L3X5BVmBkVbzzZmHlQRM4r69hOzfo3EFLWEvm6VeZVM.original.fullsize.png){: width="100%" hidden=""}  
+![img](/assets/images/mathpix/L3X5BVmBkVbzzZmHlQRM4r69hOzfo3EFLWEvm6VeZVM.webp){: width="100%" hidden=""}  
 
 <button>PR Curve</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/fMMLgJHugy3Ebj7OG7Lq4X3HX5ZTGL6gzFi4IaP8hT4.original.fullsize.png){: width="100%" hidden=""}  
+![img](/assets/images/mathpix/fMMLgJHugy3Ebj7OG7Lq4X3HX5ZTGL6gzFi4IaP8hT4.webp){: width="100%" hidden=""}  
 
 <button>When to use Precision instead of FPR</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/lZkRZCj8kSX4xK6JcEcnm8wVVEe5856uFO5mNs0VRY8.original.fullsize.png){: width="100%" hidden=""}  
+![img](/assets/images/mathpix/lZkRZCj8kSX4xK6JcEcnm8wVVEe5856uFO5mNs0VRY8.webp){: width="100%" hidden=""}  
 
 
 <button>Why use Precision</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/IQ7O2yvLTJqG70NIzPxMdZySzEXQI39YgIcz5D4YXrQ.original.fullsize.png){: width="100%" hidden=""}  
+![img](/assets/images/mathpix/IQ7O2yvLTJqG70NIzPxMdZySzEXQI39YgIcz5D4YXrQ.webp){: width="100%" hidden=""}  
 
 
 <button>Example when Precision is favorable to FPR</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/8ZcbFolG4VmYWakNzewSVx4oThTkxP1jS4pGZJ3oUbc.original.fullsize.png){: width="100%" hidden=""}  
+![img](/assets/images/mathpix/8ZcbFolG4VmYWakNzewSVx4oThTkxP1jS4pGZJ3oUbc.webp){: width="100%" hidden=""}  
 
 
 * [ROC in Radiology (Paper)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2698108/)  
@@ -1233,16 +1233,16 @@ Modern NN are __miscalibrated__: not well-calibrated. They tend to be very confi
 __Miscalibration:__ is the discrepancy between model confidence and model accuracy.  
 You assume that if a model gives $$80\%$$ confidence for 100 images, then $$80$$ of them will be accurate and the other $$20$$ will be inaccurate.  
 <button>Miscalibration in Modern Neural Networks</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/boMaW8Wx2tXfUYTJpd-rhcVGWnrtpC4_2AGbXPxtocc.original.fullsize.png){: width="40%"}  
+![img](/assets/images/mathpix/boMaW8Wx2tXfUYTJpd-rhcVGWnrtpC4_2AGbXPxtocc.webp){: width="40%"}  
 
 __Model Confidence:__ probability of correctness.  
 __Calibrated Confidence (softmax scores) $$\hat{p}$$:__ $$\hat{p}$$ represents a true probability.  
 
 <button>Bias of Different Classical ML Models</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/m91-I3AcQ52sbAjr2gzeBlv_SlmZSh5Hb_knOLkTOMk.original.fullsize.png){: width="40%"}  
+![img](/assets/images/mathpix/m91-I3AcQ52sbAjr2gzeBlv_SlmZSh5Hb_knOLkTOMk.webp){: width="40%"}  
 
 <button>Summary On Practical Use of Model Scores (sklearn)</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/f7hsQi4QKi0wejzS4YNwKVf_AaYVjOjqZFdt5UcSvDc.original.fullsize.png){: width="40%"}  
+![img](/assets/images/mathpix/f7hsQi4QKi0wejzS4YNwKVf_AaYVjOjqZFdt5UcSvDc.webp){: width="40%"}  
 
 
 __Probability Calibration:__{: style="color: red"}  
@@ -1254,7 +1254,7 @@ They only respect the _mathematical definition_ (conditions) of what a probabili
 * __Calibration Curves__: A calibration curve plots the predicted probabilities against the actual rate of occurance.  
     I.E. It plots the *__predicted__* probabilities against the *__actual__* probabilities.  
     <button>Example: Rain Prediction with Naive Bayes Model</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/SgB0b51NGZ0_McTgF0d25jWXx43A-cA8MSSco6jvzZA.original.fullsize.png){: width="40%"}  
+    ![img](/assets/images/mathpix/SgB0b51NGZ0_McTgF0d25jWXx43A-cA8MSSco6jvzZA.webp){: width="40%"}  
 
 
 
@@ -1268,7 +1268,7 @@ They only respect the _mathematical definition_ (conditions) of what a probabili
     * __Platt Scaling__: Platt scaling basically fits a logistic regression on the original model's.  
         The closer the calibration curve is to a sigmoid, the more effective the scaling will be in correcting the model.  
         <button>Model Definition</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/F_DDq98LBIJPNFg6AjRQI4OpJJ_ozb4ZM1NdrOaxfOk.original.fullsize.png){: width="40%"}  
+        ![img](/assets/images/mathpix/F_DDq98LBIJPNFg6AjRQI4OpJJ_ozb4ZM1NdrOaxfOk.webp){: width="40%"}  
 
         * __Assumptions__:  
             The sigmoid method assumes the calibration curve can be corrected by applying a sigmoid function to the raw predictions.  
@@ -1281,7 +1281,7 @@ They only respect the _mathematical definition_ (conditions) of what a probabili
 
     * __Isotonic Method__:  The ‘isotonic’ method fits a non-parametric isotonic regressor, which outputs a step-wise non-decreasing function.  
         <button>Objective/Loss</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/XEjg4c6wis3M51_xsrTRzg00BRdtFK8_4CNOd7IcZ-I.original.fullsize.png){: width="40%"}  
+        ![img](/assets/images/mathpix/XEjg4c6wis3M51_xsrTRzg00BRdtFK8_4CNOd7IcZ-I.webp){: width="40%"}  
 
         This method is more general when compared to ‘sigmoid’ as the only restriction is that the mapping function is monotonically increasing. It is thus more powerful as it can correct any monotonic distortion of the un-calibrated model. However, it is more prone to overfitting, especially on small datasets.  
     
@@ -1297,7 +1297,7 @@ They only respect the _mathematical definition_ (conditions) of what a probabili
     E.g. _Platt Scaling_ works better the more the _calibration curve_ resembles a *__sigmoid__*.  
 
     <button>Example of Platt Scaling Failure</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/I8sRhwL5JnmbjJ39hRcuIc5jomlUD4O2rrC1wMA6H6M.original.fullsize.png){: width="40%"}  
+    ![img](/assets/images/mathpix/I8sRhwL5JnmbjJ39hRcuIc5jomlUD4O2rrC1wMA6H6M.webp){: width="40%"}  
 
 
 * [__Multi-Class Support:__](https://scikit-learn.org/stable/modules/calibration.html#multiclass-support){: style="color: blue"}  
@@ -1384,7 +1384,7 @@ __Note:__ The samples that are used to fit the calibrator should not be the same
     1. __Collinearity__ occurs when two predictor variables (e.g., $$x_1$$ and $$x_2$$) in a multiple regression have some correlation.  
     1. __Multicollinearity__ occurs when more than two predictor variables (e.g., $$x_1, x_2, \text{ and } x_3$$) are inter-correlated.  
 1. __What is data normalization and why do we need it?__{: style="color: red"}  
-    ![img](https://cdn.mathpix.com/snip/images/8aNuJetgTgCtv4pvqaI0dr96pDyUmfuX_d1aLK1lmaw.original.fullsize.png){: width="80%"}  
+    ![img](/assets/images/mathpix/8aNuJetgTgCtv4pvqaI0dr96pDyUmfuX_d1aLK1lmaw.webp){: width="80%"}  
 {: hidden=""}
 
 ***

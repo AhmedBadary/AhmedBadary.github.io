@@ -41,13 +41,13 @@ prevLink: /
 
 
 <button>The Scientific Method as an Ongoing Process</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/XCvcfM_6eAB3B5pXgL2IZTyO1FkhciXiaVCcQBjsiAc.original.fullsize.png){: width="100%" hidden=""}  
+![img](/assets/images/mathpix/XCvcfM_6eAB3B5pXgL2IZTyO1FkhciXiaVCcQBjsiAc.webp){: width="100%" hidden=""}  
 
 
 
 __PyTorch:__{: style="color: red"}  
 <button>Packages</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-![img](https://cdn.mathpix.com/snip/images/dq-w7AFpBfdXveRL3uGmnerIGtfIPyeJFRfj2o97XSU.original.fullsize.png){: width="100%" hidden=""}  
+![img](/assets/images/mathpix/dq-w7AFpBfdXveRL3uGmnerIGtfIPyeJFRfj2o97XSU.webp){: width="100%" hidden=""}  
 CNN Tensor Shape: $$[B, C, H, W]$$  
 
 
@@ -309,7 +309,7 @@ CNN Tensor Shape: $$[B, C, H, W]$$
     * __Permutations and Combinations__:  
         * __Permutations of a set of size $$N$$__  $$= N!$$  
         <button>Diagram</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/726OtLVApY6cM75FeWVsxKTNWwN7I3C3OGioTOea9xU.original.fullsize.png){: width="70%" hidden=""}  
+        ![img](/assets/images/mathpix/726OtLVApY6cM75FeWVsxKTNWwN7I3C3OGioTOea9xU.webp){: width="70%" hidden=""}  
     * __Logarithms__:  
         <p>$$\log_x(y) = \dfrac{\ln(y)}{\ln(x)}$$</p>  
     * __The length of a vector $$\mathbf{x}$$  along a direction (projection)__:  
@@ -564,25 +564,25 @@ __NOTES:__
     * __Behavior in the limit of the width:__  
         * In the limit, the network function has a __Gaussian distribution__ at *__initialization__*  
             <button>Plot of 20 random initialization of $$f_{\theta}$$ on the unit circle</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/dWbTf3G6bbXIF7jMNZMD9wbRv2fwXgGYRvvvLCRyjPM.original.fullsize.png){: width="55%" hidden=""}  
+            ![img](/assets/images/mathpix/dWbTf3G6bbXIF7jMNZMD9wbRv2fwXgGYRvvvLCRyjPM.webp){: width="55%" hidden=""}  
         * The effect of GD on a single point $$\boldsymbol{x}_ 0$$ at initialization is to move that point and nearby points slightly  
             <button>graph</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/O3g9y_EIlF4v0KDqkvs3uG3MJC9UG28M0BzkgVseyJY.original.fullsize.png){: width="55%" hidden=""}  
+            ![img](/assets/images/mathpix/O3g9y_EIlF4v0KDqkvs3uG3MJC9UG28M0BzkgVseyJY.webp){: width="55%" hidden=""}  
         * The difference between the two time-steps results in a __smooth spike__ centered at $$\boldsymbol{x}_ 0$$  
             <button>graph</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/q4Hiw3g9THS93MVV_eBJvWLfmEeNuui81mYfzKf-lzM.original.fullsize.png){: width="55%" hidden=""}  
+            ![img](/assets/images/mathpix/q4Hiw3g9THS93MVV_eBJvWLfmEeNuui81mYfzKf-lzM.webp){: width="55%" hidden=""}  
         * The difference is the same for different initializations.  
             <button>graph</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/wi4MRjf0aCh4hIquTJxG-Bqg8Pztg_sIYDOXDJoEwLw.original.fullsize.png){: width="55%" hidden=""}  
+            ![img](/assets/images/mathpix/wi4MRjf0aCh4hIquTJxG-Bqg8Pztg_sIYDOXDJoEwLw.webp){: width="55%" hidden=""}  
         * As we increase the __width__ of the network, they differences become even more similar  
             <button>graph</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/KytLYBbrNPzO76F4dlFYKDf_HcIZ1ZFHbLcIIUxjhd4.original.fullsize.png){: width="55%" hidden=""}  
+            ![img](/assets/images/mathpix/KytLYBbrNPzO76F4dlFYKDf_HcIZ1ZFHbLcIIUxjhd4.webp){: width="55%" hidden=""}  
         * The behavior is __linear__ i.e. adding another datapoint $$\boldsymbol{x}_ 1$$  results in the two spikes being __added up__  
             <button>graph</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/H4sVN01wI0Tc2GWXUmRwM9tgjoUrJb9MeM-VvvXLLfI.original.fullsize.png){: width="100%" hidden=""}   
+            ![img](/assets/images/mathpix/H4sVN01wI0Tc2GWXUmRwM9tgjoUrJb9MeM-VvvXLLfI.webp){: width="100%" hidden=""}   
     * This behavior in the limit can be nicely described by a __kernel__.  
         The __Neural Tangent Kernel (NTK)__:  
-        ![img](https://cdn.mathpix.com/snip/images/Rym-odIEPt0sZJuKmvccyeBFasKNM_LZWm060ONv_cI.original.fullsize.png){: width="30%"}{: .center-image}  
+        ![img](/assets/images/mathpix/Rym-odIEPt0sZJuKmvccyeBFasKNM_LZWm060ONv_cI.webp){: width="30%"}{: .center-image}  
         * __Defined__: in terms of the <span>derivatives of the function wrt the parameters $$\theta$$</span>{: style="color: purple"}  
         * __Describes__: how <span>*modifying* the __network function $$f_{\theta}$$__ at the point $$\boldsymbol{x}$$ will *influence* another point $$\boldsymbol{y}$$</span>{: style="color: purple"}  
     * __Properties__:  
@@ -600,7 +600,7 @@ __NOTES:__
 
             This explains why the effect of GD was so similar for different initializations.    
             <button>graph</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/Pp0Hxm5V_iEZ4U6hbTl5ihRwKKnE7ZpKUaokDEjgls4.original.fullsize.png){: width="50%" hidden=""}  
+            ![img](/assets/images/mathpix/Pp0Hxm5V_iEZ4U6hbTl5ihRwKKnE7ZpKUaokDEjgls4.webp){: width="50%" hidden=""}  
     * Now we have all the tools to fully describe the behavior of the network function during training:   
         * __Ex. Least-Squares Regression on 3 points__:  
             * Start w/ __random Gaussian Process__  
@@ -957,7 +957,7 @@ __NOTES:__
             This happens when: It is not feasible to gather more data  
         2. You cannot fit the __training data__ well even when you increase the capacity of your models as much as you _"feasibly"_ can  
     * <button>Designing Human-Centered AI</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/QMFDyvhLtOO4V5sJ5UXNzc5ykwllgkghEmpqncZ0P4Y.original.fullsize.png){: width="100%" hidden=""}    
+        ![img](/assets/images/mathpix/QMFDyvhLtOO4V5sJ5UXNzc5ykwllgkghEmpqncZ0P4Y.webp){: width="100%" hidden=""}    
     * __Bayesian Deep Learning__:  
         <button>List of Topics</button>{: .showText value="show" onclick="showTextPopHide(event);"}
         * Uncertainty in deep learning,

@@ -2,6 +2,7 @@
 layout: NotesPage
 title: Auto-Encoders
 permalink: /work_files/research/dl/archits/aencdrs
+redirect_from: /work_files/research/dl/aencdrs
 prevLink: /work_files/research/dl.html
 ---
 
@@ -40,7 +41,7 @@ prevLink: /work_files/research/dl.html
     __Using Backpropagation to implement PCA (inefficiently):__{: style="color: red"}  
     <button>Procedure</button>{: .showText value="show" onclick="showText_withParent_PopHide(event);"}
     * Try to make the output be the same as the input in a network with a central bottleneck.  
-        ![img](https://cdn.mathpix.com/snip/images/1mzm8wkDbwLtru-N98SJYffFfFJdjiTv1sl2fczwIGM.original.fullsize.png){: width="30%"}  
+        ![img](/assets/images/mathpix/1mzm8wkDbwLtru-N98SJYffFfFJdjiTv1sl2fczwIGM.webp){: width="30%"}  
     * The activities of the hidden units in the bottleneck form an efficient code.  
     * If the hidden and output layers are linear, it will learn hidden units that are a linear function of the data and minimize the squared reconstruction error.  
         * This is exactly what PCA does.  
@@ -310,7 +311,7 @@ __Notes:__{: style="color: red"}
 
     A very important property of DAEs is that <span>their training criterion (with $$\text { conditionally Gaussian } p(\boldsymbol{x} \vert \boldsymbol{h}))$$ makes the Autoencoder learn a __vector field__ $$(f(\boldsymbol{x}))-\boldsymbol{x}$$) that estimates the __score of the data distribution__</span>{: style="color: goldenrod"}.  
     <button>Vector Field Learning and the Score of $$p_{\text{data}}$$</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/QSRS3G3sT_oO--ZqNJMU8Oub6_etW0n4gHg-0EPSRd8.original.fullsize.png){: width="100%" hidden=""}   
+    ![img](/assets/images/mathpix/QSRS3G3sT_oO--ZqNJMU8Oub6_etW0n4gHg-0EPSRd8.webp){: width="100%" hidden=""}   
     __Continuous Valued $$\boldsymbol{x}$$:__  
     For continuous-valued $$\boldsymbol{x}$$, the denoising criterion with __Gaussian corruption__ and __reconstruction distribution__ yields an __estimator of the score that is applicable to general encoder and decoder parametrizations__ _(Alain and Bengio, 2013)_.  
     This means a _generic encoder-decoder architecture_ may be made to _estimate the score_ by training with the __squared error criterion__,   
@@ -319,7 +320,7 @@ __Notes:__{: style="color: red"}
     <p>$$C(\tilde{\mathbf{x}}=\tilde{\boldsymbol{x}} \vert \boldsymbol{x})=\mathcal{N}\left(\tilde{\boldsymbol{x}} ; \mu=\boldsymbol{x}, \Sigma=\sigma^{2} I\right)$$</p>  
     with noise variance $$\sigma^{2}$$.  
     <button>Illustration for continuous $$\boldsymbol{x}$$</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/nboAnloEXDY7mMvx9vXkkm5Zt-jf46fRNPieG_mAh78.original.fullsize.png){: width="100%" hidden=""}   
+    ![img](/assets/images/mathpix/nboAnloEXDY7mMvx9vXkkm5Zt-jf46fRNPieG_mAh78.webp){: width="100%" hidden=""}   
     __Guarantees:__  
     In general, there is no guarantee that the reconstruction $$g(f(\boldsymbol{x}))$$ minus the input $$\boldsymbol{x}$$ corresponds to the gradient of any function, let alone to the score. That is why the early results (Vincent, 2011) are specialized to particular parametrizations where $$g(f(\boldsymbol{x}))-\boldsymbol{x}$$ may be obtained by taking the derivative of another function. Kamyshanska and Memisevic $$(2015)$$ generalized the results of Vincent $$(2011)$$ by identifying a family of shallow Autoencoders such that $$g(f(\boldsymbol{x}))-\boldsymbol{x}$$ corresponds to a score for all members of the family.  
 
@@ -335,7 +336,7 @@ __Notes:__{: style="color: red"}
 
     __Historical Perspective:__{: style="color: red"}  
     <button>Discussion</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/w3Nopzr4Q_GY4rYMFqN1s8eq-aiGy47eYyOCOcLHQqo.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/w3Nopzr4Q_GY4rYMFqN1s8eq-aiGy47eYyOCOcLHQqo.webp){: width="100%" hidden=""}  
     <br>
 
 
@@ -391,7 +392,7 @@ __Notes:__{: style="color: red"}
         Since, Ideally, these tangent directions should correspond to real variations in the data.  
         For example, a CAE applied to images should learn tangent vectors that show how the image changes as objects in the image gradually change pose.  
         <button>Estimated Tangent Vectors of the Manifold</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/2KaOUhQBjXy2N_cP2DgVDA5PI1ggqOK1StFn2NR8t0c.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/2KaOUhQBjXy2N_cP2DgVDA5PI1ggqOK1StFn2NR8t0c.webp){: width="100%" hidden=""}  
 
 
     __Issues with Contractive Penalties:__{: style="color: red"}{: #bodyContents35issues_ctrctv_pnlt}  

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 'Ahmad Badray'
+title: 'Ahmad Badary'
 tagline: 'Main Page'
 ---
 
@@ -140,7 +140,7 @@ Interesting Links:
 
 * [Questions Today](/work_files/research/prep_qs_today)  
 * [Answers Today](/work_files/research/answers_today)  
-* [qs2](work_files/research/qs2)      
+* [qs2](/work_files/research/qs2)      
 * [ans2](/work_files/research/ans2)  
 
 <br />
@@ -212,6 +212,8 @@ Quick Links:
 * [Probability Theory Review](/work_files/research/dl/theory/probability)  
 -->
 
+
+#### [Note on Copyrights](/copyrights)
 
 <div id="home">
   <h1></h1>

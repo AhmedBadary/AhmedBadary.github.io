@@ -77,7 +77,7 @@ prevLink: /work_files/research/math/calc.html
     
     __Generalization to Manifolds:__{: style="color: red"}  
     <button>Manifold Equations</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/T9qXN12UsjttUJnt3pNYnGOTiTca4dXex-BD2vLpRLk.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/T9qXN12UsjttUJnt3pNYnGOTiTca4dXex-BD2vLpRLk.webp){: width="100%" hidden=""}  
 
 
     __Beltrami Identity:__{: style="color: red"}  

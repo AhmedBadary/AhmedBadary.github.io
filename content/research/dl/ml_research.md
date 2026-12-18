@@ -188,7 +188,7 @@ prevLink: /work_files/research/
         1. Semantic Parsing
         1. Commonsense Reasoning
     * <button>Q/A Examples</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/dOTMhfoYBQNQ3s3vIF3dwh6HMhEqOg1F5ymAF39k1V4.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/dOTMhfoYBQNQ3s3vIF3dwh6HMhEqOg1F5ymAF39k1V4.webp){: width="100%" hidden=""}  
     * __Meta-Supervised Learning__: From $$\{x, y\}$$ to $$\{x, t, y\}$$ ($$t$$ is the task)  
     * Use a question, $$q$$, as a natural description of the task, $$t$$, to allow the model to use linguistic information to connect tasks  
     * $$y$$ is the answer to $$q$$ and $$x$$ is the context necessary to answer $$q$$  

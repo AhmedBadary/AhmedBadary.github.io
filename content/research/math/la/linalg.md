@@ -64,7 +64,7 @@ prevLink: /work_files/research/dl/nlp.html
 
     For the purposes of this treatment, think about a vector as an _arrow_ inside a __coordinate system__  with its' _tail_ at the *__origin__*:  
     <button>Vector</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/UmqicBBCkZNLYE0wLmgNlBF4JYfPGGE3T53OuWEmGvI.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/UmqicBBCkZNLYE0wLmgNlBF4JYfPGGE3T53OuWEmGvI.webp){: width="100%" hidden=""}  
     {: hidden=""}
 
 
@@ -73,7 +73,7 @@ prevLink: /work_files/research/dl/nlp.html
     Each coordinate at the $$i$$th index tells you how many _"steps"_ to take in that dimension ($$i$$th dimension).  
     E.g. for the $$2-$$D case, the first coordinate dictates the steps in the $$x$$ dimension, and the second coordinate the steps in the $$y$$ dimension.  
     <button>Example 2D</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/Elldl45_uEEsD-8yA1yo93ZuI3tuwa9xjzHYIcGWr9U.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/Elldl45_uEEsD-8yA1yo93ZuI3tuwa9xjzHYIcGWr9U.webp){: width="100%" hidden=""}  
 
     You can completely specify a vector with its list of coordinates (uniquely).  
 
@@ -86,18 +86,18 @@ prevLink: /work_files/research/dl/nlp.html
     * Draw an arrow from the _tail_ of $$\overrightarrow{\mathbf{v}}$$ to the _new tip_ of $$\overrightarrow{\mathbf{w}}$$.  
     * This new arrow (vector) is the sum
     <button>example</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/TTkkCYHhSV_H6Ra3GRbOcvE1urAkBv9rYJSVJK1e4rA.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/TTkkCYHhSV_H6Ra3GRbOcvE1urAkBv9rYJSVJK1e4rA.webp){: width="100%" hidden=""}  
     * __Intuition:__{: style="color: blue"}  
         Essentially, you are taking a step in the first vector direction then another step in the second vector direction.  You can do so by moving the tail of the second vector to the tip of the first vector, essentially taking a step in that direction, then take a step in the direction (and length) of the second vector:  
         <button>Visualization</button>{: .showText value="show" onclick="showTextPopHide(event);"}
         ![img](/main_files/math/la/linalg/vector_addition_intuition.gif){: width="60%" hidden=""}  
 
     * __Vector Addition Numerically:__{: style="color: blue"}  
-        ![img](https://cdn.mathpix.com/snip/images/4Z81bQcbzCd4BXoTJvFvarxKzR4ySkUVrIFHmLeAVnk.original.fullsize.png){: width="80%"}  
+        ![img](/assets/images/mathpix/4Z81bQcbzCd4BXoTJvFvarxKzR4ySkUVrIFHmLeAVnk.webp){: width="80%"}  
 
 
     __Scalar Multiplication:__{: style="color: red"}  
-    ![img](https://cdn.mathpix.com/snip/images/sePiRB-OEtiKddOAvgGJ9ZsUCUA8yl9h4WszpfgjHGw.original.fullsize.png){: width="80%"}  
+    ![img](/assets/images/mathpix/sePiRB-OEtiKddOAvgGJ9ZsUCUA8yl9h4WszpfgjHGw.webp){: width="80%"}  
 
 
 3. **Span:**{: style="color: SteelBlue"}{: .bodyContents1 #bodyContents13}  
@@ -195,14 +195,14 @@ prevLink: /work_files/research/dl/nlp.html
     Equivalently, _Are matrices associative?_  Yes, function composition is associative: $$f \circ(g \circ h) = (f \circ g) \circ h$$   
 
 
-    ![img](https://cdn.mathpix.com/snip/images/ZYp1ZL39v2kgOdZTN5KCkcNbnuUK8rOVTeh_gBgQXAk.original.fullsize.png){: width="60%"}  
+    ![img](/assets/images/mathpix/ZYp1ZL39v2kgOdZTN5KCkcNbnuUK8rOVTeh_gBgQXAk.webp){: width="60%"}  
 
 
     E.g. __Applying two transformations, a Rotation and a Shear:__{: style="color: red"}  
     Instead of computing the __Matrix-Vector product__ first, then another __Matrix-Vector product__ on the resulting vector, we can *__combine/compose__* the two __transformations/matrices__ into one new *__composition matrix__* that specifies the new coordinates after applying the two transformations:  
-    ![img](https://cdn.mathpix.com/snip/images/PNa-fCtDnMWPINvGu1f9QMboxBWuk9jZfCEYDXqGbzg.original.fullsize.png){: width="50%"}  
+    ![img](/assets/images/mathpix/PNa-fCtDnMWPINvGu1f9QMboxBWuk9jZfCEYDXqGbzg.webp){: width="50%"}  
     where the *__composition matrix__* is the *__Product__* __of the two matrices__:  
-    ![img](https://cdn.mathpix.com/snip/images/uRugAK1YebxnsNk_jdxvQD9wvEZtLnLSFzd2p1FczSk.original.fullsize.png){: width="50%"}  
+    ![img](/assets/images/mathpix/uRugAK1YebxnsNk_jdxvQD9wvEZtLnLSFzd2p1FczSk.webp){: width="50%"}  
 
     <button>Matrix Multiplication (Composition) Explained</button>{: .showText value="show" onclick="showTextPopHide(event);"}
      ![img](/main_files/math/la/linalg/Matrix_Multiplication.gif){: width="80%" hidden=""}   
@@ -222,13 +222,13 @@ prevLink: /work_files/research/dl/nlp.html
     __Visualization:__{: style="color: red"}  
     * __Examples of NON-linear Transformations:__{: style="color: blue"}  
         <button>Breaks first rule</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/7d1c_Jc99wme2hsbF5ZWTRQb9W-uxU3un8jJ_CNRDUY.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/7d1c_Jc99wme2hsbF5ZWTRQb9W-uxU3un8jJ_CNRDUY.webp){: width="100%" hidden=""}  
 
         <button>Breaks second rule</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/_P-t1J52sWH0fgXer96UEQ77TyCA8vIuDU5OsUhnZGs.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/mp_P-t1J52sWH0fgXer96UEQ77TyCA8vIuDU5OsUhnZGs.webp){: width="100%" hidden=""}  
 
         <button>Breaks first rule but only on diagonal lines</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-        ![img](https://cdn.mathpix.com/snip/images/btfvED_Np-hxPIysD2KKYi7suvwZLlRJtBzGxqAmDVc.original.fullsize.png){: width="100%" hidden=""}  
+        ![img](/assets/images/mathpix/btfvED_Np-hxPIysD2KKYi7suvwZLlRJtBzGxqAmDVc.webp){: width="100%" hidden=""}  
 
     * The new coordinates of the basis vectors $$\hat{\imath}, \hat{\jmath}$$ allow us to deduce where every vector is going to land after the transformation, by deducing the linear transformation/function on each basis vector.  
         So, if a vector $$\overrightarrow{\mathbf{v}}$$ - defined as some linear combination of $$\hat{\imath}, \hat{\jmath}$$:  
@@ -283,9 +283,9 @@ prevLink: /work_files/research/dl/nlp.html
     Usefullness of LA:
 
     __Linear System of Equations:__{: style="color: red"}  
-    ![img](https://cdn.mathpix.com/snip/images/wQXF7sx1lI7v_rTlzqUafEia9y5WNP98vz4UarIkNqE.original.fullsize.png){: width="80%"}{: .center-image}  
+    ![img](/assets/images/mathpix/wQXF7sx1lI7v_rTlzqUafEia9y5WNP98vz4UarIkNqE.webp){: width="80%"}{: .center-image}  
     <button>Linear System of Equations</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-    ![img](https://cdn.mathpix.com/snip/images/NRSwQoxtgSkk15ua28mpzYxmlupyKStNl46BF7axbTI.original.fullsize.png){: width="100%" hidden=""}  
+    ![img](/assets/images/mathpix/NRSwQoxtgSkk15ua28mpzYxmlupyKStNl46BF7axbTI.webp){: width="100%" hidden=""}  
 
     * __Intuition:__{: style="color: blue"}  
         * The __Matrix__ $$A$$ is a *__Linear Transformation__*  
@@ -320,7 +320,7 @@ prevLink: /work_files/research/dl/nlp.html
 
     * __Solution when the Determinant is Zero:__{: style="color: blue"}  It is still possible that a solution exists even when the Determinant is Zero.  
     This happens in the (_lucky_) case that the vector $$\mathrm{v}$$ (on the RHS) "lives" on the line (squashed space):  
-        ![img](https://cdn.mathpix.com/snip/images/OSMKQi7nay1Rp-8me67aq27creMilXa6rYpZbMnbUHE.original.fullsize.png){: width="60%"}  
+        ![img](/assets/images/mathpix/OSMKQi7nay1Rp-8me67aq27creMilXa6rYpZbMnbUHE.webp){: width="60%"}  
         Note: the green and red vectors are the transformed basis vectors.  
 
         * This becomes more and more unlikely as the *__Rank__* of the __output__ gets lower  

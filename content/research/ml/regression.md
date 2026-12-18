@@ -127,23 +127,23 @@ __Notes:__{: style="color: red"}
 
 LR, MINIMIZING the ERROR FUNCTION (DERIVATION):
 
-![img](https://cdn.mathpix.com/snip/images/FxOcuLio3ZJgakqUosa6gzlwSedcQ9f0u1r1EWwX61Y.original.fullsize.png){: width="80%"}  
+![img](/assets/images/mathpix/FxOcuLio3ZJgakqUosa6gzlwSedcQ9f0u1r1EWwX61Y.webp){: width="80%"}  
 
 
 Linear Classification and Regression, and Non-Linear Transformations:
 
-![img](https://cdn.mathpix.com/snip/images/BNtlfHRKlr1T4xhU-_Kdb7cJWcAhXkdnay_GXrPhQqY.original.fullsize.png){: width="80%"}  
+![img](/assets/images/mathpix/BNtlfHRKlr1T4xhU-_Kdb7cJWcAhXkdnay_GXrPhQqY.webp){: width="80%"}  
 
 
 A Third Linear Model - __Logistic Regression__: 
-![img](https://cdn.mathpix.com/snip/images/BHidkun9EmJYfsSSUAT1m60k6ZGI1Xy-32kU8CGQzx4.original.fullsize.png){: width="80%"}  
+![img](/assets/images/mathpix/BHidkun9EmJYfsSSUAT1m60k6ZGI1Xy-32kU8CGQzx4.webp){: width="80%"}  
 
 
 Logistic Regression Algorithm:  
-![img](https://cdn.mathpix.com/snip/images/9qmfgWQSodRPyG71IMYwASp7hThtrd0mMpyc8qAvORg.original.fullsize.png){: width="80%"}  
+![img](/assets/images/mathpix/9qmfgWQSodRPyG71IMYwASp7hThtrd0mMpyc8qAvORg.webp){: width="80%"}  
 
 
 
 Summary of Linear Models:
 
-![img](https://cdn.mathpix.com/snip/images/sbDrR-d0nh2UeqYtiToJomw5UBsTjFa6DufsFpkUhR8.original.fullsize.png){: width="80%"}  
+![img](/assets/images/mathpix/sbDrR-d0nh2UeqYtiToJomw5UBsTjFa6DufsFpkUhR8.webp){: width="80%"}  

@@ -1,0 +1,438 @@
+/* ==========================================================================
+   site.css: reading-experience layer on top of the Cayman styles.
+   Dark mode, the contents sidebar, search, and small mobile fixes.
+   Loaded after every other stylesheet, so it wins ties.
+   ========================================================================== */
+
+/* ---- Colour tokens ------------------------------------------------------ */
+:root {
+  --bg: #ffffff;
+  --text: #111111;
+  --muted: #6a737d;
+  --link: #1e6bb8;
+  --heading: #159957;
+  --rule: #eff0f1;
+  --border: #e1e4e8;
+  --code-bg: #f3f6fa;
+  --code-text: #567482;
+  --panel-bg: #f4f6f8;
+  --panel-hover: #e8edf2;
+  --toc-active: #159957;
+  --shadow: 0 10px 30px rgba(15, 23, 42, 0.18);
+  --mark: #fff3a3;
+  --accent: #157878;
+  --toc-w: 290px;
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --bg: #14181f;
+  --text: #dfe3ea;
+  --muted: #9aa4b2;
+  --link: #6cb6ff;
+  --heading: #4fd1a1;
+  --rule: #2a313c;
+  --border: #303846;
+  --code-bg: #1d232d;
+  --code-text: #b8c7d4;
+  --panel-bg: #1b2029;
+  --panel-hover: #252c38;
+  --toc-active: #4fd1a1;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+  --mark: #5a4b00;
+  --accent: #4fd1a1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14181f;
+    --text: #dfe3ea;
+    --muted: #9aa4b2;
+    --link: #6cb6ff;
+    --heading: #4fd1a1;
+    --rule: #2a313c;
+    --border: #303846;
+    --code-bg: #1d232d;
+    --code-text: #b8c7d4;
+    --panel-bg: #1b2029;
+    --panel-hover: #252c38;
+    --toc-active: #4fd1a1;
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+    --mark: #5a4b00;
+    --accent: #4fd1a1;
+    color-scheme: dark;
+  }
+}
+
+/* ---- Base colours (override Cayman's hard-coded ones) ------------------- */
+html { background: var(--bg); scroll-padding-top: 1rem; }
+body { background: var(--bg); color: var(--text); }
+a { color: var(--link); }
+.main-content h1, .main-content h2, .main-content h3,
+.main-content h4, .main-content h5, .main-content h6 { color: var(--heading); }
+.main-content code { color: var(--code-text); background-color: var(--code-bg); }
+.main-content pre { color: var(--code-text); background-color: var(--code-bg); border-color: var(--border); }
+.main-content pre > code { color: var(--code-text); }
+.main-content blockquote { color: var(--muted); border-left-color: var(--border); }
+.main-content table th, .main-content table td { border-color: var(--border); }
+.main-content hr { background-color: var(--rule); }
+.site-footer { border-top-color: var(--rule); }
+.site-footer-credits { color: var(--muted); }
+.message { color: var(--muted); background-color: var(--panel-bg); }
+.TOC { background: var(--panel-bg); border-radius: 8px; }
+
+/* Long TOC entries used to overlap: Cayman gave every item a fixed height. */
+.TOC li { height: auto; min-height: 25px; line-height: 1.6; }
+
+/* ---- Navigation bar ----------------------------------------------------- */
+.main-nav { position: relative; }
+.main-nav-items a { color: var(--link); }
+.main-nav-items li.nav-tools { margin-left: 14px; }
+.nav-tools { display: inline-flex; gap: 6px; vertical-align: middle; }
+.nav-tool {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 10px;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1;
+  color: var(--muted);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  position: relative;
+  top: -3px;
+}
+.nav-tool .fa { font-size: 15px; }
+.nav-tool:hover, .nav-tool:focus-visible { color: var(--text); background: var(--panel-hover); }
+.nav-tool kbd {
+  font: 11px/1 Consolas, Menlo, monospace;
+  padding: 3px 5px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--muted);
+}
+/* Pages without the menu (homework, editable) get the tools in a corner. */
+.nav-tools.floating { position: fixed; top: 10px; right: 12px; z-index: 50; }
+@media (max-width: 767px) {
+  .main-nav-items li.nav-tools { display: flex; justify-content: center; margin: 8px 0 4px; }
+  .nav-tool kbd { display: none; }
+  .nav-tool { top: 0; }
+}
+
+/* The logo is dark blue on transparent; give it a light chip in dark mode. */
+:root[data-theme="dark"] .main-nav-logo img { background: #e9eef3; border-radius: 8px; padding: 2px 6px; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .main-nav-logo img { background: #e9eef3; border-radius: 8px; padding: 2px 6px; }
+}
+
+/* Long unbroken titles (one has a raw URL in it) must not widen the page. */
+.page-header .project-name, .page-header .project-tagline { overflow-wrap: anywhere; }
+
+/* Inline math too wide for its line: js/site.js marks it and it scrolls. */
+mjx-container.math-scroll { display: block !important; max-width: 100%; overflow-x: auto; overflow-y: hidden; }
+
+/* Phones: the three header buttons sit in one row instead of a tall stack. */
+@media screen and (max-width: 42em) {
+  .page-header .btn { display: inline-block; width: auto; margin: 0 .25rem .5rem; padding: .5rem .8rem; }
+  .page-header .btn + .btn { margin-top: 0; margin-left: .25rem; }
+}
+
+/* ---- Images and embeds -------------------------------------------------- */
+.main-content img { height: auto; }
+.popup_website_container { max-width: 100%; }
+.main-content iframe { max-width: 100%; }
+
+/* ---- Math --------------------------------------------------------------- */
+/* If an equation still can't fit, scroll it rather than the whole page. */
+mjx-container[jax][display="true"] { max-width: 100%; min-width: 0 !important; overflow-x: auto !important; overflow-y: hidden !important; padding: 2px 0; }
+
+/* ---- Contents sidebar (built by js/site.js) ----------------------------- */
+.toc-sidebar { display: none; }
+.toc-sidebar h2 {
+  margin: 0 0 .6rem;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.toc-sidebar ol { list-style: none; margin: 0; padding: 0; }
+.toc-sidebar li { margin: 0; line-height: 1.35; }
+.toc-sidebar a {
+  display: block;
+  padding: 4px 8px;
+  border-left: 2px solid transparent;
+  border-radius: 0 6px 6px 0;
+  color: var(--muted);
+  text-decoration: none;
+}
+.toc-sidebar a:hover { color: var(--text); background: var(--panel-hover); }
+.toc-sidebar .toc-l1 > a { color: var(--text); font-weight: 700; font-size: 14px; margin-top: 8px; }
+.toc-sidebar .toc-l2 > a { font-size: 13px; padding-left: 18px; }
+.toc-sidebar a.active { color: var(--toc-active); border-left-color: var(--toc-active); background: var(--panel-hover); }
+.toc-sidebar .toc-l1 > a.active { color: var(--toc-active); }
+/* Only the section being read shows its sub-items (all show if JS can't tell). */
+.toc-sidebar.collapsing .toc-l1:not(.open) > ol { display: none; }
+
+/* Wide screens: sticky column to the left of the note. */
+@media (min-width: 1200px) {
+  body.has-toc .note-layout {
+    display: grid;
+    grid-template-columns: var(--toc-w) minmax(0, 1fr);
+    align-items: start;
+    max-width: calc(var(--toc-w) + 70rem);
+    margin: 0 auto;
+  }
+  body.has-toc .note-layout .main-content { margin: 0; padding: 2rem 3rem 2rem 2.5rem; max-width: 70rem; }
+  body.has-toc .toc-sidebar {
+    display: block;
+    position: sticky;
+    top: 0;
+    max-height: 100vh;
+    overflow-y: auto;
+    padding: 2rem 0 2rem 1rem;
+    font-size: 14px;
+    scrollbar-width: thin;
+  }
+  .toc-fab { display: none !important; }
+}
+
+/* Narrow screens: a floating button opens the contents as a drawer. */
+.toc-fab, .to-top {
+  position: fixed;
+  right: 16px;
+  z-index: 40;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  font-size: 18px;
+  color: #fff;
+  background: var(--accent);
+  border: 0;
+  border-radius: 50%;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+}
+.toc-fab { bottom: 72px; }
+.to-top { bottom: 18px; }
+body.has-toc .toc-fab { display: inline-flex; }
+.to-top.show { display: inline-flex; }
+:root[data-theme="dark"] .toc-fab, :root[data-theme="dark"] .to-top { color: #0d1117; }
+
+@media (max-width: 1199px) {
+  body.toc-open .toc-sidebar {
+    display: block;
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: 60;
+    width: min(86vw, 340px);
+    padding: 1.25rem 1rem 2rem;
+    overflow-y: auto;
+    font-size: 15px;
+    background: var(--bg);
+    box-shadow: var(--shadow);
+  }
+  body.toc-open .toc-backdrop { display: block; }
+}
+.toc-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 55;
+  background: rgba(0, 0, 0, .35);
+}
+
+/* Reading progress, across the top of the window. */
+.read-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 70;
+  height: 3px;
+  width: 0;
+  background: linear-gradient(90deg, #155799, #159957);
+  pointer-events: none;
+}
+
+/* Link icon that appears next to a section title on hover. */
+.section-link {
+  margin-left: .35em;
+  font-size: .8em;
+  color: var(--muted) !important;
+  text-decoration: none !important;
+  opacity: 0;
+  transition: opacity .15s;
+}
+*:hover > .section-link, .section-link:focus { opacity: 1; }
+
+/* ---- Homepage: the topic list as cards ---------------------------------- */
+.page-home .main-content { max-width: 80rem; }
+.page-home .main-content > ul:first-of-type {
+  columns: 3 290px;
+  column-gap: 18px;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+.page-home .main-content > ul:first-of-type > li {
+  display: inline-block;          /* keeps each card in one column */
+  width: 100%;
+  margin: 0 0 18px;
+  padding: 14px 18px 12px;
+  break-inside: avoid;
+  line-height: 1.45;
+  background: var(--panel-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.page-home .main-content > ul:first-of-type > li > strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 1.05rem;
+  letter-spacing: .01em;
+}
+.page-home .main-content > ul:first-of-type > li > ul { margin: 0; padding-left: 1.1em; }
+.page-home .main-content > ul:first-of-type li li { margin: 3px 0; font-size: .95rem; line-height: 1.4; }
+.page-home .main-content > ul:first-of-type li li::marker { color: var(--muted); }
+.home-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto 1.75rem;
+  padding: 12px 16px;
+  font: inherit;
+  font-size: 1rem;
+  color: var(--muted);
+  text-align: left;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, .08);
+  cursor: text;
+}
+.home-search:hover { border-color: var(--link); }
+.home-search kbd { margin-left: auto; font: 12px/1 Consolas, Menlo, monospace; padding: 3px 6px; border: 1px solid var(--border); border-radius: 4px; }
+
+/* ---- 404 ----------------------------------------------------------------- */
+.page-404 .main-content { text-align: center; min-height: 40vh; }
+.suggest-404 { max-width: 640px; margin: 2rem auto 0; text-align: left; }
+.suggest-404 h3 { font-size: 1rem; color: var(--muted); font-weight: 600; margin-bottom: .5rem; }
+.suggest-404 ul { list-style: none; padding: 0; margin: 0; }
+.suggest-404 li { padding: .5rem .75rem; border: 1px solid var(--border); border-radius: 10px; margin-bottom: .5rem; background: var(--panel-bg); }
+.suggest-404 li a { font-weight: 600; display: block; }
+.suggest-404 li code { display: block; line-height: 1.3; margin-top: .2rem; font-size: .8rem; color: var(--muted); background: none; padding: 0; overflow-wrap: anywhere; }
+
+/* ---- Search ------------------------------------------------------------- */
+.search-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: none;
+  padding: 8vh 16px 16px;
+  background: rgba(10, 14, 20, .45);
+}
+.search-overlay.open { display: block; }
+.search-box {
+  max-width: 720px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+.search-input-row { display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-bottom: 1px solid var(--border); }
+.search-input-row .fa { color: var(--muted); }
+.search-input {
+  flex: 1;
+  min-width: 0;
+  font: inherit;
+  font-size: 18px;
+  color: var(--text);
+  background: transparent;
+  border: 0;
+  outline: none;
+}
+.search-close { font: inherit; font-size: 13px; color: var(--muted); background: none; border: 1px solid var(--border); border-radius: 6px; padding: 2px 8px; cursor: pointer; }
+.search-results { max-height: 62vh; margin: 0; padding: 6px; overflow-y: auto; list-style: none; }
+.search-results li { margin: 0; line-height: 1.4; }
+.search-results a { display: block; padding: 10px 12px; color: var(--text); text-decoration: none; border-radius: 8px; }
+.search-results a:hover, .search-results a.sel { background: var(--panel-hover); }
+.search-results .r-page { font-size: 12px; color: var(--muted); }
+.search-results .r-title { display: block; font-weight: 700; color: var(--link); }
+.search-results .r-snip { display: block; margin-top: 2px; font-size: 14px; color: var(--muted); }
+.search-results mark { color: inherit; background: var(--mark); border-radius: 2px; }
+.search-status { padding: 14px 18px; font-size: 14px; color: var(--muted); }
+.search-hint { padding: 8px 16px; font-size: 12px; color: var(--muted); border-top: 1px solid var(--border); }
+
+/* ---- Dark mode: inline colours written into the notes ------------------- */
+/* The notes colour labels with style="color: …". Darker ones are lifted so
+   they stay readable on the dark background; the hues stay the same. */
+:root[data-theme="dark"] [style*="color: SteelBlue" i] { color: #79aee0 !important; }
+:root[data-theme="dark"] [style*="color: red" i]       { color: #ff7b72 !important; }
+:root[data-theme="dark"] [style*="color: blue" i]      { color: #82a8ff !important; }
+:root[data-theme="dark"] [style*="color: purple" i]    { color: #d2a8ff !important; }
+:root[data-theme="dark"] [style*="color: darkred" i]   { color: #ff9a8f !important; }
+:root[data-theme="dark"] [style*="color: green" i]     { color: #56d364 !important; }
+:root[data-theme="dark"] [style*="color: mediumblue" i]{ color: #8fb0ff !important; }
+:root[data-theme="dark"] [style*="color: darkmagenta" i]{ color: #e58fe5 !important; }
+:root[data-theme="dark"] [style*="color: crimson" i]   { color: #ff7b8c !important; }
+:root[data-theme="dark"] [style*="color: olive" i]     { color: #c9c95a !important; }
+:root[data-theme="dark"] [style*="color: brown" i]     { color: #e3a08f !important; }
+:root[data-theme="dark"] [style*="color: black" i]     { color: var(--text) !important; }
+:root[data-theme="dark"] .blue                          { color: #82a8ff; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) [style*="color: SteelBlue" i] { color: #79aee0 !important; }
+  :root:not([data-theme="light"]) [style*="color: red" i]       { color: #ff7b72 !important; }
+  :root:not([data-theme="light"]) [style*="color: blue" i]      { color: #82a8ff !important; }
+  :root:not([data-theme="light"]) [style*="color: purple" i]    { color: #d2a8ff !important; }
+  :root:not([data-theme="light"]) [style*="color: darkred" i]   { color: #ff9a8f !important; }
+  :root:not([data-theme="light"]) [style*="color: green" i]     { color: #56d364 !important; }
+  :root:not([data-theme="light"]) [style*="color: mediumblue" i]{ color: #8fb0ff !important; }
+  :root:not([data-theme="light"]) [style*="color: darkmagenta" i]{ color: #e58fe5 !important; }
+  :root:not([data-theme="light"]) [style*="color: crimson" i]   { color: #ff7b8c !important; }
+  :root:not([data-theme="light"]) [style*="color: olive" i]     { color: #c9c95a !important; }
+  :root:not([data-theme="light"]) [style*="color: brown" i]     { color: #e3a08f !important; }
+  :root:not([data-theme="light"]) [style*="color: black" i]     { color: var(--text) !important; }
+  :root:not([data-theme="light"]) .blue                          { color: #82a8ff; }
+}
+
+/* Screenshots of slides and equations are white; dim them a touch at night. */
+:root[data-theme="dark"] .main-content img { filter: brightness(.88); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .main-content img { filter: brightness(.88); }
+}
+
+/* Syntax highlighting (Cayman's colours assume a light background). */
+:root[data-theme="dark"] .highlight { background-color: var(--code-bg); }
+:root[data-theme="dark"] .highlight .k, :root[data-theme="dark"] .highlight .kd,
+:root[data-theme="dark"] .highlight .kn, :root[data-theme="dark"] .highlight .kc,
+:root[data-theme="dark"] .highlight .o, :root[data-theme="dark"] .highlight .ow { color: #ff7b72; }
+:root[data-theme="dark"] .highlight .nf, :root[data-theme="dark"] .highlight .nc { color: #d2a8ff; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .highlight { background-color: var(--code-bg); }
+  :root:not([data-theme="light"]) .highlight .k, :root:not([data-theme="light"]) .highlight .kd,
+  :root:not([data-theme="light"]) .highlight .kn, :root:not([data-theme="light"]) .highlight .kc,
+  :root:not([data-theme="light"]) .highlight .o, :root:not([data-theme="light"]) .highlight .ow { color: #ff7b72; }
+  :root:not([data-theme="light"]) .highlight .nf, :root:not([data-theme="light"]) .highlight .nc { color: #d2a8ff; }
+}
+
+/* ---- Print: just the note ----------------------------------------------- */
+@media print {
+  .main-nav, .nav-tools, .toc-sidebar, .toc-fab, .to-top, .read-progress, .search-overlay, .page-header .btn { display: none !important; }
+  body.has-toc .note-layout { display: block; }
+  .page-header { background: none !important; color: #000; padding: 0 0 1rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+}

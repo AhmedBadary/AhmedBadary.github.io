@@ -19,15 +19,15 @@ prevLink: /work_files/research/conv_opt.html
 ***
 ***
 
-![img](gauss.png){: width="100%"}
+![img](/main_files/gauss.png){: width="100%"}
 
 ***
 
-![img](1.png){: width="100%"}
+![img](/main_files/1.png){: width="100%"}
 
 ***
 
-![img](2.png){: width="100%"}
+![img](/main_files/2.png){: width="100%"}
 
 
 ## Linear Functions and Transformations, and Maps
@@ -129,7 +129,7 @@ prevLink: /work_files/research/conv_opt.html
 
 ***
 
-![img](4.png){: width="100%"}
+![img](/main_files/4.png){: width="100%"}
 
 ***
 

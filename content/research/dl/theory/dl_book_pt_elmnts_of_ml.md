@@ -703,7 +703,7 @@ or
         (Many other similarly generic assumptions can further improve deep learning algorithms).  
         * __Further Reading:__ (on the exponential gain) Sections: 6.4.1, 15.4 and 15.5.  
         * <button>Why generic assumptions not specific assumptions!</button>{: .showText value="show" onclick="showTextPopHide(event);"}
-            ![img](https://cdn.mathpix.com/snip/images/DTU41jDkYGq9GOYNcjQIlWKb9DuU-CSiEMczWRg4fAM.original.fullsize.png){: width="100%" hidden=""}  
+            ![img](/assets/images/mathpix/DTU41jDkYGq9GOYNcjQIlWKb9DuU-CSiEMczWRg4fAM.webp){: width="100%" hidden=""}  
 
     
 
