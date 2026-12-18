@@ -213,6 +213,8 @@ Quick Links:
 -->
 
 
+#### [Note on Copyrights](/copyrights)
+
 <div id="home">
   <h1></h1>
   Will be updated soon!

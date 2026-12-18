@@ -1,7 +1,7 @@
 ---
 layout: NotesPage
-title: HW 1
-permalink: /work_files/dev/cs/hw
+title: HW 2
+permalink: /work_files/dev/cs/hw2
 prevLink: /work_files/dev/cs.html
 ---
 
@@ -16,24 +16,46 @@ e) False
 There are no "slip days".
 
 
-\\
-
-\\
-
-\\
-
-\\
-
-\\
-
-\\
-
-\\
-
-\\
 
 
-\\
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ***
 
@@ -73,7 +95,7 @@ c) AES and ECB are invertible. And Notice that our hash is secure so no collisio
 d) Two hashes will have same first 16b is very very unlikely 1/2^128, The hash, now, conceals the identity of the block.
 
 
-## Q.5)
+## Q.6)
 
 a) $$S^3 = M \text{mod } n$$.
 
@@ -89,7 +111,6 @@ d) Notice that, in b we can't figure out that message that was outputted by H be
 a) MAC: Mainly because this is a symmetric key system.  
     It uses a secret key to make specific tags, and the messages associated prove the original message. 
 
-    Authenticity: Well, it appears that the text said nothing about the other two traits. Authenticity is established through identity verification.
+Authenticity: Well, it appears that the text said nothing about the other two traits. Authenticity is established through identity verification.
 
 b) The attackers can compute the Hash of the filename and put it in the link. So, we want to make it hard to generate this.
-b)

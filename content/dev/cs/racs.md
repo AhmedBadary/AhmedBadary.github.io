@@ -1,4 +1,4 @@
-a---
+---
 layout: NotesPage
 title: Reasoning About Code Safety
 permalink: /work_files/dev/cs/racs

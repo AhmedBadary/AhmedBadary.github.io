@@ -2,6 +2,7 @@
 layout: NotesPage
 title: ML Models 
 permalink: /work_files/research/theory/models
+redirect_from: /work_files/research/ml/models
 prevLink: /work_files/research/theory.html
 ---
 

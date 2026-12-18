@@ -2,6 +2,7 @@
 layout: NotesPage
 title: Information Theory
 permalink: /work_files/research/dl/theory/infothry
+redirect_from: /work_files/research/dl/stats/infothry
 prevLink: /work_files/research/dl/theory.html
 ---
 
