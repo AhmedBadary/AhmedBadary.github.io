@@ -1,0 +1,5 @@
+{% assign s = site.data.notes | where: "id", include.id | first %}
+<p class="message">{{ s.about }}</p>
+<ul class="note-list">
+{% for n in s.notes %}  <li><a href="{{ n.url }}">{{ n.title }}</a></li>
+{% endfor %}</ul>

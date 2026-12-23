@@ -1,0 +1,68 @@
+/* Dark theme. Active when <html data-theme="dark"> (set in _includes/head.html,
+   toggled by js/theme.js). Light mode is unaffected; printing is always light. */
+@media screen {
+html[data-theme="dark"] {
+  --bg: #14181d; --panel: #1d242c; --line: #333d48;
+  --text: #d9dfe6; --muted: #a3adb8; --link: #7ab8ff; --heading: #4cc38a;
+  color-scheme: dark;
+  background: var(--bg);
+}
+html[data-theme="dark"] body { background: var(--bg); color: var(--text); }
+html[data-theme="dark"] a:not(.btn) { color: var(--link); }
+html[data-theme="dark"] .page-header { background-image: linear-gradient(120deg, #0e3a68, #0f633a); }
+
+html[data-theme="dark"] .main-content :is(h1, h2, h3, h4, h5, h6) { color: var(--heading); }
+html[data-theme="dark"] .main-content :is(code, pre, pre > code) { color: #b9cbdc; }
+html[data-theme="dark"] .main-content :is(code, pre) { background-color: var(--panel); border-color: var(--line); }
+html[data-theme="dark"] .main-content pre code { background: transparent; }
+html[data-theme="dark"] .main-content blockquote { color: var(--muted); border-left-color: var(--line); }
+html[data-theme="dark"] .main-content table :is(th, td) { border-color: var(--line); }
+html[data-theme="dark"] .main-content hr { background-color: var(--line); }
+html[data-theme="dark"] .TOC { background: var(--panel); }
+html[data-theme="dark"] .message { background: var(--panel); color: var(--muted); }
+html[data-theme="dark"] .site-footer { border-top-color: var(--line); }
+html[data-theme="dark"] .site-footer-credits { color: var(--muted); }
+html[data-theme="dark"] .showText { background-color: #24598a; }
+html[data-theme="dark"] .video_buttons { background-color: #2f7d33; }
+
+html[data-theme="dark"] .main-nav-logo img { filter: brightness(1.9); }
+
+/* Figures are mostly dark ink on white or transparent backgrounds. */
+html[data-theme="dark"] .main-content img { background: #fff; border-radius: 4px; filter: brightness(.9); }
+
+/* Syntax highlighting */
+html[data-theme="dark"] .highlight { background-color: var(--panel); }
+html[data-theme="dark"] .highlight span { color: inherit; background-color: transparent; }
+html[data-theme="dark"] .highlight :is(.c, .c1, .cm, .cd, .cs, .cp) { color: #8b97a4; }
+html[data-theme="dark"] .highlight :is(.k, .kc, .kd, .kn, .kp, .kr, .kt, .kv, .ow) { color: #ff8f87; }
+html[data-theme="dark"] .highlight :is(.s, .s1, .s2, .sb, .sc, .sd, .se, .sh, .si, .sr, .ss, .sx) { color: #a5d6ff; }
+html[data-theme="dark"] .highlight :is(.m, .mb, .mf, .mh, .mi, .mo, .mx, .il) { color: #79c0ff; }
+html[data-theme="dark"] .highlight :is(.nb, .nc, .ne, .nf, .nl, .nd) { color: #d2a8ff; }
+
+/* The notes color text inline (`{: style="color: SteelBlue"}`), and \color in
+   math does the same. Swap each color for a readable shade of the same hue. */
+html[data-theme="dark"] [style*="color: steelblue" i] { color: #7fb8e6 !important; }
+html[data-theme="dark"] [style*="color: red" i] { color: #ff7b72 !important; }
+html[data-theme="dark"] [style*="color: blue" i] { color: #8aa9ff !important; }
+html[data-theme="dark"] [style*="color: purple" i] { color: #cb9ff5 !important; }
+html[data-theme="dark"] [style*="color: darkred" i] { color: #f08a8a !important; }
+html[data-theme="dark"] [style*="color: green" i] { color: #5fc77a !important; }
+html[data-theme="dark"] [style*="color: olive" i] { color: #c2c25a !important; }
+html[data-theme="dark"] [style*="color: mediumblue" i] { color: #97a6ff !important; }
+html[data-theme="dark"] [style*="color: darkmagenta" i] { color: #e08ae0 !important; }
+html[data-theme="dark"] [style*="color: crimson" i] { color: #ff6f8b !important; }
+html[data-theme="dark"] [style*="color: brown" i] { color: #dd9a70 !important; }
+html[data-theme="dark"] [style*="color: gray" i] { color: var(--muted) !important; }
+html[data-theme="dark"] [style*="color: black" i] { color: var(--text) !important; }
+}
+
+.theme-toggle {
+  position: fixed; right: 16px; bottom: 16px; z-index: 100;
+  width: 44px; height: 44px; padding: 0;
+  font-size: 20px; line-height: 1; cursor: pointer;
+  color: #24292f; background: #fff;
+  border: 1px solid #c9d1d9; border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .25);
+}
+html[data-theme="dark"] .theme-toggle { color: #f5d67b; background: #1d242c; border-color: #4a5561; }
+@media print { .theme-toggle { display: none; } }

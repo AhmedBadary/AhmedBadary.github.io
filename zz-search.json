@@ -1,0 +1,35 @@
+---
+layout: null
+permalink: /search.json
+---
+{%- comment -%}
+Search index read by js/search.js: [{u: url, t: title, s: [[id, heading, text], ...]}].
+Jekyll renders pages in filename order, so the "zz-" prefix makes this file
+last, when every note's `content` is already HTML. It is split at each heading
+(h1-h3) and each "bodyContents" item. Pages with `search: false` (see the
+defaults in _config.yml) and template pages titled "TITLE" are left out.
+{%- endcomment -%}
+{%- assign first = true -%}
+[
+{%- for p in site.pages -%}
+{%- if p.layout == 'NotesPage' and p.search != false and p.title -%}
+{%- unless p.title contains 'TITLE' -%}
+{%- if first -%}{%- assign first = false -%}{%- else -%},{%- endif -%}
+{%- assign chunks = p.content | replace: '<h1 id="', '@@S' | replace: '<h2 id="', '@@S' | replace: '<h3 id="', '@@S' | replace: ' id="bodyContents', '>@@SbodyContents' | split: '@@S' -%}
+{"u":{{ p.url | jsonify }},"t":{{ p.title | markdownify | replace: '<br', ' <br' | strip_html | normalize_whitespace | jsonify }},"s":[
+{%- for c in chunks -%}
+{%- if forloop.first -%}["","",{{ c | strip_html | normalize_whitespace | jsonify }}]
+{%- else -%}
+{%- assign id = c | split: '"' | first -%}
+{%- assign html = c | prepend: '<a id="' -%}
+{%- assign mark = '</h' -%}{%- if id contains 'bodyContents' -%}{%- assign mark = '</strong>' -%}{%- endif -%}
+{%- assign head = html | split: mark | first -%}
+{%- assign text = html | remove_first: head | strip_html | normalize_whitespace -%}
+,[{{ id | jsonify }},{{ head | strip_html | normalize_whitespace | jsonify }},{{ text | jsonify }}]
+{%- endif -%}
+{%- endfor -%}
+]}
+{%- endunless -%}
+{%- endif -%}
+{%- endfor -%}
+]

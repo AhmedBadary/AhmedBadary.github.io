@@ -1,0 +1,28 @@
+/* Homepage and section pages: cards and lists built from _data/notes.yml */
+.home-intro { font-size: 1.15rem; }
+.home-search {
+  padding: 10px 20px; font: inherit; font-weight: 700; cursor: pointer;
+  color: #fff; background: #1a5c9e; border: 0; border-radius: 8px;
+}
+.home-search:hover { background: #14497e; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin: 16px 0 32px; }
+.cards-notes { display: block; columns: 290px; column-gap: 16px; }
+.cards-notes .card { break-inside: avoid; margin-bottom: 16px; }
+.card { padding: 16px 20px; background: #fff; border: 1px solid #d8dee4; border-radius: 10px; }
+.main-content .card h2 { margin: 0 0 8px; font-size: 1.15rem; line-height: 1.35; }
+.main-content .card h2 a { color: inherit; }
+.card ul { margin: 0; padding: 0; list-style: none; }
+.card li { padding: 4px 0; line-height: 1.4; }
+.card-link { display: flex; flex-direction: column; gap: 4px; }
+.card-link:hover, .card-link:focus { border-color: #1a5c9e; text-decoration: none; }
+.card-link strong { font-size: 1.1rem; }
+.card-link span { color: #4b5563; line-height: 1.45; }
+.card-link em { margin-top: auto; font-size: .85rem; font-style: normal; color: #59636e; }
+.note-list { padding: 0; list-style: none; }
+.note-list li { border-bottom: 1px solid #d8dee4; }
+.note-list a { display: block; padding: 10px 4px; font-size: 1.1rem; }
+html[data-theme="dark"] .card { background: #1d242c; border-color: #333d48; }
+html[data-theme="dark"] :is(.card-link span, .card-link em) { color: #a3adb8; }
+html[data-theme="dark"] .note-list li { border-color: #333d48; }
+/* Header without a tagline: keep the buttons off the title */
+.project-name:not(:has(+ .project-tagline)) { margin-bottom: 1.5rem; }
